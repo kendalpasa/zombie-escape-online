@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zombie Escape Online</title>
+  <meta name="description" content="Zombie Escape masa oyununun çevrimiçi çok oyunculu sürümü — Harita 2.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+</head>
+<body>
+  <!-- Main menu -->
+  <section id="screen-menu" class="screen active">
+    <div class="menu-card">
+      <h1 class="logo">Zombie <span>Escape</span></h1>
+      <p class="tagline">Harita 2 — Şehir · Çevrimiçi</p>
+      <label class="field">
+        <span>Takma adın</span>
+        <input id="in-name" maxlength="16" placeholder="Örn. Hayatta Kalan" autocomplete="off">
+      </label>
+      <div class="menu-actions">
+        <button id="btn-create" class="btn primary big">Oda Kur</button>
+        <button id="btn-solo" class="btn big">Botlarla Oyna</button>
+      </div>
+      <div class="divider"><span>ya da odaya katıl</span></div>
+      <div class="join-row">
+        <input id="in-code" maxlength="5" placeholder="ODA KODU" autocomplete="off">
+        <button id="btn-join" class="btn primary">Katıl</button>
+      </div>
+      <p id="menu-status" class="status-line"></p>
+      <button class="btn link" data-open-rules>Kurallar</button>
+    </div>
+  </section>
+
+  <!-- Lobby -->
+  <section id="screen-lobby" class="screen">
+    <div class="lobby">
+      <header class="lobby-head">
+        <div>
+          <div class="eyebrow" id="lobby-mode">Oda kodu</div>
+          <div class="room-code" id="lobby-code">-----</div>
+        </div>
+        <div class="lobby-share">
+          <button id="btn-copy-link" class="btn">Davet linkini kopyala</button>
+          <button id="btn-leave-lobby" class="btn ghost">Çık</button>
+        </div>
+      </header>
+      <div class="lobby-body">
+        <div class="lobby-players">
+          <h2>Oyuncular <span id="lobby-count" class="muted"></span></h2>
+          <ul id="lobby-list" class="player-rows"></ul>
+          <div class="lobby-host-tools" id="host-tools">
+            <button id="btn-add-bot" class="btn">+ Bot ekle</button>
+            <label class="inline-field">Tur süresi
+              <select id="sel-timer">
+                <option value="0">Kapalı</option>
+                <option value="45">45 sn</option>
+                <option value="90">90 sn</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="lobby-side">
+          <h2>Piyon rengin</h2>
+          <div id="color-picker" class="color-picker"></div>
+          <div class="pawn-preview">
+            <div class="pawn big-preview" id="preview-pawn"></div>
+            <p class="muted small">Piyonun iki yüzlü: insan (ön) ve zombi (arka). Enfekte olunca ters döner.</p>
+          </div>
+          <button id="btn-ready" class="btn big">Hazırım</button>
+          <button id="btn-start" class="btn primary big">Oyunu Başlat</button>
+          <p id="lobby-hint" class="status-line"></p>
+        </div>
+      </div>
+      <div class="lobby-map"><img src="assets/map2.jpg" alt="Harita 2 önizleme"></div>
+    </div>
+  </section>
+
+  <!-- Game -->
+  <section id="screen-game" class="screen">
+    <div class="game">
+      <header class="topbar">
+        <div class="brand">Zombie <span>Escape</span></div>
+        <div class="round-pill" id="round-pill">Tur 1</div>
+        <div class="turn-banner" id="turn-banner"></div>
+        <div class="top-actions">
+          <span class="room-tag" id="room-tag"></span>
+          <button class="btn small" data-open-rules>Kurallar</button>
+          <button class="btn small ghost" id="btn-leave-game">Çık</button>
+        </div>
+      </header>
+      <main class="play">
+        <div class="board-wrap">
+          <div class="board" id="board">
+            <div class="cells" id="cells"></div>
+            <div class="chips" id="chips"></div>
+            <div class="pawns" id="pawns"></div>
+          </div>
+        </div>
+        <aside class="side">
+          <div class="panel">
+            <ul id="player-list" class="player-cards"></ul>
+          </div>
+          <div class="panel action-panel">
+            <div class="timer" id="timer"><div class="timer-fill" id="timer-fill"></div></div>
+            <div class="phase-line" id="phase-line"></div>
+            <div class="dice-row">
+              <div class="dice" id="dice"></div>
+              <button id="btn-roll" class="btn primary roll">Zar At</button>
+            </div>
+            <div class="points" id="points"></div>
+            <div class="action-buttons">
+              <button id="btn-ammo" class="btn">+1 Mermi al</button>
+              <button id="btn-end" class="btn warn">Turu bitir</button>
+            </div>
+            <label class="toggle" id="infect-toggle">
+              <input type="checkbox" id="chk-infect" checked>
+              <span>Üzerinden geçtiğim insanları enfekte et</span>
+            </label>
+            <p class="muted small" id="action-hint"></p>
+          </div>
+          <div class="panel log-panel">
+            <h3>Oyun akışı</h3>
+            <ol id="log" class="log"></ol>
+          </div>
+        </aside>
+      </main>
+    </div>
+  </section>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modal-card"></div>
+  </div>
+  <div id="toasts" class="toasts"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
