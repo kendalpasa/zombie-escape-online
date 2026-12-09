@@ -1,6 +1,6 @@
 // Rendering: board, two-sided pawns, dice, side panels, lobby, modals.
-import * as E from './engine.js?v=20261209';
-import { key, parse, MAPS } from './map.js?v=20261209';
+import * as E from './engine.js?v=20261209b';
+import { key, parse, MAPS } from './map.js?v=20261209b';
 
 export const $ = (s) => document.querySelector(s);
 const esc = (t) => String(t).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
@@ -34,7 +34,7 @@ export function initBoard(handlers) {
     el.className = 'cell';
     el.dataset.k = k;
     Object.assign(el.style, {
-      left: pct(E.MAP.margin + c * E.MAP.tile) + '%', top: pct(E.MAP.margin + r * E.MAP.tile) + '%',
+      left: pct(E.MAP.ox + c * E.MAP.tile) + '%', top: pct(E.MAP.oy + r * E.MAP.tile) + '%',
       width: pct(E.MAP.tile) + '%', height: pct(E.MAP.tile) + '%',
     });
     cells.appendChild(el);
@@ -83,7 +83,7 @@ export function renderBoard(s, ctx) {
     el.classList.add('broken-wall');
     el.style.backgroundImage = `url(${E.MAP.image})`;
     el.style.backgroundSize = `${(E.MAP.size / E.MAP.tile) * 100}%`;
-    el.style.backgroundPosition = `${((E.MAP.margin + cc * E.MAP.tile) / (E.MAP.size - E.MAP.tile)) * 100}% ${((E.MAP.margin + cr * E.MAP.tile) / (E.MAP.size - E.MAP.tile)) * 100}%`;
+    el.style.backgroundPosition = `${((E.MAP.ox + cc * E.MAP.tile) / (E.MAP.size - E.MAP.tile)) * 100}% ${((E.MAP.oy + cr * E.MAP.tile) / (E.MAP.size - E.MAP.tile)) * 100}%`;
   }
   // reachable tiles for my move
   view.reach = null; view.reachFrom = null;
@@ -111,7 +111,7 @@ export function renderBoard(s, ctx) {
   const chips = [];
   const chipAt = (k, cls, text) => {
     const [r, c] = parse(k);
-    chips.push(`<div class="chip ${cls}" style="left:${pct(E.MAP.margin + c * E.MAP.tile + E.MAP.tile / 2)}%;top:${pct(E.MAP.margin + r * E.MAP.tile + 6)}%">${text}</div>`);
+    chips.push(`<div class="chip ${cls}" style="left:${pct(E.MAP.ox + c * E.MAP.tile + E.MAP.tile / 2)}%;top:${pct(E.MAP.oy + r * E.MAP.tile + 6)}%">${text}</div>`);
   };
   if (s.phase !== 'lobby' && s.defences) {
     for (const [k, def] of Object.entries(s.defences)) {
@@ -149,8 +149,8 @@ export function renderBoard(s, ctx) {
       el.style.setProperty('--c', p.color);
       el.style.width = pct(size) + '%';
       el.style.height = pct(size) + '%';
-      el.style.left = pct(E.MAP.margin + c * E.MAP.tile + fx * E.MAP.tile - size / 2) + '%';
-      el.style.top = pct(E.MAP.margin + r * E.MAP.tile + fy * E.MAP.tile - size / 2) + '%';
+      el.style.left = pct(E.MAP.ox + c * E.MAP.tile + fx * E.MAP.tile - size / 2) + '%';
+      el.style.top = pct(E.MAP.oy + r * E.MAP.tile + fy * E.MAP.tile - size / 2) + '%';
       el.classList.toggle('zombie', p.role === 'zombie');
       el.classList.toggle('active', s.phase === 'playing' && E.activeId(s) === id);
       el.classList.toggle('target', targets.has(id));
