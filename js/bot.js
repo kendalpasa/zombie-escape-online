@@ -1,7 +1,7 @@
 // Simple autonomous bots for solo playtesting. Runs on the host only.
 import {
   GOAL_DIST, MAX_AMMO, activeId, humans, zombies, reach, pathTo, lineOfSight, pushTarget,
-} from './engine.js';
+} from './engine.js?v=20261209';
 
 const pathDistance = (s, a, b) => {
   const { dist } = reach(s, a, 999);

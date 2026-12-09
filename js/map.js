@@ -6,7 +6,7 @@ export const PATH_CHARS = 'pDSWG';
 export const MAP1 = {
   id: 'map1',
   name: 'Harita 1 — Nehir Kalesi',
-  image: 'assets/map1.jpg',
+  image: 'assets/map1.jpg?v=20261209',
   size: 2160,
   margin: 0,
   tile: 60,
@@ -76,7 +76,7 @@ export const MAP1 = {
 export const MAP2 = {
   id: 'map2',
   name: 'Harita 2 — Şehir',
-  image: 'assets/map2.jpg',
+  image: 'assets/map2.jpg?v=20261209',
   size: 1800,
   margin: 0,
   tile: 120,
