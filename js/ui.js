@@ -1,11 +1,10 @@
 // Rendering: board, two-sided pawns, dice, side panels, lobby, modals.
 import * as E from './engine.js';
-import { key, parse } from './map.js';
+import { key, parse, MAPS } from './map.js';
 
-const MAP = E.MAP;
 export const $ = (s) => document.querySelector(s);
 const esc = (t) => String(t).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
-const pct = (v) => (v / MAP.size) * 100;
+const pct = (v) => (v / E.MAP.size) * 100;
 
 export const HUMAN_SVG = `<svg viewBox="0 0 40 40" aria-hidden="true">
   <path d="M7 37c0-12 6-17 13-17s13 5 13 17z" fill="var(--c)" stroke="#111" stroke-width="2"/>
@@ -25,15 +24,18 @@ const view = { cells: {}, pawns: {}, prev: {}, lastRollId: null, lastLogId: 0, l
 export function initBoard(handlers) {
   const cells = $('#cells');
   cells.innerHTML = '';
-  for (let r = 0; r < MAP.n; r++) for (let c = 0; c < MAP.n; c++) {
-    if (!'pDSW'.includes(MAP.grid[r][c])) continue;
+  view.cells = {};
+  $('#board').style.backgroundImage = `url(${E.MAP.image})`;
+  $('#board').dataset.map = E.MAP.id;
+  for (let r = 0; r < E.MAP.n; r++) for (let c = 0; c < E.MAP.n; c++) {
     const k = key(r, c);
+    if (!E.LINKS[k]) continue;
     const el = document.createElement('div');
     el.className = 'cell';
     el.dataset.k = k;
     Object.assign(el.style, {
-      left: pct(MAP.margin + c * MAP.tile) + '%', top: pct(MAP.margin + r * MAP.tile) + '%',
-      width: pct(MAP.tile) + '%', height: pct(MAP.tile) + '%',
+      left: pct(E.MAP.margin + c * E.MAP.tile) + '%', top: pct(E.MAP.margin + r * E.MAP.tile) + '%',
+      width: pct(E.MAP.tile) + '%', height: pct(E.MAP.tile) + '%',
     });
     cells.appendChild(el);
     view.cells[k] = el;
@@ -77,11 +79,11 @@ export function renderBoard(s, ctx) {
   for (const [k, w] of Object.entries(s.walls || {})) {
     if (!w.broken) continue;
     const el = view.cells[k];
-    const [cr, cc] = parse(MAP.cleanTile);
+    const [cr, cc] = parse(E.MAP.cleanTile);
     el.classList.add('broken-wall');
-    el.style.backgroundImage = `url(${MAP.image})`;
-    el.style.backgroundSize = `${(MAP.size / MAP.tile) * 100}%`;
-    el.style.backgroundPosition = `${((MAP.margin + cc * MAP.tile) / (MAP.size - MAP.tile)) * 100}% ${((MAP.margin + cr * MAP.tile) / (MAP.size - MAP.tile)) * 100}%`;
+    el.style.backgroundImage = `url(${E.MAP.image})`;
+    el.style.backgroundSize = `${(E.MAP.size / E.MAP.tile) * 100}%`;
+    el.style.backgroundPosition = `${((E.MAP.margin + cc * E.MAP.tile) / (E.MAP.size - E.MAP.tile)) * 100}% ${((E.MAP.margin + cr * E.MAP.tile) / (E.MAP.size - E.MAP.tile)) * 100}%`;
   }
   // reachable tiles for my move
   view.reach = null; view.reachFrom = null;
@@ -109,7 +111,7 @@ export function renderBoard(s, ctx) {
   const chips = [];
   const chipAt = (k, cls, text) => {
     const [r, c] = parse(k);
-    chips.push(`<div class="chip ${cls}" style="left:${pct(MAP.margin + c * MAP.tile + MAP.tile / 2)}%;top:${pct(MAP.margin + r * MAP.tile + 6)}%">${text}</div>`);
+    chips.push(`<div class="chip ${cls}" style="left:${pct(E.MAP.margin + c * E.MAP.tile + E.MAP.tile / 2)}%;top:${pct(E.MAP.margin + r * E.MAP.tile + 6)}%">${text}</div>`);
   };
   if (s.phase !== 'lobby' && s.defences) {
     for (const [k, def] of Object.entries(s.defences)) {
@@ -119,7 +121,7 @@ export function renderBoard(s, ctx) {
       else chipAt(k, 'def done', def.final ? 'Tamamlandı' : 'Yol açık ✓');
     }
     for (const [k, w] of Object.entries(s.walls)) if (!w.broken) chipAt(k, 'wall', `Duvar ${w.hits}/${w.need} mermi`);
-    chipAt(MAP.start, 'start', 'Başlangıç');
+    chipAt(E.MAP.start, 'start', 'Başlangıç');
   }
   $('#chips').innerHTML = chips.join('');
   // pawns
@@ -143,12 +145,12 @@ export function renderBoard(s, ctx) {
         view.pawns[id] = el;
       }
       const [fx, fy] = L.pos[i % L.pos.length];
-      const size = MAP.tile * L.size;
+      const size = E.MAP.tile * L.size;
       el.style.setProperty('--c', p.color);
       el.style.width = pct(size) + '%';
       el.style.height = pct(size) + '%';
-      el.style.left = pct(MAP.margin + c * MAP.tile + fx * MAP.tile - size / 2) + '%';
-      el.style.top = pct(MAP.margin + r * MAP.tile + fy * MAP.tile - size / 2) + '%';
+      el.style.left = pct(E.MAP.margin + c * E.MAP.tile + fx * E.MAP.tile - size / 2) + '%';
+      el.style.top = pct(E.MAP.margin + r * E.MAP.tile + fy * E.MAP.tile - size / 2) + '%';
       el.classList.toggle('zombie', p.role === 'zombie');
       el.classList.toggle('active', s.phase === 'playing' && E.activeId(s) === id);
       el.classList.toggle('target', targets.has(id));
@@ -198,7 +200,7 @@ export function renderSide(s, ctx) {
     return `<li class="pcard ${id === act?.id && s.phase === 'playing' ? 'active' : ''} ${p.connected ? '' : 'off'}" style="--c:${p.color}">
       <div class="mini pawn ${p.role === 'zombie' ? 'zombie' : ''}" style="--c:${p.color}">${pawnInner()}</div>
       <div><div class="pname">${esc(p.name)}${id === ctx.myId ? ' <span class="muted">(sen)</span>' : ''}${p.isBot ? ' 🤖' : ''}</div>
-      <div class="sub">${role}${p.connected ? '' : ' · bağlantı yok'}</div></div>
+      <div class="sub">${p.dead ? '<span class="role-z">Öldü</span>' : role}${p.connected ? '' : ' · bağlantı yok'}</div></div>
       <div class="stats">${p.role === 'human' ? `🔫 ${p.ammo}/10` : '🎲 d10'}</div></li>`;
   }).join('');
 
@@ -283,6 +285,12 @@ export function renderLobby(s, ctx) {
   prev.style.setProperty('--c', me.color);
   $('#host-tools').classList.toggle('hidden', !me.isHost);
   $('#sel-timer').value = String(s.settings.turnSeconds);
+  const mapId = s.settings.mapId || 'map1';
+  $('#map-picker').innerHTML = Object.values(MAPS).map((m) => `<button class="map-option ${m.id === mapId ? 'on' : ''}" data-map="${m.id}" ${me.isHost ? '' : 'disabled'}>
+      <img src="${m.image}" alt="">
+      <span>${esc(m.name)}</span></button>`).join('');
+  $('#map-hint').textContent = me.isHost ? 'Haritayı sen seçersin.' : 'Haritayı oda sahibi seçer.';
+  $('#lobby-map-img').src = E.MAP.image;
   $('#btn-ready').classList.toggle('hidden', me.isHost);
   $('#btn-ready').textContent = me.ready ? 'Hazır değilim' : 'Hazırım';
   $('#btn-start').classList.toggle('hidden', !me.isHost);
@@ -311,7 +319,8 @@ export function toast(text, kind = 'err') {
   setTimeout(() => el.remove(), 3200);
 }
 
-export const RULES_HTML = `<div class="rules"><h2>Kurallar (özet)</h2>
+export const rulesHTML = () => RULES_HTML.replace('</div>', `<h3>${esc(E.MAP.name)}</h3><ul>${E.MAP.notes.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>`);
+const RULES_HTML = `<div class="rules"><h2>Kurallar (özet)</h2>
 <h3>Amaç</h3><p>İnsanlar yol boyunca ilerleyip tahliye noktasına ulaşmaya, zombiler ise insanları yakalayıp enfekte etmeye çalışır. Son savunma süresi dolduğunda en az bir insan hayattaysa insanlar, herkes enfekte olursa zombiler kazanır.</p>
 <h3>Tur akışı</h3><p>Herkes Başlangıç karosundan insan olarak başlar. İlk 3 tur zombi yoktur. 3. turun sonunda herkes zar atar; en düşük zarı atan(lar) zombi olur (3–4 kişide 1, 5–7 kişide 2, 8 kişide 3) ve Başlangıç karosuna döner.</p>
 <h3>Hareket ve mermi</h3><p>İnsanlar d6, zombiler d10 atar. İnsan zarını hareket ve mermi almak arasında paylaştırabilir (en fazla 10 mermi). Arta kalan haklar sonraki tura geçmez.</p>

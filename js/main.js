@@ -39,6 +39,7 @@ let boardReady = false;
 function render() {
   const s = app.state;
   if (!s) return;
+  if (E.useMap(s.settings?.mapId)) boardReady = false;
   if (s.phase === 'lobby') {
     boardReady = false;
     UI.resetView();
@@ -90,7 +91,7 @@ function act(a) {
 }
 
 // ---------- Host: authoritative processing ----------
-const LOBBY_ACTIONS = new Set(['color', 'ready', 'timer', 'addBot', 'removeBot', 'start']);
+const LOBBY_ACTIONS = new Set(['color', 'ready', 'timer', 'map', 'addBot', 'removeBot', 'start']);
 
 function hostHandle(pid, a) {
   const s = app.state;
@@ -327,6 +328,7 @@ $('#btn-leave-game').onclick = () => UI.showModal('<h2>Oyundan çık?</h2><p>Oda
 $('#color-picker').onclick = (e) => { const b = e.target.closest('[data-color]'); if (b && !b.disabled) act({ type: 'color', color: b.dataset.color }); };
 $('#lobby-list').onclick = (e) => { const b = e.target.closest('[data-remove-bot]'); if (b) act({ type: 'removeBot', botId: b.dataset.removeBot }); };
 $('#btn-add-bot').onclick = () => act({ type: 'addBot' });
+$('#map-picker').onclick = (e) => { const b = e.target.closest('[data-map]'); if (b && !b.disabled) act({ type: 'map', mapId: b.dataset.map }); };
 $('#sel-timer').onchange = (e) => act({ type: 'timer', secs: Number(e.target.value) });
 $('#btn-ready').onclick = () => act({ type: 'ready', ready: !app.state.players[app.myId].ready });
 $('#btn-start').onclick = () => act({ type: 'start' });
@@ -335,7 +337,7 @@ $('#btn-ammo').onclick = () => act({ type: 'ammo' });
 $('#btn-end').onclick = () => act({ type: 'end' });
 $('#chk-infect').onchange = () => act({ type: 'infectToggle' });
 $('#preview-pawn').onclick = () => $('#preview-pawn').classList.toggle('zombie');
-document.querySelectorAll('[data-open-rules]').forEach((b) => b.onclick = () => UI.showModal(UI.RULES_HTML));
+document.querySelectorAll('[data-open-rules]').forEach((b) => b.onclick = () => UI.showModal(UI.rulesHTML()));
 document.addEventListener('keydown', (e) => {
   if (!app.state || app.state.phase !== 'playing' || e.target.matches('input, select')) return;
   if (e.code === 'Space') { e.preventDefault(); if (!$('#btn-roll').disabled) act({ type: 'roll' }); }

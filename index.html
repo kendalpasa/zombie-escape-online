@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zombie Escape Online</title>
-  <meta name="description" content="Zombie Escape masa oyununun çevrimiçi çok oyunculu sürümü — Harita 2.">
+  <meta name="description" content="Zombie Escape masa oyununun çevrimiçi çok oyunculu sürümü — Harita 1 ve Harita 2.">
   <link rel="stylesheet" href="css/style.css">
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
 </head>
@@ -13,7 +13,7 @@
   <section id="screen-menu" class="screen active">
     <div class="menu-card">
       <h1 class="logo">Zombie <span>Escape</span></h1>
-      <p class="tagline">Harita 2 — Şehir · Çevrimiçi</p>
+      <p class="tagline">Harita 1 · Harita 2 — Çevrimiçi</p>
       <label class="field">
         <span>Takma adın</span>
         <input id="in-name" maxlength="16" placeholder="Örn. Hayatta Kalan" autocomplete="off">
@@ -47,6 +47,9 @@
       </header>
       <div class="lobby-body">
         <div class="lobby-players">
+          <h2>Harita</h2>
+          <div id="map-picker" class="map-picker"></div>
+          <p id="map-hint" class="muted small"></p>
           <h2>Oyuncular <span id="lobby-count" class="muted"></span></h2>
           <ul id="lobby-list" class="player-rows"></ul>
           <div class="lobby-host-tools" id="host-tools">
@@ -72,7 +75,7 @@
           <p id="lobby-hint" class="status-line"></p>
         </div>
       </div>
-      <div class="lobby-map"><img src="assets/map2.jpg" alt="Harita 2 önizleme"></div>
+      <div class="lobby-map"><img id="lobby-map-img" src="assets/map1.jpg" alt="Seçili harita önizleme"></div>
     </div>
   </section>
 

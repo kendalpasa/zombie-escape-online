@@ -1,6 +1,6 @@
 // Simple autonomous bots for solo playtesting. Runs on the host only.
 import {
-  PATH_INDEX, MAX_AMMO, activeId, humans, zombies, reach, pathTo, lineOfSight, pushTarget,
+  GOAL_DIST, MAX_AMMO, activeId, humans, zombies, reach, pathTo, lineOfSight, pushTarget,
 } from './engine.js';
 
 const pathDistance = (s, a, b) => {
@@ -33,10 +33,10 @@ function humanDecide(s, p) {
   // 3) Stock up when a zombie is within striking range (d10), otherwise keep a small reserve
   const wanted = nearest <= 12 ? 5 : zs.length ? 2 : 0;
   if (p.ammo < wanted) return { type: 'ammo' };
-  // 4) Advance as far along the path as possible
+  // 4) Advance as close to the evacuation tile as possible
   const { dist } = reach(s, p.pos, s.points);
   let best = p.pos;
-  for (const k of Object.keys(dist)) if (PATH_INDEX[k] > PATH_INDEX[best]) best = k;
+  for (const k of Object.keys(dist)) if (GOAL_DIST[k] < GOAL_DIST[best]) best = k;
   if (best !== p.pos) return { type: 'move', to: best };
   // 5) Blocked (defence hold or wall ahead): turn the remaining points into bullets
   if (p.ammo < MAX_AMMO) return { type: 'ammo' };

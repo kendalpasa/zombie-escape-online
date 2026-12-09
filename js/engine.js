@@ -1,16 +1,25 @@
 // Host-side rules engine. Pure state mutations; the host controller (main.js) calls these and
 // broadcasts the resulting state. Rules follow the "Zombie Escape" rulebook.
-import { MAP2, key, parse, buildPathIndex } from './map.js';
+import { MAPS, DEFAULT_MAP, key, parse, buildLinks, buildBeyond, buildGoalDist, cellChar as mapChar } from './map.js';
 
-export const MAP = MAP2;
-export const PATH_INDEX = buildPathIndex(MAP);
+// The active map. These are live ES module bindings: every module that imports them sees the switch.
+export let MAP, LINKS, BEYOND, GOAL_DIST;
+export function useMap(id) {
+  const m = MAPS[id] || MAPS[DEFAULT_MAP];
+  if (m === MAP) return false;
+  MAP = m;
+  LINKS = buildLinks(m);
+  BEYOND = buildBeyond(m, LINKS);
+  GOAL_DIST = buildGoalDist(m, LINKS);
+  return true;
+}
+useMap(DEFAULT_MAP);
 export const MAX_AMMO = 10;
 export const ZOMBIE_SELECT_ROUND = 3;
 export const COLORS = ['#e74c3c', '#3b82f6', '#22c55e', '#facc15', '#f97316', '#a855f7', '#ec4899', '#e7e5e4'];
 export const MAX_PLAYERS = 8;
 
-const DIRS = [[1, 0], [-1, 0], [0, 1], [0, -1]];
-const cellChar = (k) => { const [r, c] = parse(k); return (MAP.grid[r] || '')[c] || 'x'; };
+const cellChar = (k) => mapChar(MAP, k);
 const d = (sides) => 1 + Math.floor(Math.random() * sides);
 
 // ---------- State creation ----------
@@ -20,12 +29,13 @@ export function createRoomState(hostId, hostName) {
     hostId,
     players: {},
     joinSeq: 0,
-    settings: { turnSeconds: 0 },
+    settings: { turnSeconds: 0, mapId: DEFAULT_MAP },
     log: [],
     logSeq: 0,
     event: null,
     eventSeq: 0,
   };
+  useMap(DEFAULT_MAP);
   addPlayer(s, hostId, hostName, { isHost: true });
   return s;
 }
@@ -66,6 +76,13 @@ export function lobbyAction(s, pid, a) {
     case 'timer':
       if (!p.isHost) return { err: 'Sadece oda sahibi.' };
       s.settings.turnSeconds = [0, 45, 90].includes(a.secs) ? a.secs : 0; return { ok: true };
+    case 'map':
+      if (!p.isHost) return { err: 'Sadece oda sahibi.' };
+      if (!MAPS[a.mapId]) return { err: 'Geçersiz harita.' };
+      s.settings.mapId = a.mapId;
+      useMap(a.mapId);
+      for (const o of Object.values(s.players)) o.pos = MAP.start;
+      return { ok: true };
     case 'addBot': {
       if (!p.isHost) return { err: 'Sadece oda sahibi.' };
       const n = Object.values(s.players).filter((o) => o.isBot).length + 1;
@@ -85,10 +102,11 @@ export function startGame(s, pid) {
   if (!s.players[pid] || !s.players[pid].isHost) return { err: 'Oyunu sadece oda sahibi başlatabilir.' };
   if (list.length < 2) return { err: 'En az 2 oyuncu gerekli (bot ekleyebilirsin).' };
   if (list.some((p) => !p.ready)) return { err: 'Herkes hazır olmalı.' };
+  useMap(s.settings.mapId);
   s.phase = 'playing';
   s.playerCount = list.length;
   s.order = list.sort((a, b) => a.joinOrder - b.joinOrder).map((p) => p.id);
-  for (const p of list) Object.assign(p, { role: 'human', pos: MAP.start, ammo: 0, infect: true });
+  for (const p of list) Object.assign(p, { role: 'human', pos: MAP.start, ammo: 0, infect: true, dead: false });
   s.round = 1;
   s.turnIdx = 0;
   s.zombiesSelected = false;
@@ -98,7 +116,7 @@ export function startGame(s, pid) {
   s.walls = {};
   for (const [k, v] of Object.entries(MAP.walls)) s.walls[k] = { need: v.mult * s.playerCount, hits: 0, broken: false };
   s.log = [];
-  log(s, `Oyun başladı! ${s.playerCount} oyuncu, herkes insan olarak Başlangıç karosunda.`, 'system');
+  log(s, `${MAP.name} · Oyun başladı! ${s.playerCount} oyuncu, herkes insan olarak Başlangıç karosunda.`, 'system');
   log(s, `İlk ${ZOMBIE_SELECT_ROUND} tur zombi yok. ${ZOMBIE_SELECT_ROUND}. turun sonunda zombiler zarla belirlenecek.`, 'system');
   beginTurn(s);
   return { ok: true };
@@ -106,7 +124,7 @@ export function startGame(s, pid) {
 
 export function backToLobby(s) {
   s.phase = 'lobby';
-  for (const p of Object.values(s.players)) { p.ready = p.isBot || p.isHost; p.role = 'human'; p.pos = MAP.start; p.ammo = 0; }
+  for (const p of Object.values(s.players)) { p.ready = p.isBot || p.isHost; p.role = 'human'; p.pos = MAP.start; p.ammo = 0; p.dead = false; }
   s.winner = null; s.event = null;
   // drop players that disconnected during the match
   for (const p of Object.values(s.players)) if (!p.connected && !p.isBot) delete s.players[p.id];
@@ -119,16 +137,17 @@ export const zombies = (s) => s.order.filter((id) => s.players[id].role === 'zom
 
 export function isWalkable(s, k) {
   const ch = cellChar(k);
-  if (!'pDSW'.includes(ch)) return false;
+  if (!LINKS[k]) return false;
   if (ch === 'W' && !s.walls[k].broken) return false;
   return true;
 }
 // A tile beyond a defence tile that is not yet completed cannot be entered
 export function blockedByDefence(s, k) {
-  const i = PATH_INDEX[k];
-  for (const [dk, def] of Object.entries(s.defences)) if (def.state !== 'done' && i > PATH_INDEX[dk]) return true;
+  for (const [dk, def] of Object.entries(s.defences)) if (def.state !== 'done' && BEYOND[dk]?.[k]) return true;
   return false;
 }
+// Two tiles are connected on the board (adjacent and not separated by a cut)
+export const linked = (a, b) => !!LINKS[a]?.includes(b);
 export const canEnter = (s, k) => isWalkable(s, k) && !blockedByDefence(s, k);
 
 // BFS over enterable tiles; returns {dist, prev}
@@ -138,9 +157,7 @@ export function reach(s, from, maxSteps) {
   while (q.length) {
     const k = q.shift();
     if (dist[k] >= maxSteps) continue;
-    const [r, c] = parse(k);
-    for (const [dr, dc] of DIRS) {
-      const nk = key(r + dr, c + dc);
+    for (const nk of LINKS[k] || []) {
       if (dist[nk] === undefined && canEnter(s, nk)) { dist[nk] = dist[k] + 1; prev[nk] = k; q.push(nk); }
     }
   }
@@ -171,7 +188,7 @@ export function pushTarget(s, shooterPos, zPos) {
   if (!dir) return null;
   const [r, c] = parse(zPos);
   const nk = key(r + dir[0], c + dir[1]);
-  return isWalkable(s, nk) ? nk : false; // false = cornered, cannot be pushed
+  return canEnter(s, nk) && linked(zPos, nk) ? nk : false; // false = cornered, cannot be pushed
 }
 
 // ---------- Turn flow ----------
@@ -218,6 +235,7 @@ function endRound(s) {
     if (def.left <= 0) {
       def.state = 'done';
       if (def.final) {
+        if (MAP.finalRule === 'gate') return closeGate(s, k);
         if (humans(s).length > 0) return finish(s, 'humans', 'Tahliye savunması tamamlandı! Hayatta kalan insanlar kazandı.');
       } else log(s, `Savunma tamamlandı, yol açıldı (${k}).`, 'defence');
     } else log(s, `Savunma sürüyor: ${def.left} tur kaldı.`, 'defence');
@@ -256,6 +274,19 @@ function selectZombies(s) {
   const names = chosen.map((id) => s.players[id].name).join(', ');
   log(s, `Zombi seçimi: en düşük zarı atan ${names} zombi oldu ve Başlangıç karosuna döndü!`, 'infect');
   s.event = { id: ++s.eventSeq, type: 'zombieSelect', rolls: rollsShown, chosen: chosen.map((id) => s.players[id].name) };
+}
+
+// Map 1: the evacuation gate closes. Only players on the final tile are inside.
+function closeGate(s, k) {
+  const inside = s.order.map((id) => s.players[id]).filter((p) => p.pos === k);
+  const zIn = inside.filter((p) => p.role === 'zombie');
+  const hIn = inside.filter((p) => p.role === 'human');
+  const outside = humans(s).filter((id) => s.players[id].pos !== k).map((id) => s.players[id]);
+  for (const p of outside) p.dead = true;
+  if (outside.length) log(s, `Kapı kapandı, dışarıda kalanlar öldü: ${outside.map((p) => p.name).join(', ')}.`, 'infect');
+  if (zIn.length) return finish(s, 'zombies', `Tahliye kapısı kapandı ama içeri zombi girmişti (${zIn.map((p) => p.name).join(', ')}). Zombiler kazandı!`);
+  if (hIn.length) return finish(s, 'humans', `Tahliye kapısı kapandı! İçeride kurtulanlar: ${hIn.map((p) => p.name).join(', ')}. İnsanlar kazandı!`);
+  return finish(s, 'zombies', 'Tahliye kapısı kapandı ama içeride hiç insan yoktu. Zombiler kazandı!');
 }
 
 function finish(s, winner, text) {
@@ -334,7 +365,9 @@ export function step(s, pid, to) {
     const def = s.defences[to];
     def.state = 'active';
     def.left = def.rounds;
-    log(s, def.final
+    log(s, def.final && MAP.finalRule === 'gate'
+      ? `${p.name} tahliye kapısına ulaştı! ${def.rounds} tur sonra kapı kapanacak; o anda bu karoda olmayan insanlar ölür.`
+      : def.final
       ? `${p.name} tahliye noktasına ulaştı! Son savunma başladı: ${def.rounds} tur hayatta kalın.`
       : `${p.name} savunma karosuna bastı! ${def.rounds} tur savunun; süre dolunca yol açılır.`, 'defence');
     return { stop: true };

@@ -92,6 +92,16 @@ input:focus, select:focus { border-color: #4b6380; }
 .tag.ready { background: #173a26; color: var(--good); }
 .tag.wait { background: #3a2f17; color: #ffd98a; }
 .icon-btn { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 18px; padding: 0 4px; }
+.map-picker { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 4px; }
+.map-option {
+  display: grid; gap: 6px; padding: 6px; border-radius: 10px; background: var(--bg2); border: 2px solid var(--line);
+  cursor: pointer; font-weight: 700; font-size: 13px; text-align: center;
+}
+.map-option img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; display: block; }
+.map-option.on { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(229, 72, 77, .35); }
+.map-option:disabled { cursor: default; }
+.map-option:disabled:not(.on) { opacity: .55; }
+#map-hint { margin: 6px 0 16px; }
 .lobby-host-tools { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 14px; }
 .inline-field { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
 .inline-field select { padding: 7px 10px; }
@@ -130,7 +140,7 @@ input:focus, select:focus { border-color: #4b6380; }
 /* ---------- Board ---------- */
 .board {
   position: relative; aspect-ratio: 1 / 1; width: min(100%, calc(100vh - 80px));
-  background: url(../assets/map2.jpg) center / 100% 100% no-repeat; border-radius: 8px; box-shadow: var(--shadow);
+  background: #1b2a1a center / 100% 100% no-repeat; border-radius: 8px; box-shadow: var(--shadow);
   user-select: none;
 }
 .cells, .chips, .pawns { position: absolute; inset: 0; }
@@ -159,6 +169,10 @@ input:focus, select:focus { border-color: #4b6380; }
 .chip.def.done { background: #d1fae5; border-color: #15803d; }
 .chip.wall { background: var(--wall); border-color: #408845; }
 .chip.start { background: var(--start); border-color: #ac6400; }
+.board[data-map="map1"] .chip { font-size: clamp(7px, .75vw, 10px); padding: 2px 5px; border-width: 1px; }
+.board[data-map="map1"] .cell.reach .dist { font-size: clamp(7px, .7vw, 10px); right: 4%; bottom: 0; }
+.board[data-map="map1"] .pawn .ammo-badge { font-size: clamp(6px, .65vw, 9px); }
+.board[data-map="map1"] .face { border-width: 2px; }
 @keyframes chip-pulse { 50% { transform: translate(-50%, -100%) scale(1.08); } }
 
 /* ---------- Pawns (two-sided tokens) ---------- */
