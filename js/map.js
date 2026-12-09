@@ -6,7 +6,7 @@ export const PATH_CHARS = 'pDSWG';
 export const MAP1 = {
   id: 'map1',
   name: 'Harita 1 — Nehir Kalesi',
-  image: 'assets/map1.jpg?v=20261209d',
+  image: 'assets/map1.jpg?v=20261209e',
   size: 2160,
   // Measured from the art: tiles are 60.29px apart and the grid starts slightly above/left of the image edge
   tile: 60.29,
@@ -78,7 +78,7 @@ export const MAP1 = {
 export const MAP2 = {
   id: 'map2',
   name: 'Harita 2 — Şehir',
-  image: 'assets/map2.jpg?v=20261209d',
+  image: 'assets/map2.jpg?v=20261209e',
   size: 1800,
   tile: 120,
   ox: 0,

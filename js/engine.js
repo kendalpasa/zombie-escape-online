@@ -1,6 +1,6 @@
 // Host-side rules engine. Pure state mutations; the host controller (main.js) calls these and
 // broadcasts the resulting state. Rules follow the "Zombie Escape" rulebook.
-import { MAPS, DEFAULT_MAP, key, parse, buildLinks, buildBeyond, buildGoalDist, cellChar as mapChar } from './map.js?v=20261209d';
+import { MAPS, DEFAULT_MAP, key, parse, buildLinks, buildBeyond, buildGoalDist, cellChar as mapChar } from './map.js?v=20261209e';
 
 // The active map. These are live ES module bindings: every module that imports them sees the switch.
 export let MAP, LINKS, BEYOND, GOAL_DIST;
