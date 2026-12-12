@@ -1,6 +1,6 @@
 import json, math, sys
 from PIL import Image, ImageDraw, ImageFont
-SP='/tmp/claude-0/s/820688311065/scratchpad/pr/'
+SP=sys.argv[2] if len(sys.argv)>2 else './'  # radar.png, radar_bg.png, hex_11b.png.json
 OUT=sys.argv[1]
 R=11.0; w=math.sqrt(3)*R; h=1.5*R
 cells=json.load(open(SP+'hex_11b.png.json'))
