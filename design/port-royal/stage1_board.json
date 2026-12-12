@@ -1,0 +1,12 @@
+{
+ "image": "stage1_board.jpg",
+ "width": 1989,
+ "height": 2755,
+ "px_per_radar": 5.0,
+ "radar_origin": [
+  42.2,
+  15.0
+ ],
+ "hex_R_radar": 8.0,
+ "note": "piksel = (rx - radar_origin[0])*px_per_radar , (ry - radar_origin[1])*px_per_radar"
+}

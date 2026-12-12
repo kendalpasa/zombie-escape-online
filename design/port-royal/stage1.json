@@ -1,2312 +1,2845 @@
 {
  "name": "Port Royal — Bölüm 1 (Jack Sparrow'u kurtar)",
  "source": "ze_Pirates_Port_Royal_v3_6, LEVEL 1 tetikleyicileri (saving_relay1)",
- "grid": "pointy-top, odd-r offset (\"col,row\"), 1 altıgen ≈ 8 radar px ≈ 266 Hammer birimi",
+ "grid": "pointy-top, odd-r offset (\"col,row\"), R=8 radar px (≈266 Hammer birimi); rx/ry = radar px",
  "dice": {
   "human": "d12",
   "zombie": "d20"
  },
- "start": "4,2",
- "goal": "6,35",
- "shortestPath": 55,
+ "start": "3,2",
+ "goal": "5,35",
+ "shortestPath": 60,
  "regions": {
   "spawn": "Liman Evi",
   "park": "Park ve Gölet",
   "street": "Ana Cadde",
   "village": "Köy",
-  "square": "Ahırlar Meydanı",
+  "square": "Ahırlar Sokağı",
   "weststr": "Batı Caddesi",
-  "fort": "Batı Kalesi"
+  "fort": "Batı Kalesi",
+  "ship": "Black Pearl"
  },
  "hexes": {
-  "2,0": {
-   "t": "land",
-   "region": "spawn",
-   "goalDist": 58
-  },
-  "1,1": {
-   "t": "land",
-   "region": "spawn",
-   "goalDist": 58
-  },
   "2,1": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 57
+   "goalDist": 61,
+   "rx": 110.85,
+   "ry": 44.0
   },
   "3,1": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 56
+   "goalDist": 60,
+   "rx": 124.71,
+   "ry": 44.0
   },
   "4,1": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 55
-  },
-  "5,1": {
-   "t": "land",
-   "region": "spawn",
-   "goalDist": 55
-  },
-  "6,1": {
-   "t": "land",
-   "region": "spawn",
-   "goalDist": 55
+   "goalDist": 60,
+   "rx": 138.56,
+   "ry": 44.0
   },
   "1,2": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 58
+   "goalDist": 62,
+   "rx": 90.07,
+   "ry": 56.0
   },
   "2,2": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 57
+   "goalDist": 61,
+   "rx": 103.92,
+   "ry": 56.0
   },
   "3,2": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 56
+   "goalDist": 60,
+   "rx": 117.78,
+   "ry": 56.0
   },
   "4,2": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 55
+   "goalDist": 59,
+   "rx": 131.64,
+   "ry": 56.0
   },
-  "5,2": {
+  "0,3": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 54
-  },
-  "6,2": {
-   "t": "land",
-   "region": "spawn",
-   "goalDist": 54
+   "goalDist": 62,
+   "rx": 83.14,
+   "ry": 68.0
   },
   "1,3": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 57
+   "goalDist": 61,
+   "rx": 96.99,
+   "ry": 68.0
   },
   "2,3": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 56
+   "goalDist": 60,
+   "rx": 110.85,
+   "ry": 68.0
   },
   "3,3": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 55
+   "goalDist": 59,
+   "rx": 124.71,
+   "ry": 68.0
   },
   "4,3": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 54
-  },
-  "5,3": {
-   "t": "land",
-   "region": "spawn",
-   "goalDist": 53
+   "goalDist": 58,
+   "rx": 138.56,
+   "ry": 68.0
   },
   "1,4": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 57
+   "goalDist": 61,
+   "rx": 90.07,
+   "ry": 80.0
   },
   "2,4": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 56
+   "goalDist": 60,
+   "rx": 103.92,
+   "ry": 80.0
   },
   "3,4": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 55
+   "goalDist": 59,
+   "rx": 117.78,
+   "ry": 80.0
   },
   "4,4": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 54
+   "goalDist": 58,
+   "rx": 131.64,
+   "ry": 80.0
   },
   "5,4": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 53
+   "goalDist": 57,
+   "rx": 145.49,
+   "ry": 80.0
   },
-  "6,4": {
+  "0,5": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 52
+   "goalDist": 61,
+   "rx": 83.14,
+   "ry": 92.0
   },
   "1,5": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 56
+   "goalDist": 60,
+   "rx": 96.99,
+   "ry": 92.0
   },
   "2,5": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 55
+   "goalDist": 59,
+   "rx": 110.85,
+   "ry": 92.0
   },
   "3,5": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 54
+   "goalDist": 58,
+   "rx": 124.71,
+   "ry": 92.0
   },
   "4,5": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 53
+   "goalDist": 57,
+   "rx": 138.56,
+   "ry": 92.0
   },
   "5,5": {
    "t": "land",
    "region": "spawn",
-   "goalDist": 52
+   "goalDist": 56,
+   "rx": 152.42,
+   "ry": 92.0
   },
-  "6,5": {
+  "0,6": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 51
+   "region": "park",
+   "goalDist": 61,
+   "rx": 76.21,
+   "ry": 104.0
   },
   "1,6": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 56
+   "region": "park",
+   "goalDist": 60,
+   "rx": 90.07,
+   "ry": 104.0
   },
   "2,6": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 55
+   "region": "park",
+   "goalDist": 59,
+   "rx": 103.92,
+   "ry": 104.0
   },
   "3,6": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 54
+   "region": "park",
+   "goalDist": 58,
+   "rx": 117.78,
+   "ry": 104.0
   },
   "4,6": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 53
+   "region": "park",
+   "goalDist": 57,
+   "rx": 131.64,
+   "ry": 104.0
   },
   "5,6": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 52
+   "region": "park",
+   "goalDist": 56,
+   "rx": 145.49,
+   "ry": 104.0
   },
   "6,6": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 51
+   "region": "park",
+   "goalDist": 55,
+   "rx": 159.35,
+   "ry": 104.0
   },
   "7,6": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 50
+   "region": "park",
+   "goalDist": 55,
+   "rx": 173.21,
+   "ry": 104.0
   },
   "8,6": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 50
-  },
-  "9,6": {
-   "t": "land",
-   "region": "spawn",
-   "goalDist": 50
+   "region": "park",
+   "goalDist": 55,
+   "rx": 187.06,
+   "ry": 104.0
   },
   "0,7": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 56
+   "region": "park",
+   "goalDist": 60,
+   "rx": 83.14,
+   "ry": 116.0
   },
   "1,7": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 55
+   "region": "park",
+   "goalDist": 59,
+   "rx": 96.99,
+   "ry": 116.0
   },
   "2,7": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 54
+   "region": "park",
+   "goalDist": 58,
+   "rx": 110.85,
+   "ry": 116.0
   },
   "3,7": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 53
+   "region": "park",
+   "goalDist": 57,
+   "rx": 124.71,
+   "ry": 116.0
   },
   "4,7": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 52
+   "region": "park",
+   "goalDist": 56,
+   "rx": 138.56,
+   "ry": 116.0
   },
   "5,7": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 51
+   "region": "park",
+   "goalDist": 55,
+   "rx": 152.42,
+   "ry": 116.0
   },
   "6,7": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 50
+   "region": "park",
+   "goalDist": 54,
+   "rx": 166.28,
+   "ry": 116.0
   },
   "7,7": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 49
+   "region": "park",
+   "goalDist": 54,
+   "rx": 180.13,
+   "ry": 116.0
   },
-  "8,7": {
+  "0,8": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 49
+   "region": "park",
+   "goalDist": 60,
+   "rx": 76.21,
+   "ry": 128.0
   },
   "1,8": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 55
+   "region": "park",
+   "goalDist": 59,
+   "rx": 90.07,
+   "ry": 128.0
   },
   "2,8": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 54
+   "region": "park",
+   "goalDist": 58,
+   "rx": 103.92,
+   "ry": 128.0
   },
   "3,8": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 53
+   "region": "park",
+   "goalDist": 57,
+   "rx": 117.78,
+   "ry": 128.0
   },
   "4,8": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 52
+   "region": "park",
+   "goalDist": 56,
+   "rx": 131.64,
+   "ry": 128.0
   },
   "5,8": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 51
+   "region": "park",
+   "goalDist": 55,
+   "rx": 145.49,
+   "ry": 128.0
   },
   "6,8": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 50
+   "region": "park",
+   "goalDist": 54,
+   "rx": 159.35,
+   "ry": 128.0
   },
   "7,8": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 49
+   "region": "park",
+   "goalDist": 53,
+   "rx": 173.21,
+   "ry": 128.0
   },
   "8,8": {
    "t": "land",
-   "region": "spawn",
-   "goalDist": 48
-  },
-  "9,8": {
-   "t": "land",
-   "region": "spawn",
-   "goalDist": 48
+   "region": "park",
+   "goalDist": 53,
+   "rx": 187.06,
+   "ry": 128.0
   },
   "0,9": {
    "t": "land",
    "region": "park",
-   "goalDist": 55
+   "goalDist": 59,
+   "rx": 83.14,
+   "ry": 140.0
   },
   "1,9": {
    "t": "land",
    "region": "park",
-   "goalDist": 54
+   "goalDist": 58,
+   "rx": 96.99,
+   "ry": 140.0
   },
   "2,9": {
    "t": "land",
    "region": "park",
-   "goalDist": 53
+   "goalDist": 57,
+   "rx": 110.85,
+   "ry": 140.0
   },
   "3,9": {
    "t": "land",
    "region": "park",
-   "goalDist": 52
+   "goalDist": 56,
+   "rx": 124.71,
+   "ry": 140.0
   },
   "4,9": {
    "t": "land",
    "region": "park",
-   "goalDist": 51
+   "goalDist": 55,
+   "rx": 138.56,
+   "ry": 140.0
   },
   "5,9": {
    "t": "land",
    "region": "park",
-   "goalDist": 50
+   "goalDist": 54,
+   "rx": 152.42,
+   "ry": 140.0
   },
   "6,9": {
    "t": "land",
    "region": "park",
-   "goalDist": 49
+   "goalDist": 53,
+   "rx": 166.28,
+   "ry": 140.0
   },
   "7,9": {
    "t": "land",
    "region": "park",
-   "goalDist": 48
+   "goalDist": 52,
+   "rx": 180.13,
+   "ry": 140.0
   },
-  "8,9": {
+  "0,10": {
    "t": "land",
    "region": "park",
-   "goalDist": 47
-  },
-  "9,9": {
-   "t": "land",
-   "region": "park",
-   "goalDist": 47
+   "goalDist": 59,
+   "rx": 76.21,
+   "ry": 152.0
   },
   "1,10": {
    "t": "land",
    "region": "park",
-   "goalDist": 54
+   "goalDist": 58,
+   "rx": 90.07,
+   "ry": 152.0
   },
   "2,10": {
    "t": "land",
    "region": "park",
-   "goalDist": 53
+   "goalDist": 57,
+   "rx": 103.92,
+   "ry": 152.0
   },
   "3,10": {
    "t": "land",
    "region": "park",
-   "goalDist": 52
+   "goalDist": 56,
+   "rx": 117.78,
+   "ry": 152.0
   },
   "4,10": {
    "t": "land",
    "region": "park",
-   "goalDist": 51
+   "goalDist": 55,
+   "rx": 131.64,
+   "ry": 152.0
   },
   "5,10": {
    "t": "land",
    "region": "park",
-   "goalDist": 50
+   "goalDist": 54,
+   "rx": 145.49,
+   "ry": 152.0
   },
   "6,10": {
    "t": "land",
    "region": "park",
-   "goalDist": 49
+   "goalDist": 53,
+   "rx": 159.35,
+   "ry": 152.0
   },
   "7,10": {
    "t": "land",
    "region": "park",
-   "goalDist": 48
+   "goalDist": 52,
+   "rx": 173.21,
+   "ry": 152.0
   },
   "8,10": {
    "t": "land",
    "region": "park",
-   "goalDist": 47
+   "goalDist": 51,
+   "rx": 187.06,
+   "ry": 152.0
   },
-  "9,10": {
+  "22,10": {
    "t": "land",
-   "region": "park",
-   "goalDist": 46
+   "region": "street",
+   "goalDist": 42,
+   "rx": 381.05,
+   "ry": 152.0
+  },
+  "23,10": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 42,
+   "rx": 394.91,
+   "ry": 152.0
   },
   "0,11": {
    "t": "land",
    "region": "park",
-   "goalDist": 54
+   "goalDist": 58,
+   "rx": 83.14,
+   "ry": 164.0
   },
   "1,11": {
-   "t": "land",
-   "region": "park",
-   "goalDist": 53
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 96.99,
+   "ry": 164.0
   },
   "2,11": {
-   "t": "sea",
+   "t": "land",
    "region": "park",
-   "goalDist": null
+   "goalDist": 56,
+   "rx": 110.85,
+   "ry": 164.0
   },
   "3,11": {
    "t": "land",
    "region": "park",
-   "goalDist": 51
+   "goalDist": 55,
+   "rx": 124.71,
+   "ry": 164.0
   },
   "4,11": {
    "t": "land",
    "region": "park",
-   "goalDist": 50
+   "goalDist": 54,
+   "rx": 138.56,
+   "ry": 164.0
   },
   "5,11": {
    "t": "land",
    "region": "park",
-   "goalDist": 49
+   "goalDist": 53,
+   "rx": 152.42,
+   "ry": 164.0
   },
   "6,11": {
    "t": "land",
    "region": "park",
-   "goalDist": 48
+   "goalDist": 52,
+   "rx": 166.28,
+   "ry": 164.0
   },
   "7,11": {
    "t": "land",
    "region": "park",
-   "goalDist": 47
+   "goalDist": 51,
+   "rx": 180.13,
+   "ry": 164.0
   },
   "8,11": {
    "t": "land",
    "region": "park",
-   "goalDist": 46
+   "goalDist": 50,
+   "rx": 193.99,
+   "ry": 164.0
   },
-  "9,11": {
+  "20,11": {
    "t": "land",
    "region": "park",
-   "goalDist": 45
+   "goalDist": 41,
+   "rx": 360.27,
+   "ry": 164.0
+  },
+  "21,11": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 41,
+   "rx": 374.12,
+   "ry": 164.0
+  },
+  "22,11": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 41,
+   "rx": 387.98,
+   "ry": 164.0
+  },
+  "23,11": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 41,
+   "rx": 401.84,
+   "ry": 164.0
+  },
+  "0,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 58,
+   "rx": 76.21,
+   "ry": 176.0
   },
   "1,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 53
+   "goalDist": 57,
+   "rx": 90.07,
+   "ry": 176.0
   },
   "2,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 52
+   "goalDist": 56,
+   "rx": 103.92,
+   "ry": 176.0
   },
   "3,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 51
+   "goalDist": 55,
+   "rx": 117.78,
+   "ry": 176.0
   },
   "4,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 50
+   "goalDist": 54,
+   "rx": 131.64,
+   "ry": 176.0
   },
   "5,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 49
+   "goalDist": 53,
+   "rx": 145.49,
+   "ry": 176.0
   },
   "6,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 48
+   "goalDist": 52,
+   "rx": 159.35,
+   "ry": 176.0
   },
   "7,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 47
+   "goalDist": 51,
+   "rx": 173.21,
+   "ry": 176.0
   },
   "8,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 46
+   "goalDist": 50,
+   "rx": 187.06,
+   "ry": 176.0
   },
   "9,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 45
+   "goalDist": 49,
+   "rx": 200.92,
+   "ry": 176.0
   },
   "10,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 44
+   "goalDist": 48,
+   "rx": 214.77,
+   "ry": 176.0
   },
   "11,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 43
+   "goalDist": 47,
+   "rx": 228.63,
+   "ry": 176.0
   },
   "12,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 42
+   "goalDist": 46,
+   "rx": 242.49,
+   "ry": 176.0
   },
   "13,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 41
+   "goalDist": 45,
+   "rx": 256.34,
+   "ry": 176.0
   },
   "14,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 40
+   "goalDist": 44,
+   "rx": 270.2,
+   "ry": 176.0
   },
   "15,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 39
+   "goalDist": 43,
+   "rx": 284.06,
+   "ry": 176.0
   },
   "16,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 38
+   "goalDist": 42,
+   "rx": 297.91,
+   "ry": 176.0
   },
   "17,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 37
+   "goalDist": 41,
+   "rx": 311.77,
+   "ry": 176.0
   },
   "18,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 36
+   "goalDist": 40,
+   "rx": 325.63,
+   "ry": 176.0
   },
   "19,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 36
+   "goalDist": 40,
+   "rx": 339.48,
+   "ry": 176.0
   },
   "20,12": {
    "t": "land",
    "region": "park",
-   "goalDist": 36
+   "goalDist": 40,
+   "rx": 353.34,
+   "ry": 176.0
+  },
+  "21,12": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 40,
+   "rx": 367.19,
+   "ry": 176.0
+  },
+  "22,12": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 40,
+   "rx": 381.05,
+   "ry": 176.0
+  },
+  "23,12": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 40,
+   "rx": 394.91,
+   "ry": 176.0
+  },
+  "0,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 58,
+   "rx": 83.14,
+   "ry": 188.0
   },
   "1,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 53
+   "goalDist": 57,
+   "rx": 96.99,
+   "ry": 188.0
   },
   "2,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 52
+   "goalDist": 56,
+   "rx": 110.85,
+   "ry": 188.0
   },
   "3,13": {
-   "t": "land",
-   "region": "park",
-   "goalDist": 51
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 124.71,
+   "ry": 188.0
   },
   "4,13": {
-   "t": "sea",
+   "t": "land",
    "region": "park",
-   "goalDist": null
+   "goalDist": 53,
+   "rx": 138.56,
+   "ry": 188.0
   },
   "5,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 48
+   "goalDist": 52,
+   "rx": 152.42,
+   "ry": 188.0
   },
   "6,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 47
+   "goalDist": 51,
+   "rx": 166.28,
+   "ry": 188.0
   },
   "7,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 46
+   "goalDist": 50,
+   "rx": 180.13,
+   "ry": 188.0
   },
   "8,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 45
+   "goalDist": 49,
+   "rx": 193.99,
+   "ry": 188.0
   },
   "9,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 44
+   "goalDist": 48,
+   "rx": 207.85,
+   "ry": 188.0
   },
   "10,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 43
+   "goalDist": 47,
+   "rx": 221.7,
+   "ry": 188.0
   },
   "11,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 42
+   "goalDist": 46,
+   "rx": 235.56,
+   "ry": 188.0
   },
   "12,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 41
+   "goalDist": 45,
+   "rx": 249.42,
+   "ry": 188.0
   },
   "13,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 40
+   "goalDist": 44,
+   "rx": 263.27,
+   "ry": 188.0
   },
   "14,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 39
+   "goalDist": 43,
+   "rx": 277.13,
+   "ry": 188.0
   },
   "15,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 38
+   "goalDist": 42,
+   "rx": 290.98,
+   "ry": 188.0
   },
   "16,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 37
+   "goalDist": 41,
+   "rx": 304.84,
+   "ry": 188.0
   },
   "17,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 36
+   "goalDist": 40,
+   "rx": 318.7,
+   "ry": 188.0
   },
   "18,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 35
+   "goalDist": 39,
+   "rx": 332.55,
+   "ry": 188.0
   },
   "19,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 35
+   "goalDist": 39,
+   "rx": 346.41,
+   "ry": 188.0
   },
   "20,13": {
    "t": "land",
    "region": "park",
-   "goalDist": 35
+   "goalDist": 39,
+   "rx": 360.27,
+   "ry": 188.0
   },
   "21,13": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 35
+   "region": "street",
+   "goalDist": 39,
+   "rx": 374.12,
+   "ry": 188.0
   },
   "22,13": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 35
+   "region": "street",
+   "goalDist": 39,
+   "rx": 387.98,
+   "ry": 188.0
   },
   "23,13": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 35
+   "region": "street",
+   "goalDist": 39,
+   "rx": 401.84,
+   "ry": 188.0
   },
-  "24,13": {
+  "0,14": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 35
+   "region": "park",
+   "goalDist": 59,
+   "rx": 76.21,
+   "ry": 200.0
   },
   "1,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 53
+   "goalDist": 58,
+   "rx": 90.07,
+   "ry": 200.0
   },
   "2,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 53
+   "goalDist": 57,
+   "rx": 103.92,
+   "ry": 200.0
   },
   "3,14": {
-   "t": "land",
-   "region": "park",
-   "goalDist": 52
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 117.78,
+   "ry": 200.0
   },
   "4,14": {
    "t": "sea",
-   "region": "park",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 131.64,
+   "ry": 200.0
   },
   "5,14": {
-   "t": "sea",
+   "t": "land",
    "region": "park",
-   "goalDist": null
+   "goalDist": 52,
+   "rx": 145.49,
+   "ry": 200.0
   },
   "6,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 47
+   "goalDist": 51,
+   "rx": 159.35,
+   "ry": 200.0
   },
   "7,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 46
+   "goalDist": 50,
+   "rx": 173.21,
+   "ry": 200.0
   },
   "8,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 45
+   "goalDist": 49,
+   "rx": 187.06,
+   "ry": 200.0
   },
   "9,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 44
+   "goalDist": 48,
+   "rx": 200.92,
+   "ry": 200.0
   },
   "10,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 43
+   "goalDist": 47,
+   "rx": 214.77,
+   "ry": 200.0
   },
   "11,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 42
+   "goalDist": 46,
+   "rx": 228.63,
+   "ry": 200.0
   },
   "12,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 41
+   "goalDist": 45,
+   "rx": 242.49,
+   "ry": 200.0
   },
   "13,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 40
+   "goalDist": 44,
+   "rx": 256.34,
+   "ry": 200.0
   },
   "14,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 39
+   "goalDist": 43,
+   "rx": 270.2,
+   "ry": 200.0
   },
   "15,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 38
+   "goalDist": 42,
+   "rx": 284.06,
+   "ry": 200.0
   },
   "16,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 37
+   "goalDist": 41,
+   "rx": 297.91,
+   "ry": 200.0
   },
   "17,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 36
+   "goalDist": 40,
+   "rx": 311.77,
+   "ry": 200.0
   },
   "18,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 35
+   "goalDist": 39,
+   "rx": 325.63,
+   "ry": 200.0
   },
   "19,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 34
+   "goalDist": 38,
+   "rx": 339.48,
+   "ry": 200.0
   },
   "20,14": {
    "t": "land",
    "region": "park",
-   "goalDist": 34
+   "goalDist": 38,
+   "rx": 353.34,
+   "ry": 200.0
   },
   "21,14": {
    "t": "land",
    "region": "street",
-   "goalDist": 34
+   "goalDist": 38,
+   "rx": 367.19,
+   "ry": 200.0
   },
   "22,14": {
    "t": "land",
    "region": "street",
-   "goalDist": 34
+   "goalDist": 38,
+   "rx": 381.05,
+   "ry": 200.0
   },
   "23,14": {
    "t": "land",
    "region": "street",
-   "goalDist": 34
+   "goalDist": 38,
+   "rx": 394.91,
+   "ry": 200.0
   },
   "24,14": {
    "t": "land",
    "region": "street",
-   "goalDist": 34
-  },
-  "25,14": {
-   "t": "land",
-   "region": "street",
-   "goalDist": 34
+   "goalDist": 38,
+   "rx": 408.76,
+   "ry": 200.0
   },
   "0,15": {
-   "t": "land",
-   "region": "park",
-   "goalDist": 52
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 83.14,
+   "ry": 212.0
   },
   "1,15": {
    "t": "sea",
-   "region": "park",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 96.99,
+   "ry": 212.0
   },
   "2,15": {
    "t": "sea",
-   "region": "park",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 110.85,
+   "ry": 212.0
   },
   "3,15": {
    "t": "sea",
-   "region": "park",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 124.71,
+   "ry": 212.0
   },
   "4,15": {
    "t": "sea",
-   "region": "park",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 138.56,
+   "ry": 212.0
   },
   "5,15": {
    "t": "sea",
-   "region": "park",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 152.42,
+   "ry": 212.0
   },
   "6,15": {
-   "t": "sea",
+   "t": "land",
    "region": "park",
-   "goalDist": null
+   "goalDist": 50,
+   "rx": 166.28,
+   "ry": 212.0
   },
   "7,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 45
+   "goalDist": 49,
+   "rx": 180.13,
+   "ry": 212.0
   },
   "8,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 44
+   "goalDist": 48,
+   "rx": 193.99,
+   "ry": 212.0
   },
   "9,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 43
+   "goalDist": 47,
+   "rx": 207.85,
+   "ry": 212.0
   },
   "10,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 42
+   "goalDist": 46,
+   "rx": 221.7,
+   "ry": 212.0
   },
   "11,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 41
+   "goalDist": 45,
+   "rx": 235.56,
+   "ry": 212.0
   },
   "12,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 40
+   "goalDist": 44,
+   "rx": 249.42,
+   "ry": 212.0
   },
   "13,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 39
+   "goalDist": 43,
+   "rx": 263.27,
+   "ry": 212.0
   },
   "14,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 38
+   "goalDist": 42,
+   "rx": 277.13,
+   "ry": 212.0
   },
   "15,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 37
+   "goalDist": 41,
+   "rx": 290.98,
+   "ry": 212.0
   },
   "16,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 36
+   "goalDist": 40,
+   "rx": 304.84,
+   "ry": 212.0
   },
   "17,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 35
+   "goalDist": 39,
+   "rx": 318.7,
+   "ry": 212.0
   },
   "18,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 34
+   "goalDist": 38,
+   "rx": 332.55,
+   "ry": 212.0
   },
   "19,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 33
+   "goalDist": 37,
+   "rx": 346.41,
+   "ry": 212.0
   },
   "20,15": {
    "t": "land",
    "region": "park",
-   "goalDist": 33
+   "goalDist": 37,
+   "rx": 360.27,
+   "ry": 212.0
   },
   "21,15": {
    "t": "land",
    "region": "street",
-   "goalDist": 33
+   "goalDist": 37,
+   "rx": 374.12,
+   "ry": 212.0
   },
   "22,15": {
    "t": "land",
    "region": "street",
-   "goalDist": 33
+   "goalDist": 37,
+   "rx": 387.98,
+   "ry": 212.0
   },
   "23,15": {
    "t": "land",
    "region": "street",
-   "goalDist": 33
+   "goalDist": 37,
+   "rx": 401.84,
+   "ry": 212.0
   },
-  "24,15": {
+  "0,16": {
    "t": "land",
-   "region": "street",
-   "goalDist": 33
+   "region": "park",
+   "goalDist": 56,
+   "rx": 76.21,
+   "ry": 224.0
   },
   "1,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 51
+   "goalDist": 55,
+   "rx": 90.07,
+   "ry": 224.0
   },
   "2,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 50
+   "goalDist": 54,
+   "rx": 103.92,
+   "ry": 224.0
   },
   "3,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 49
+   "goalDist": 53,
+   "rx": 117.78,
+   "ry": 224.0
   },
   "4,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 48
+   "goalDist": 52,
+   "rx": 131.64,
+   "ry": 224.0
   },
   "5,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 47
+   "goalDist": 51,
+   "rx": 145.49,
+   "ry": 224.0
   },
   "6,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 46
+   "goalDist": 50,
+   "rx": 159.35,
+   "ry": 224.0
   },
   "7,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 45
+   "goalDist": 49,
+   "rx": 173.21,
+   "ry": 224.0
   },
   "8,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 44
+   "goalDist": 48,
+   "rx": 187.06,
+   "ry": 224.0
   },
   "9,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 43
+   "goalDist": 47,
+   "rx": 200.92,
+   "ry": 224.0
   },
   "10,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 42
+   "goalDist": 46,
+   "rx": 214.77,
+   "ry": 224.0
   },
   "11,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 41
+   "goalDist": 45,
+   "rx": 228.63,
+   "ry": 224.0
   },
   "12,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 40
+   "goalDist": 44,
+   "rx": 242.49,
+   "ry": 224.0
   },
   "13,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 39
+   "goalDist": 43,
+   "rx": 256.34,
+   "ry": 224.0
   },
   "14,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 38
+   "goalDist": 42,
+   "rx": 270.2,
+   "ry": 224.0
   },
   "15,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 37
+   "goalDist": 41,
+   "rx": 284.06,
+   "ry": 224.0
   },
   "16,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 36
+   "goalDist": 40,
+   "rx": 297.91,
+   "ry": 224.0
   },
   "17,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 35
+   "goalDist": 39,
+   "rx": 311.77,
+   "ry": 224.0
   },
   "18,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 34
+   "goalDist": 38,
+   "rx": 325.63,
+   "ry": 224.0
   },
   "19,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 33
+   "goalDist": 37,
+   "rx": 339.48,
+   "ry": 224.0
   },
   "20,16": {
    "t": "land",
    "region": "park",
-   "goalDist": 32
+   "goalDist": 36,
+   "rx": 353.34,
+   "ry": 224.0
   },
   "21,16": {
    "t": "land",
    "region": "street",
-   "goalDist": 32
+   "goalDist": 36,
+   "rx": 367.19,
+   "ry": 224.0
   },
   "22,16": {
    "t": "land",
    "region": "street",
-   "goalDist": 32
+   "goalDist": 36,
+   "rx": 381.05,
+   "ry": 224.0
   },
   "23,16": {
    "t": "land",
    "region": "street",
-   "goalDist": 32
+   "goalDist": 36,
+   "rx": 394.91,
+   "ry": 224.0
   },
   "24,16": {
    "t": "land",
    "region": "street",
-   "goalDist": 32
-  },
-  "25,16": {
-   "t": "land",
-   "region": "street",
-   "goalDist": 32
+   "goalDist": 36,
+   "rx": 408.76,
+   "ry": 224.0
   },
   "20,17": {
    "t": "land",
    "region": "park",
-   "goalDist": 31
+   "goalDist": 35,
+   "rx": 360.27,
+   "ry": 236.0
   },
   "21,17": {
    "t": "land",
    "region": "street",
-   "goalDist": 31
+   "goalDist": 35,
+   "rx": 374.12,
+   "ry": 236.0
   },
   "22,17": {
    "t": "land",
    "region": "street",
-   "goalDist": 31
+   "goalDist": 35,
+   "rx": 387.98,
+   "ry": 236.0
   },
   "23,17": {
    "t": "land",
    "region": "street",
-   "goalDist": 31
+   "goalDist": 35,
+   "rx": 401.84,
+   "ry": 236.0
   },
-  "24,17": {
+  "20,18": {
    "t": "land",
    "region": "street",
-   "goalDist": 31
+   "goalDist": 34,
+   "rx": 353.34,
+   "ry": 248.0
   },
   "21,18": {
    "t": "land",
    "region": "street",
-   "goalDist": 30
+   "goalDist": 34,
+   "rx": 367.19,
+   "ry": 248.0
   },
   "22,18": {
    "t": "land",
    "region": "street",
-   "goalDist": 30
+   "goalDist": 34,
+   "rx": 381.05,
+   "ry": 248.0
   },
   "23,18": {
    "t": "land",
    "region": "street",
-   "goalDist": 30
+   "goalDist": 34,
+   "rx": 394.91,
+   "ry": 248.0
   },
   "24,18": {
    "t": "land",
    "region": "street",
-   "goalDist": 30
-  },
-  "25,18": {
-   "t": "land",
-   "region": "street",
-   "goalDist": 30
+   "goalDist": 34,
+   "rx": 408.76,
+   "ry": 248.0
   },
   "20,19": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 29
+   "region": "village",
+   "goalDist": 33,
+   "rx": 360.27,
+   "ry": 260.0
   },
   "21,19": {
    "t": "land",
    "region": "village",
-   "goalDist": 29
+   "goalDist": 33,
+   "rx": 374.12,
+   "ry": 260.0
   },
   "22,19": {
    "t": "land",
    "region": "village",
-   "goalDist": 29
+   "goalDist": 33,
+   "rx": 387.98,
+   "ry": 260.0
   },
   "23,19": {
    "t": "land",
    "region": "village",
-   "goalDist": 29
+   "goalDist": 33,
+   "rx": 401.84,
+   "ry": 260.0
   },
-  "24,19": {
+  "20,20": {
    "t": "land",
    "region": "village",
-   "goalDist": 29
+   "goalDist": 32,
+   "rx": 353.34,
+   "ry": 272.0
   },
   "21,20": {
    "t": "land",
    "region": "village",
-   "goalDist": 28
+   "goalDist": 32,
+   "rx": 367.19,
+   "ry": 272.0
   },
   "22,20": {
    "t": "land",
    "region": "village",
-   "goalDist": 28
+   "goalDist": 32,
+   "rx": 381.05,
+   "ry": 272.0
   },
   "23,20": {
    "t": "land",
    "region": "village",
-   "goalDist": 28
+   "goalDist": 32,
+   "rx": 394.91,
+   "ry": 272.0
   },
   "24,20": {
    "t": "land",
    "region": "village",
-   "goalDist": 28
-  },
-  "25,20": {
-   "t": "land",
-   "region": "village",
-   "goalDist": 28
+   "goalDist": 32,
+   "rx": 408.76,
+   "ry": 272.0
   },
   "20,21": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 27
+   "region": "village",
+   "goalDist": 31,
+   "rx": 360.27,
+   "ry": 284.0
   },
   "21,21": {
    "t": "land",
    "region": "village",
-   "goalDist": 27
+   "goalDist": 31,
+   "rx": 374.12,
+   "ry": 284.0
   },
   "22,21": {
    "t": "land",
    "region": "village",
-   "goalDist": 27
+   "goalDist": 31,
+   "rx": 387.98,
+   "ry": 284.0
   },
   "23,21": {
    "t": "land",
    "region": "village",
-   "goalDist": 27
+   "goalDist": 31,
+   "rx": 401.84,
+   "ry": 284.0
   },
-  "24,21": {
+  "20,22": {
    "t": "land",
    "region": "village",
-   "goalDist": 27
-  },
-  "25,21": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 27
+   "goalDist": 30,
+   "rx": 353.34,
+   "ry": 296.0
   },
   "21,22": {
    "t": "land",
    "region": "village",
-   "goalDist": 26
+   "goalDist": 30,
+   "rx": 367.19,
+   "ry": 296.0
   },
   "22,22": {
    "t": "land",
    "region": "village",
-   "goalDist": 26
+   "goalDist": 30,
+   "rx": 381.05,
+   "ry": 296.0
   },
   "23,22": {
    "t": "land",
    "region": "village",
-   "goalDist": 26
+   "goalDist": 30,
+   "rx": 394.91,
+   "ry": 296.0
   },
   "24,22": {
    "t": "land",
    "region": "village",
-   "goalDist": 26
-  },
-  "25,22": {
-   "t": "land",
-   "region": "village",
-   "goalDist": 26
+   "goalDist": 30,
+   "rx": 408.76,
+   "ry": 296.0
   },
   "20,23": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 25
+   "region": "village",
+   "goalDist": 29,
+   "rx": 360.27,
+   "ry": 308.0
   },
   "21,23": {
    "t": "land",
    "region": "village",
-   "goalDist": 25
+   "goalDist": 29,
+   "rx": 374.12,
+   "ry": 308.0
   },
   "22,23": {
    "t": "land",
    "region": "village",
-   "goalDist": 25
+   "goalDist": 29,
+   "rx": 387.98,
+   "ry": 308.0
   },
   "23,23": {
    "t": "land",
    "region": "village",
-   "goalDist": 25
+   "goalDist": 29,
+   "rx": 401.84,
+   "ry": 308.0
   },
   "24,23": {
    "t": "land",
    "region": "village",
-   "goalDist": 25
+   "goalDist": 29,
+   "rx": 415.69,
+   "ry": 308.0
   },
-  "25,23": {
+  "20,24": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 25
+   "region": "village",
+   "goalDist": 28,
+   "rx": 353.34,
+   "ry": 320.0
   },
   "21,24": {
    "t": "land",
    "region": "village",
-   "goalDist": 24
+   "goalDist": 28,
+   "rx": 367.19,
+   "ry": 320.0
   },
   "22,24": {
    "t": "land",
    "region": "village",
-   "goalDist": 24
+   "goalDist": 28,
+   "rx": 381.05,
+   "ry": 320.0
   },
   "23,24": {
    "t": "land",
    "region": "village",
-   "goalDist": 24
+   "goalDist": 28,
+   "rx": 394.91,
+   "ry": 320.0
   },
   "24,24": {
    "t": "land",
    "region": "village",
-   "goalDist": 24
-  },
-  "25,24": {
-   "t": "land",
-   "region": "village",
-   "goalDist": 24
-  },
-  "26,24": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 25
+   "goalDist": 28,
+   "rx": 408.76,
+   "ry": 320.0
   },
   "20,25": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 23
+   "region": "village",
+   "goalDist": 27,
+   "rx": 360.27,
+   "ry": 332.0
   },
   "21,25": {
    "t": "land",
    "region": "village",
-   "goalDist": 23
+   "goalDist": 27,
+   "rx": 374.12,
+   "ry": 332.0
   },
   "22,25": {
    "t": "land",
    "region": "village",
-   "goalDist": 23
+   "goalDist": 27,
+   "rx": 387.98,
+   "ry": 332.0
   },
   "23,25": {
    "t": "land",
    "region": "village",
-   "goalDist": 23
+   "goalDist": 27,
+   "rx": 401.84,
+   "ry": 332.0
   },
   "24,25": {
    "t": "land",
    "region": "village",
-   "goalDist": 23
-  },
-  "25,25": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 24
+   "goalDist": 27,
+   "rx": 415.69,
+   "ry": 332.0
   },
   "20,26": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 22
+   "region": "village",
+   "goalDist": 26,
+   "rx": 353.34,
+   "ry": 344.0
   },
   "21,26": {
    "t": "land",
    "region": "village",
-   "goalDist": 22
+   "goalDist": 26,
+   "rx": 367.19,
+   "ry": 344.0
   },
   "22,26": {
    "t": "land",
    "region": "village",
-   "goalDist": 22
+   "goalDist": 26,
+   "rx": 381.05,
+   "ry": 344.0
   },
   "23,26": {
    "t": "land",
    "region": "village",
-   "goalDist": 22
+   "goalDist": 26,
+   "rx": 394.91,
+   "ry": 344.0
   },
   "24,26": {
    "t": "land",
    "region": "village",
-   "goalDist": 22
-  },
-  "25,26": {
-   "t": "land",
-   "region": "village",
-   "goalDist": 23
-  },
-  "26,26": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 24
+   "goalDist": 26,
+   "rx": 408.76,
+   "ry": 344.0
   },
   "20,27": {
    "t": "land",
    "region": "square",
-   "goalDist": 21
+   "goalDist": 25,
+   "rx": 360.27,
+   "ry": 356.0
   },
   "21,27": {
    "t": "land",
    "region": "square",
-   "goalDist": 21
+   "goalDist": 25,
+   "rx": 374.12,
+   "ry": 356.0
   },
   "22,27": {
    "t": "land",
    "region": "square",
-   "goalDist": 21
+   "goalDist": 25,
+   "rx": 387.98,
+   "ry": 356.0
   },
   "23,27": {
    "t": "land",
    "region": "square",
-   "goalDist": 21
+   "goalDist": 25,
+   "rx": 401.84,
+   "ry": 356.0
   },
   "24,27": {
    "t": "land",
    "region": "square",
-   "goalDist": 22
-  },
-  "25,27": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 23
+   "goalDist": 25,
+   "rx": 415.69,
+   "ry": 356.0
   },
   "20,28": {
    "t": "land",
-   "region": "edge",
-   "goalDist": 20
+   "region": "square",
+   "goalDist": 25,
+   "rx": 353.34,
+   "ry": 368.0
   },
   "21,28": {
    "t": "land",
    "region": "square",
-   "goalDist": 20
+   "goalDist": 24,
+   "rx": 367.19,
+   "ry": 368.0
   },
   "22,28": {
    "t": "land",
    "region": "square",
-   "goalDist": 20
+   "goalDist": 24,
+   "rx": 381.05,
+   "ry": 368.0
   },
   "23,28": {
    "t": "land",
    "region": "square",
-   "goalDist": 20
+   "goalDist": 24,
+   "rx": 394.91,
+   "ry": 368.0
   },
   "24,28": {
    "t": "land",
    "region": "square",
-   "goalDist": 21
+   "goalDist": 24,
+   "rx": 408.76,
+   "ry": 368.0
   },
   "25,28": {
    "t": "land",
    "region": "square",
-   "goalDist": 22
-  },
-  "26,28": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 23
+   "goalDist": 25,
+   "rx": 422.62,
+   "ry": 368.0
   },
   "20,29": {
    "t": "land",
    "region": "square",
-   "goalDist": 19
+   "goalDist": 24,
+   "rx": 360.27,
+   "ry": 380.0
   },
   "21,29": {
    "t": "land",
    "region": "square",
-   "goalDist": 19
+   "goalDist": 23,
+   "rx": 374.12,
+   "ry": 380.0
   },
   "22,29": {
    "t": "land",
    "region": "square",
-   "goalDist": 19
+   "goalDist": 23,
+   "rx": 387.98,
+   "ry": 380.0
   },
   "23,29": {
    "t": "land",
    "region": "square",
-   "goalDist": 20
+   "goalDist": 23,
+   "rx": 401.84,
+   "ry": 380.0
   },
   "24,29": {
    "t": "land",
    "region": "square",
-   "goalDist": 21
+   "goalDist": 24,
+   "rx": 415.69,
+   "ry": 380.0
   },
   "25,29": {
    "t": "land",
    "region": "square",
-   "goalDist": 22
+   "goalDist": 25,
+   "rx": 429.55,
+   "ry": 380.0
   },
   "21,30": {
    "t": "land",
    "region": "square",
-   "goalDist": 18
+   "goalDist": 23,
+   "rx": 367.19,
+   "ry": 392.0
   },
   "22,30": {
    "t": "land",
    "region": "square",
-   "goalDist": 18
+   "goalDist": 22,
+   "rx": 381.05,
+   "ry": 392.0
   },
   "23,30": {
    "t": "land",
    "region": "square",
-   "goalDist": 19
+   "goalDist": 22,
+   "rx": 394.91,
+   "ry": 392.0
   },
   "24,30": {
    "t": "land",
    "region": "square",
-   "goalDist": 20
+   "goalDist": 23,
+   "rx": 408.76,
+   "ry": 392.0
   },
   "25,30": {
    "t": "land",
    "region": "square",
-   "goalDist": 21
-  },
-  "21,31": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 17
+   "goalDist": 24,
+   "rx": 422.62,
+   "ry": 392.0
   },
   "22,31": {
    "t": "land",
    "region": "square",
-   "goalDist": 18
+   "goalDist": 21,
+   "rx": 387.98,
+   "ry": 404.0
   },
   "23,31": {
    "t": "land",
    "region": "square",
-   "goalDist": 19
+   "goalDist": 22,
+   "rx": 401.84,
+   "ry": 404.0
   },
   "24,31": {
    "t": "land",
    "region": "square",
-   "goalDist": 20
+   "goalDist": 23,
+   "rx": 415.69,
+   "ry": 404.0
   },
   "25,31": {
    "t": "land",
    "region": "square",
-   "goalDist": 21
-  },
-  "14,32": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 9
-  },
-  "15,32": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 10
-  },
-  "16,32": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 11
-  },
-  "17,32": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 12
-  },
-  "18,32": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 13
-  },
-  "19,32": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 14
-  },
-  "21,32": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 16
+   "goalDist": 24,
+   "rx": 429.55,
+   "ry": 404.0
   },
   "22,32": {
    "t": "land",
    "region": "square",
-   "goalDist": 17
+   "goalDist": 20,
+   "rx": 381.05,
+   "ry": 416.0
   },
   "23,32": {
    "t": "land",
    "region": "square",
-   "goalDist": 18
+   "goalDist": 21,
+   "rx": 394.91,
+   "ry": 416.0
   },
   "24,32": {
    "t": "land",
    "region": "square",
-   "goalDist": 19
+   "goalDist": 22,
+   "rx": 408.76,
+   "ry": 416.0
   },
   "25,32": {
    "t": "land",
    "region": "square",
-   "goalDist": 20
+   "goalDist": 23,
+   "rx": 422.62,
+   "ry": 416.0
+  },
+  "11,33": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 9,
+   "rx": 235.56,
+   "ry": 428.0
+  },
+  "12,33": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 10,
+   "rx": 249.42,
+   "ry": 428.0
   },
   "13,33": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 8
+   "goalDist": 11,
+   "rx": 263.27,
+   "ry": 428.0
   },
   "14,33": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 9
+   "goalDist": 12,
+   "rx": 277.13,
+   "ry": 428.0
   },
   "15,33": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 10
+   "goalDist": 13,
+   "rx": 290.98,
+   "ry": 428.0
   },
   "16,33": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 11
+   "goalDist": 14,
+   "rx": 304.84,
+   "ry": 428.0
   },
   "17,33": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 12
+   "goalDist": 15,
+   "rx": 318.7,
+   "ry": 428.0
   },
   "18,33": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 13
+   "goalDist": 16,
+   "rx": 332.55,
+   "ry": 428.0
   },
   "19,33": {
    "t": "land",
-   "region": "weststr",
-   "goalDist": 14
+   "region": "square",
+   "goalDist": 17,
+   "rx": 346.41,
+   "ry": 428.0
   },
   "20,33": {
    "t": "land",
    "region": "square",
-   "goalDist": 15
+   "goalDist": 18,
+   "rx": 360.27,
+   "ry": 428.0
   },
   "21,33": {
    "t": "land",
    "region": "square",
-   "goalDist": 16
+   "goalDist": 19,
+   "rx": 374.12,
+   "ry": 428.0
   },
   "22,33": {
    "t": "land",
    "region": "square",
-   "goalDist": 17
+   "goalDist": 20,
+   "rx": 387.98,
+   "ry": 428.0
   },
   "23,33": {
    "t": "land",
    "region": "square",
-   "goalDist": 18
+   "goalDist": 21,
+   "rx": 401.84,
+   "ry": 428.0
   },
   "24,33": {
    "t": "land",
    "region": "square",
-   "goalDist": 19
+   "goalDist": 22,
+   "rx": 415.69,
+   "ry": 428.0
   },
   "25,33": {
    "t": "land",
    "region": "square",
-   "goalDist": 20
+   "goalDist": 23,
+   "rx": 429.55,
+   "ry": 428.0
   },
   "4,34": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 3
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 131.64,
+   "ry": 440.0
   },
   "5,34": {
    "t": "land",
-   "region": "fort",
-   "goalDist": 2
+   "region": "ship",
+   "goalDist": 1,
+   "rx": 145.49,
+   "ry": 440.0
   },
   "6,34": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 1
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 159.35,
+   "ry": 440.0
   },
   "7,34": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 1
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 173.21,
+   "ry": 440.0
   },
   "8,34": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 2
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 187.06,
+   "ry": 440.0
   },
   "9,34": {
    "t": "land",
    "region": "fort",
-   "goalDist": 3
+   "goalDist": 7,
+   "rx": 200.92,
+   "ry": 440.0
   },
   "10,34": {
    "t": "land",
    "region": "fort",
-   "goalDist": 4
+   "goalDist": 7,
+   "rx": 214.77,
+   "ry": 440.0
   },
   "11,34": {
    "t": "land",
    "region": "fort",
-   "goalDist": 5
+   "goalDist": 8,
+   "rx": 228.63,
+   "ry": 440.0
   },
   "12,34": {
    "t": "land",
-   "region": "fort",
-   "goalDist": 6
+   "region": "weststr",
+   "goalDist": 9,
+   "rx": 242.49,
+   "ry": 440.0
   },
   "13,34": {
    "t": "land",
-   "region": "fort",
-   "goalDist": 7
+   "region": "weststr",
+   "goalDist": 10,
+   "rx": 256.34,
+   "ry": 440.0
   },
   "14,34": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 8
+   "goalDist": 11,
+   "rx": 270.2,
+   "ry": 440.0
   },
   "15,34": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 9
+   "goalDist": 12,
+   "rx": 284.06,
+   "ry": 440.0
   },
   "16,34": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 10
+   "goalDist": 13,
+   "rx": 297.91,
+   "ry": 440.0
   },
   "17,34": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 11
+   "goalDist": 14,
+   "rx": 311.77,
+   "ry": 440.0
   },
   "18,34": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 12
+   "goalDist": 15,
+   "rx": 325.63,
+   "ry": 440.0
   },
   "19,34": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 13
+   "goalDist": 16,
+   "rx": 339.48,
+   "ry": 440.0
   },
   "20,34": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 14
+   "goalDist": 17,
+   "rx": 353.34,
+   "ry": 440.0
   },
   "21,34": {
    "t": "land",
-   "region": "square",
-   "goalDist": 15
+   "region": "weststr",
+   "goalDist": 18,
+   "rx": 367.19,
+   "ry": 440.0
   },
   "22,34": {
    "t": "land",
-   "region": "square",
-   "goalDist": 16
+   "region": "weststr",
+   "goalDist": 19,
+   "rx": 381.05,
+   "ry": 440.0
   },
   "23,34": {
    "t": "land",
-   "region": "square",
-   "goalDist": 17
+   "region": "weststr",
+   "goalDist": 20,
+   "rx": 394.91,
+   "ry": 440.0
   },
   "24,34": {
    "t": "land",
-   "region": "square",
-   "goalDist": 18
+   "region": "weststr",
+   "goalDist": 21,
+   "rx": 408.76,
+   "ry": 440.0
   },
   "25,34": {
    "t": "land",
-   "region": "square",
-   "goalDist": 19
-  },
-  "26,34": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 20
+   "region": "weststr",
+   "goalDist": 22,
+   "rx": 422.62,
+   "ry": 440.0
   },
   "4,35": {
-   "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "t": "land",
+   "region": "ship",
+   "goalDist": 1,
+   "rx": 138.56,
+   "ry": 452.0
   },
   "5,35": {
    "t": "land",
-   "region": "fort",
-   "goalDist": 1
+   "region": "ship",
+   "goalDist": 0,
+   "rx": 152.42,
+   "ry": 452.0
   },
   "6,35": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 0
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 166.28,
+   "ry": 452.0
   },
   "7,35": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 180.13,
+   "ry": 452.0
   },
   "8,35": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 193.99,
+   "ry": 452.0
   },
   "9,35": {
    "t": "land",
    "region": "fort",
-   "goalDist": 4
+   "goalDist": 6,
+   "rx": 207.85,
+   "ry": 452.0
   },
   "10,35": {
    "t": "land",
    "region": "fort",
-   "goalDist": 5
+   "goalDist": 7,
+   "rx": 221.7,
+   "ry": 452.0
   },
   "11,35": {
    "t": "land",
    "region": "fort",
-   "goalDist": 6
+   "goalDist": 8,
+   "rx": 235.56,
+   "ry": 452.0
   },
   "12,35": {
    "t": "land",
-   "region": "fort",
-   "goalDist": 7
+   "region": "weststr",
+   "goalDist": 9,
+   "rx": 249.42,
+   "ry": 452.0
   },
   "13,35": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 8
+   "goalDist": 10,
+   "rx": 263.27,
+   "ry": 452.0
   },
   "14,35": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 9
+   "goalDist": 11,
+   "rx": 277.13,
+   "ry": 452.0
   },
   "15,35": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 10
+   "goalDist": 12,
+   "rx": 290.98,
+   "ry": 452.0
   },
   "16,35": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 11
+   "goalDist": 13,
+   "rx": 304.84,
+   "ry": 452.0
   },
   "17,35": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 12
+   "goalDist": 14,
+   "rx": 318.7,
+   "ry": 452.0
   },
   "18,35": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 13
+   "goalDist": 15,
+   "rx": 332.55,
+   "ry": 452.0
   },
   "19,35": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 14
+   "goalDist": 16,
+   "rx": 346.41,
+   "ry": 452.0
   },
   "20,35": {
    "t": "land",
-   "region": "square",
-   "goalDist": 15
+   "region": "weststr",
+   "goalDist": 17,
+   "rx": 360.27,
+   "ry": 452.0
   },
   "21,35": {
    "t": "land",
-   "region": "square",
-   "goalDist": 16
+   "region": "weststr",
+   "goalDist": 18,
+   "rx": 374.12,
+   "ry": 452.0
   },
   "22,35": {
    "t": "land",
-   "region": "square",
-   "goalDist": 17
+   "region": "weststr",
+   "goalDist": 19,
+   "rx": 387.98,
+   "ry": 452.0
   },
   "23,35": {
    "t": "land",
-   "region": "square",
-   "goalDist": 18
+   "region": "weststr",
+   "goalDist": 20,
+   "rx": 401.84,
+   "ry": 452.0
   },
   "24,35": {
    "t": "land",
-   "region": "square",
-   "goalDist": 19
+   "region": "weststr",
+   "goalDist": 21,
+   "rx": 415.69,
+   "ry": 452.0
   },
   "25,35": {
    "t": "land",
-   "region": "square",
-   "goalDist": 20
+   "region": "weststr",
+   "goalDist": 22,
+   "rx": 429.55,
+   "ry": 452.0
   },
-  "26,35": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 21
+  "4,36": {
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 131.64,
+   "ry": 464.0
   },
   "5,36": {
    "t": "land",
-   "region": "fort",
-   "goalDist": 2
+   "region": "ship",
+   "goalDist": 1,
+   "rx": 145.49,
+   "ry": 464.0
   },
   "6,36": {
    "t": "land",
-   "region": "fort",
-   "goalDist": 1
+   "region": "ship",
+   "goalDist": 1,
+   "rx": 159.35,
+   "ry": 464.0
   },
   "7,36": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 1
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 173.21,
+   "ry": 464.0
   },
   "8,36": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 187.06,
+   "ry": 464.0
   },
   "9,36": {
    "t": "land",
    "region": "fort",
-   "goalDist": 5
+   "goalDist": 5,
+   "rx": 200.92,
+   "ry": 464.0
   },
   "10,36": {
    "t": "land",
    "region": "fort",
-   "goalDist": 5
+   "goalDist": 6,
+   "rx": 214.77,
+   "ry": 464.0
   },
   "11,36": {
    "t": "land",
    "region": "fort",
-   "goalDist": 6
+   "goalDist": 7,
+   "rx": 228.63,
+   "ry": 464.0
   },
   "12,36": {
    "t": "land",
    "region": "fort",
-   "goalDist": 7
+   "goalDist": 8,
+   "rx": 242.49,
+   "ry": 464.0
   },
   "13,36": {
    "t": "land",
-   "region": "fort",
-   "goalDist": 8
+   "region": "weststr",
+   "goalDist": 9,
+   "rx": 256.34,
+   "ry": 464.0
   },
   "14,36": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 9
+   "goalDist": 10,
+   "rx": 270.2,
+   "ry": 464.0
   },
   "15,36": {
    "t": "land",
    "region": "weststr",
-   "goalDist": 10
-  },
-  "16,36": {
-   "t": "land",
-   "region": "weststr",
-   "goalDist": 11
-  },
-  "17,36": {
-   "t": "land",
-   "region": "weststr",
-   "goalDist": 12
-  },
-  "18,36": {
-   "t": "land",
-   "region": "weststr",
-   "goalDist": 13
-  },
-  "19,36": {
-   "t": "land",
-   "region": "weststr",
-   "goalDist": 14
-  },
-  "20,36": {
-   "t": "land",
-   "region": "weststr",
-   "goalDist": 15
-  },
-  "21,36": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 16
-  },
-  "22,36": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 17
-  },
-  "23,36": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 18
+   "goalDist": 11,
+   "rx": 284.06,
+   "ry": 464.0
   },
   "24,36": {
    "t": "land",
-   "region": "square",
-   "goalDist": 19
+   "region": "weststr",
+   "goalDist": 21,
+   "rx": 408.76,
+   "ry": 464.0
   },
   "25,36": {
    "t": "land",
-   "region": "square",
-   "goalDist": 20
-  },
-  "26,36": {
-   "t": "land",
-   "region": "edge",
-   "goalDist": 21
+   "region": "weststr",
+   "goalDist": 22,
+   "rx": 422.62,
+   "ry": 464.0
   },
   "4,37": {
-   "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "t": "land",
+   "region": "ship",
+   "goalDist": 2,
+   "rx": 138.56,
+   "ry": 476.0
   },
   "5,37": {
    "t": "land",
-   "region": "fort",
-   "goalDist": 2
+   "region": "ship",
+   "goalDist": 2,
+   "rx": 152.42,
+   "ry": 476.0
   },
   "6,37": {
    "t": "land",
    "region": "fort",
-   "goalDist": 2
+   "goalDist": 2,
+   "rx": 166.28,
+   "ry": 476.0
   },
   "7,37": {
    "t": "land",
    "region": "fort",
-   "goalDist": 2
+   "goalDist": 3,
+   "rx": 180.13,
+   "ry": 476.0
   },
   "8,37": {
-   "t": "sea",
+   "t": "land",
    "region": "fort",
-   "goalDist": null
+   "goalDist": 4,
+   "rx": 193.99,
+   "ry": 476.0
   },
   "9,37": {
    "t": "land",
    "region": "fort",
-   "goalDist": 6
+   "goalDist": 5,
+   "rx": 207.85,
+   "ry": 476.0
   },
   "10,37": {
    "t": "land",
    "region": "fort",
-   "goalDist": 6
+   "goalDist": 6,
+   "rx": 221.7,
+   "ry": 476.0
   },
   "11,37": {
    "t": "land",
    "region": "fort",
-   "goalDist": 7
+   "goalDist": 7,
+   "rx": 235.56,
+   "ry": 476.0
   },
-  "12,37": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 8
-  },
-  "13,37": {
-   "t": "land",
-   "region": "weststr",
-   "goalDist": 9
-  },
-  "14,37": {
-   "t": "land",
-   "region": "weststr",
-   "goalDist": 10
-  },
-  "20,37": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 16
-  },
-  "21,37": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 17
-  },
-  "22,37": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 18
-  },
-  "23,37": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 19
-  },
-  "24,37": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 20
-  },
-  "25,37": {
-   "t": "land",
-   "region": "square",
-   "goalDist": 21
+  "4,38": {
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 131.64,
+   "ry": 488.0
   },
   "5,38": {
-   "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "t": "land",
+   "region": "ship",
+   "goalDist": 3,
+   "rx": 145.49,
+   "ry": 488.0
   },
   "6,38": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 3
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 159.35,
+   "ry": 488.0
   },
   "7,38": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 3
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 173.21,
+   "ry": 488.0
   },
   "8,38": {
-   "t": "sea",
+   "t": "land",
    "region": "fort",
-   "goalDist": null
+   "goalDist": 4,
+   "rx": 187.06,
+   "ry": 488.0
   },
   "9,38": {
    "t": "land",
    "region": "fort",
-   "goalDist": 6
+   "goalDist": 5,
+   "rx": 200.92,
+   "ry": 488.0
   },
   "10,38": {
    "t": "land",
    "region": "fort",
-   "goalDist": 7
+   "goalDist": 6,
+   "rx": 214.77,
+   "ry": 488.0
   },
   "11,38": {
    "t": "land",
    "region": "fort",
-   "goalDist": 7
-  },
-  "12,38": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 8
-  },
-  "13,38": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 9
+   "goalDist": 7,
+   "rx": 228.63,
+   "ry": 488.0
   },
   "4,39": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 138.56,
+   "ry": 500.0
   },
   "5,39": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 152.42,
+   "ry": 500.0
   },
   "6,39": {
    "t": "land",
    "region": "fort",
-   "goalDist": 4
+   "goalDist": 6,
+   "rx": 166.28,
+   "ry": 500.0
   },
   "7,39": {
    "t": "land",
    "region": "fort",
-   "goalDist": 4
+   "goalDist": 5,
+   "rx": 180.13,
+   "ry": 500.0
   },
   "8,39": {
    "t": "land",
    "region": "fort",
-   "goalDist": 5
+   "goalDist": 5,
+   "rx": 193.99,
+   "ry": 500.0
   },
   "9,39": {
    "t": "land",
    "region": "fort",
-   "goalDist": 6
+   "goalDist": 6,
+   "rx": 207.85,
+   "ry": 500.0
   },
   "10,39": {
    "t": "land",
    "region": "fort",
-   "goalDist": 7
+   "goalDist": 7,
+   "rx": 221.7,
+   "ry": 500.0
   },
   "11,39": {
    "t": "land",
    "region": "fort",
-   "goalDist": 8
-  },
-  "12,39": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 9
-  },
-  "5,40": {
-   "t": "sea",
-   "region": "fort",
-   "goalDist": null
-  },
-  "6,40": {
-   "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "goalDist": 8,
+   "rx": 235.56,
+   "ry": 500.0
   },
   "7,40": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 173.21,
+   "ry": 512.0
   },
   "8,40": {
-   "t": "sea",
+   "t": "land",
    "region": "fort",
-   "goalDist": null
+   "goalDist": 6,
+   "rx": 187.06,
+   "ry": 512.0
   },
   "9,40": {
    "t": "land",
    "region": "fort",
-   "goalDist": 6
+   "goalDist": 6,
+   "rx": 200.92,
+   "ry": 512.0
   },
   "10,40": {
    "t": "land",
    "region": "fort",
-   "goalDist": 7
+   "goalDist": 7,
+   "rx": 214.77,
+   "ry": 512.0
   },
   "11,40": {
    "t": "land",
    "region": "fort",
-   "goalDist": 8
-  },
-  "12,40": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 9
-  },
-  "13,40": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 10
-  },
-  "4,41": {
-   "t": "sea",
-   "region": "fort",
-   "goalDist": null
-  },
-  "5,41": {
-   "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "goalDist": 8,
+   "rx": 228.63,
+   "ry": 512.0
   },
   "6,41": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 166.28,
+   "ry": 524.0
   },
   "7,41": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 180.13,
+   "ry": 524.0
   },
   "8,41": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 193.99,
+   "ry": 524.0
   },
   "9,41": {
    "t": "land",
    "region": "fort",
-   "goalDist": 7
+   "goalDist": 7,
+   "rx": 207.85,
+   "ry": 524.0
   },
   "10,41": {
    "t": "land",
    "region": "fort",
-   "goalDist": 8
+   "goalDist": 8,
+   "rx": 221.7,
+   "ry": 524.0
   },
   "11,41": {
    "t": "land",
    "region": "fort",
-   "goalDist": 9
-  },
-  "12,41": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 10
-  },
-  "5,42": {
-   "t": "sea",
-   "region": "fort",
-   "goalDist": null
-  },
-  "6,42": {
-   "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "goalDist": 9,
+   "rx": 235.56,
+   "ry": 524.0
   },
   "7,42": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 173.21,
+   "ry": 536.0
   },
   "8,42": {
    "t": "sea",
-   "region": "fort",
-   "goalDist": null
+   "region": "sea",
+   "goalDist": null,
+   "rx": 187.06,
+   "ry": 536.0
   },
   "9,42": {
-   "t": "sea",
+   "t": "land",
    "region": "fort",
-   "goalDist": null
+   "goalDist": 8,
+   "rx": 200.92,
+   "ry": 536.0
   },
   "10,42": {
    "t": "land",
    "region": "fort",
-   "goalDist": 8
+   "goalDist": 8,
+   "rx": 214.77,
+   "ry": 536.0
   },
   "11,42": {
    "t": "land",
    "region": "fort",
-   "goalDist": 9
-  },
-  "12,42": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 10
-  },
-  "13,42": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 11
+   "goalDist": 9,
+   "rx": 228.63,
+   "ry": 536.0
   },
   "9,43": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 9
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 207.85,
+   "ry": 548.0
   },
   "10,43": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 9
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 221.7,
+   "ry": 548.0
   },
   "11,43": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 10
-  },
-  "12,43": {
-   "t": "land",
-   "region": "fort",
-   "goalDist": 11
+   "t": "sea",
+   "region": "sea",
+   "goalDist": null,
+   "rx": 235.56,
+   "ry": 548.0
   }
  },
  "checkpoints": [
   {
    "kind": "start",
    "label": "BAŞLANGIÇ",
-   "hex": "4,2",
-   "goalDist": 55,
+   "hex": "3,2",
+   "goalDist": 60,
    "source": "Doğuş odası; kapı 6. sn açılır"
   },
   {
    "kind": "hold",
    "label": "1 · Park kapısı 20sn",
-   "hex": "19,14",
-   "goalDist": 34,
+   "hex": "18,14",
+   "goalDist": 39,
    "source": "trigger_first: \"GATE OPEN IN 20 SEC\""
   },
   {
    "kind": "hold",
    "label": "2 · Köy 40sn",
-   "hex": "22,21",
-   "goalDist": 27,
+   "hex": "21,21",
+   "goalDist": 31,
    "source": "vesnice: \"DEFEND VILLAGE FOR 40 SEC\""
   },
   {
    "kind": "hold",
    "label": "3 · Atlar 10sn",
-   "hex": "25,34",
-   "goalDist": 19,
+   "hex": "24,34",
+   "goalDist": 21,
    "source": "kone_start: \"HORSES LEAVING IN 10 SEC\""
   },
   {
    "kind": "item",
    "label": "4 · 4 Top (kapı 18sn)",
-   "hex": "11,35",
-   "goalDist": 6,
+   "hex": "10,35",
+   "goalDist": 7,
    "source": "trigger_predpevnosti: \"ACTIVATE 4 CANNONS\" / \"GATE IS CLOSING IN 18 SEC\""
   },
   {
    "kind": "hold",
    "label": "5 · Hapishane 25sn",
-   "hex": "9,39",
-   "goalDist": 6,
+   "hex": "8,39",
+   "goalDist": 5,
    "source": "\"DEFEND THE PRISON\" / kırılır +25sn \"RUN TO THE BLACK PEARL\""
   },
   {
    "kind": "goal",
    "label": "6 · Black Pearl 45sn (BİTİŞ)",
-   "hex": "6,35",
+   "hex": "5,35",
    "goalDist": 0,
    "source": "\"YOU HAVE TO DEFEND A BLACK PEARL 45 SEC\" -> level1_konec"
   }

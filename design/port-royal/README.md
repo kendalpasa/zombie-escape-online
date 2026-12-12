@@ -39,3 +39,15 @@ Tek yol, başı ve sonu belli; dar koridorlar 1 halka genişletildi. 414 altıge
 7. Black Pearl — 45 sn savunma → BİTİŞ
 
 `python3 stage1.py <cikti klasoru> <radar klasoru>`
+
+### Bölüm 1 tahta tasarımı — `stage1_board.jpg` (+ `stage1_board.json`)
+Tasarım haritanın kendi geometrisinden üretildi:
+- Zemin malzemeleri BSP'deki yukarı bakan yüzlerin dokularından: çim (park), parke taşı (cadde/köy),
+  taş döşeme (Liman Evi, kale), ahşap (gemi, kapı, hapishane), deniz, çatılar (ahşap kiremit).
+- Radarda "meydan" gibi görünen koyu blok aslında çatı; gerçek yol aradaki sokaklar. Tahta buna göre düzeltildi.
+- Ağaç, palmiye, fıçı, sandık, top, meşale, saman, kütük, sandal konumları BSP static prop'larından.
+- Black Pearl gövdesi BSP'deki güverte konumuna, iskele Jack'in path_track yoluna (y=474) oturuyor.
+- Bu bölümde kapalı olan yan sokaklar soluk/gri.
+- `stage1_board.json`: altıgen merkezini (`rx`,`ry` radar px) resim pikseline çeviren dönüşüm.
+
+Yeniden üretmek: `python3 masks.py 5` → `python3 stage1.py <cikti> <radar>` → `python3 art1.py <radar>/ stage1.json <cikti>`

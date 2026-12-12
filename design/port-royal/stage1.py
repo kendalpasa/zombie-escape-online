@@ -4,7 +4,32 @@ from collections import deque, Counter
 from PIL import Image, ImageDraw, ImageFont
 OUT=sys.argv[1]; SP=sys.argv[2] if len(sys.argv)>2 else './'
 R=8.0; w=math.sqrt(3)*R; h=1.5*R
-cells=json.load(open(SP+'hex_8b.png.json'))
+import numpy as np
+MK=np.load(SP+'masks_4.npz'); FLO=MK['flo']; MX0,MY0,MS=float(MK['X0']),float(MK['Y0']),float(MK['S'])
+RAD=json.load(open(SP+'hex_8b.png.json'))
+def coverage(cx,cy):
+    tot=hit=wat=0
+    for dx in range(-6,7,2):
+        for dy in range(-6,7,2):
+            if dx*dx+dy*dy>40: continue
+            px=int((cx+dx-MX0)*MS); py=int((cy+dy-MY0)*MS); tot+=1
+            if 0<=px<FLO.shape[1] and 0<=py<FLO.shape[0]:
+                v=FLO[py,px]
+                if v in (1,2,3,4,5): hit+=1
+                elif v==6: wat+=1
+    return hit/tot, wat/tot
+cells=[]
+for r in range(0,80):
+    for q in range(0,40):
+        cx,cy=(q*math.sqrt(3)*8+(math.sqrt(3)*4 if r%2 else 0)+math.sqrt(3)*4, r*12+8)
+        if not(40<cx<440 and 15<cy<580): continue
+        L,Wt=coverage(cx,cy)
+        if L>=0.3: cells.append((r,q,cx,cy,'L'))
+        elif Wt>=0.5: cells.append((r,q,cx,cy,'W'))
+# park goleti: radarda mavi olan park altigenleri
+pond={(r,q) for r,q,cx,cy,t in RAD if t=='W' and cx<330 and 100<cy<240}
+cells=[(r,q,cx,cy,'W' if (r,q) in pond else t) for r,q,cx,cy,t in cells]
+
 def center(r,q): return (q*w+(w/2 if r%2 else 0)+w/2, r*h+R)
 def nb(r,q):
     d=[(0,1),(0,-1),(-1,0),(-1,1),(1,0),(1,1)] if r%2 else [(0,1),(0,-1),(-1,-1),(-1,0),(1,-1),(1,0)]
@@ -19,13 +44,14 @@ def cell_at(x,y):
     return best[1]
 # Level 1 bolgeleri (radar px). Sira = oyuncularin gectigi sira.
 REG=[
- ('spawn','Liman Evi',          lambda x,y: x<215 and y<135),
- ('park','Park ve Gölet',       lambda x,y: x<350 and 100<=y<240),
- ('street','Ana Cadde',         lambda x,y: 350<=x<=410 and 190<=y<258),
- ('village','Köy',              lambda x,y: 350<=x<=410 and 258<=y<352),
- ('square','Ahırlar Meydanı',   lambda x,y: 345<=x<=420 and 352<=y<478),
- ('weststr','Batı Caddesi',     lambda x,y: 245<x<345 and 425<y<478),
- ('fort','Batı Kalesi',         lambda x,y: x<=245 and 420<y<=548),
+ ('spawn','Liman Evi',          lambda x,y: x<215 and y<95),
+ ('park','Park ve Gölet',       lambda x,y: x<362 and 95<=y<240),
+ ('street','Ana Cadde',         lambda x,y: 362<=x<=400 and 160<=y<258),
+ ('village','Köy',              lambda x,y: 355<=x<=412 and 258<=y<345),
+ ('square','Ahırlar Sokağı',    lambda x,y: 355<=x<=418 and 345<=y<430),
+ ('weststr','Batı Caddesi',     lambda x,y: 240<x<=418 and 430<=y<=456),
+ ('fort','Batı Kalesi',         lambda x,y: 160<=x<=240 and 425<y<=548),
+ ('ship','Black Pearl',         lambda x,y: 130<=x<160 and 430<y<=510),
 ]
 ORDER=[r[0] for r in REG]
 def region(x,y):
@@ -37,7 +63,7 @@ T={}
 for r,q,cx,cy,t in cells:
     if region(cx,cy): T[(r,q)]=t
 # park -> kale arasi ince baglantilar (radarda 1 altigenden dar)
-for (x0,y0),(x1,y1) in [((108,120),(108,150)),((330,205),(372,205))]:
+for (x0,y0),(x1,y1) in [((156,474),(198,474))]:  # Black Pearl iskelesi (Jack'in yolu)
     n=int(max(abs(x1-x0),abs(y1-y0))/3)+1
     for i in range(n+1):
         k=cell_at(x0+(x1-x0)*i/n,y0+(y1-y0)*i/n); T[k]='L'
@@ -49,9 +75,8 @@ def widen(T,ok):
         for n in nb(*k):
             if n not in T: add.append(n)
     for n in add: T[n]='L'
-narrow=lambda x,y: region(x,y) in ('street','village','weststr') or (region(x,y)=='square' and y>430)
+narrow=lambda x,y: region(x,y) in ('street','village','square','weststr')
 widen(T,narrow)
-widen(T,lambda x,y: 345<x<420 and 335<y<375)  # koy -> meydan boynu
 L={k for k,t in T.items() if t=='L'}
 # sadece baslangica bagli kara kalsin
 SPEC=[
@@ -83,18 +108,6 @@ print('kara',len(L),'deniz',sum(1 for t in T.values() if t=='W'),'baslangic->bit
 band=Counter(dist.values()); print('en dar bant',min(band.values()),'ortalama',round(len(L)/len(band),1))
 rmin=min(k[0] for k in T); qmin=min(k[1] for k in T); rmin-=rmin%2
 kid=lambda k: f"{k[1]-qmin},{k[0]-rmin}"
-data={'name':'Port Royal — Bölüm 1 (Jack Sparrow\'u kurtar)','source':'ze_Pirates_Port_Royal_v3_6, LEVEL 1 tetikleyicileri (saving_relay1)',
- 'grid':'pointy-top, odd-r offset ("col,row"), 1 altıgen ≈ 8 radar px ≈ 266 Hammer birimi','dice':{'human':'d12','zombie':'d20'},
- 'start':kid(start),'goal':kid(goal),'shortestPath':dist[start],
- 'regions':{rid:NAME[rid] for rid in ORDER},'hexes':{},'checkpoints':[]}
-for k,t in sorted(T.items()):
-    cx,cy=center(*k)
-    data['hexes'][kid(k)]={'t':'land' if t=='L' else 'sea','region':region(cx,cy) or 'edge','goalDist':dist.get(k)}
-for kind,lab,x,y,note in SPEC:
-    data['checkpoints'].append({'kind':kind,'label':lab,'hex':kid(sp[lab]),'goalDist':dist[sp[lab]],'source':note})
-json.dump(data,open(OUT+'/stage1.json','w'),ensure_ascii=False,indent=1)
-COL={'spawn':(230,200,90),'park':(110,170,90),'street':(175,165,145),'village':(195,145,95),'square':(205,185,125),'weststr':(165,155,130),'fort':(155,115,95)}
-KC={'start':(60,220,90),'hold':(235,70,60),'item':(240,160,30),'goal':(255,215,0)}
 def reg_of(k):
     x,y=center(*k); r=region(x,y)
     if r: return r
@@ -102,6 +115,18 @@ def reg_of(k):
     for n in nb(*k):
         if n in T and region(*center(*n)): return region(*center(*n))
     return 'street'
+data={'name':'Port Royal — Bölüm 1 (Jack Sparrow\'u kurtar)','source':'ze_Pirates_Port_Royal_v3_6, LEVEL 1 tetikleyicileri (saving_relay1)',
+ 'grid':'pointy-top, odd-r offset ("col,row"), R=8 radar px (≈266 Hammer birimi); rx/ry = radar px','dice':{'human':'d12','zombie':'d20'},
+ 'start':kid(start),'goal':kid(goal),'shortestPath':dist[start],
+ 'regions':{rid:NAME[rid] for rid in ORDER},'hexes':{},'checkpoints':[]}
+for k,t in sorted(T.items()):
+    cx,cy=center(*k)
+    data['hexes'][kid(k)]={'t':'land' if t=='L' else 'sea','region':reg_of(k) if t=='L' else 'sea','goalDist':dist.get(k),'rx':round(cx,2),'ry':round(cy,2)}
+for kind,lab,x,y,note in SPEC:
+    data['checkpoints'].append({'kind':kind,'label':lab,'hex':kid(sp[lab]),'goalDist':dist[sp[lab]],'source':note})
+json.dump(data,open(OUT+'/stage1.json','w'),ensure_ascii=False,indent=1)
+COL={'spawn':(230,200,90),'park':(110,170,90),'street':(175,165,145),'village':(195,145,95),'square':(205,185,125),'ship':(120,85,55),'weststr':(165,155,130),'fort':(155,115,95)}
+KC={'start':(60,220,90),'hold':(235,70,60),'item':(240,160,30),'goal':(255,215,0)}
 # crop to the stage area
 xs=[center(*k)[0] for k in T]; ys=[center(*k)[1] for k in T]
 x0,y0=min(xs)-30,min(ys)-60; x1,y1=max(xs)+40,max(ys)+30
