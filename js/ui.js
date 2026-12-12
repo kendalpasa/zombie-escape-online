@@ -1,6 +1,6 @@
 // Rendering: board, two-sided pawns, dice, side panels, lobby, modals.
-import * as E from './engine.js?v=20261209e';
-import { key, parse, MAPS } from './map.js?v=20261209e';
+import * as E from './engine.js?v=20261212a';
+import { key, parse, MAPS } from './map.js?v=20261212a';
 
 export const $ = (s) => document.querySelector(s);
 const esc = (t) => String(t).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));

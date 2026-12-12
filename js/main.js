@@ -1,8 +1,8 @@
 // App controller: screens, host game loop (authoritative), bots, networking glue.
-import * as E from './engine.js?v=20261209e';
-import { botDecide, botReactions } from './bot.js?v=20261209e';
-import { hostRoom, joinRoom } from './net.js?v=20261209e';
-import * as UI from './ui.js?v=20261209e';
+import * as E from './engine.js?v=20261212a';
+import { botDecide, botReactions } from './bot.js?v=20261212a';
+import { hostRoom, joinRoom } from './net.js?v=20261212a';
+import * as UI from './ui.js?v=20261212a';
 
 const { $ } = UI;
 const app = {

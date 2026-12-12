@@ -5,7 +5,7 @@
 // catch this turn, preferring paths that run over several humans.
 import {
   GOAL_DIST, MAX_AMMO, activeId, humans, zombies, reach, pathTo, lineOfSight, pushTarget,
-} from './engine.js?v=20261209e';
+} from './engine.js?v=20261212a';
 
 const FAR = 99;
 const distMap = (s, from) => reach(s, from, FAR).dist;

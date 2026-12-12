@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=20261209e">
+  <link rel="stylesheet" href="css/style.css?v=20261212a">
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
 </head>
 <body>
@@ -33,7 +33,6 @@
         <button id="btn-join" class="btn primary">Katıl</button>
       </div>
       <p id="menu-status" class="status-line"></p>
-      <button class="btn link" data-open-rules>Kurallar</button>
     </div>
   </section>
 
@@ -52,7 +51,7 @@
       </header>
       <div class="lobby-body">
         <div class="lobby-players">
-          <h2>Harita</h2>
+          <div class="map-head"><h2>Harita</h2><button class="btn small" data-open-rules>Bu haritanın kuralları</button></div>
           <div id="map-picker" class="map-picker"></div>
           <p id="map-hint" class="muted small"></p>
           <h2>Oyuncular <span id="lobby-count" class="muted"></span></h2>
@@ -141,6 +140,6 @@
   </div>
   <div id="toasts" class="toasts"></div>
 
-  <script type="module" src="js/main.js?v=20261209e"></script>
+  <script type="module" src="js/main.js?v=20261212a"></script>
 </body>
 </html>

@@ -439,3 +439,5 @@ input::placeholder { color: #6f7262; }
 .menu-card { padding-top: 22px; }
 .brand { display: flex; align-items: center; gap: 8px; }
 .brand img { width: 34px; height: auto; }
+.map-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+.map-head h2 { margin: 0; }

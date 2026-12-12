@@ -1,0 +1,4000 @@
+{
+ "name": "Port Royal (altıgen)",
+ "source": "ze_Pirates_Port_Royal_v3_6 radar (overview) – 1 altıgen ≈ 11 radar px ≈ 366 Hammer birimi",
+ "grid": "pointy-top, odd-r offset (\"col,row\")",
+ "dice": {
+  "human": "d12",
+  "zombie": "d20"
+ },
+ "regions": {
+  "spawn": "Liman Evi (Başlangıç)",
+  "park": "Park ve Gölet",
+  "harbN": "Kuzey Limanı",
+  "house": "Konaklar",
+  "coast": "Kuzeydoğu Sahil Yolu",
+  "street": "Ana Cadde",
+  "village": "Köy",
+  "plaza": "Çeşmeli Meydan",
+  "weststr": "Batı Caddesi",
+  "fort": "Batı Kalesi / Hapishane",
+  "pier": "Güney İskelesi",
+  "eroad": "Doğu Yolu",
+  "bridge": "Köprü Geçidi",
+  "beach": "Doğu Plajı",
+  "island": "Ada (Seviye 2)",
+  "kraken": "Kraken Denizi / Hazine Mağarası",
+  "pcave": "Korsan Mağarası / Hazine Odası"
+ },
+ "hexes": {
+  "18,1": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 400.1,
+   "ry": 27.5
+  },
+  "19,1": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 419.2,
+   "ry": 27.5
+  },
+  "20,1": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 438.2,
+   "ry": 27.5
+  },
+  "21,1": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 457.3,
+   "ry": 27.5
+  },
+  "22,1": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 476.3,
+   "ry": 27.5
+  },
+  "23,1": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 495.4,
+   "ry": 27.5
+  },
+  "2,2": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 85.7,
+   "ry": 44.0
+  },
+  "3,2": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 104.8,
+   "ry": 44.0
+  },
+  "4,2": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 123.8,
+   "ry": 44.0
+  },
+  "5,2": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 142.9,
+   "ry": 44.0
+  },
+  "18,2": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 390.6,
+   "ry": 44.0
+  },
+  "19,2": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 409.6,
+   "ry": 44.0
+  },
+  "20,2": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 428.7,
+   "ry": 44.0
+  },
+  "21,2": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 447.7,
+   "ry": 44.0
+  },
+  "22,2": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 466.8,
+   "ry": 44.0
+  },
+  "23,2": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 485.8,
+   "ry": 44.0
+  },
+  "24,2": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 504.9,
+   "ry": 44.0
+  },
+  "1,3": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 76.2,
+   "ry": 60.5
+  },
+  "2,3": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 95.3,
+   "ry": 60.5
+  },
+  "3,3": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 114.3,
+   "ry": 60.5
+  },
+  "4,3": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 133.4,
+   "ry": 60.5
+  },
+  "18,3": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 400.1,
+   "ry": 60.5
+  },
+  "19,3": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 419.2,
+   "ry": 60.5
+  },
+  "20,3": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 438.2,
+   "ry": 60.5
+  },
+  "21,3": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 457.3,
+   "ry": 60.5
+  },
+  "22,3": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 476.3,
+   "ry": 60.5
+  },
+  "23,3": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 495.4,
+   "ry": 60.5
+  },
+  "24,3": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 514.4,
+   "ry": 60.5
+  },
+  "2,4": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 85.7,
+   "ry": 77.0
+  },
+  "3,4": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 104.8,
+   "ry": 77.0
+  },
+  "4,4": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 123.8,
+   "ry": 77.0
+  },
+  "5,4": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 142.9,
+   "ry": 77.0
+  },
+  "18,4": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 390.6,
+   "ry": 77.0
+  },
+  "19,4": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 409.6,
+   "ry": 77.0
+  },
+  "20,4": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 428.7,
+   "ry": 77.0
+  },
+  "21,4": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 447.7,
+   "ry": 77.0
+  },
+  "22,4": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 466.8,
+   "ry": 77.0
+  },
+  "23,4": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 485.8,
+   "ry": 77.0
+  },
+  "24,4": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 504.9,
+   "ry": 77.0
+  },
+  "25,4": {
+   "t": "land",
+   "region": "coast",
+   "rx": 523.9,
+   "ry": 77.0
+  },
+  "26,4": {
+   "t": "land",
+   "region": "coast",
+   "rx": 543.0,
+   "ry": 77.0
+  },
+  "27,4": {
+   "t": "land",
+   "region": "coast",
+   "rx": 562.1,
+   "ry": 77.0
+  },
+  "1,5": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 76.2,
+   "ry": 93.5
+  },
+  "2,5": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 95.3,
+   "ry": 93.5
+  },
+  "3,5": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 114.3,
+   "ry": 93.5
+  },
+  "4,5": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 133.4,
+   "ry": 93.5
+  },
+  "5,5": {
+   "t": "land",
+   "region": "spawn",
+   "rx": 152.4,
+   "ry": 93.5
+  },
+  "18,5": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 400.1,
+   "ry": 93.5
+  },
+  "19,5": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 419.2,
+   "ry": 93.5
+  },
+  "20,5": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 438.2,
+   "ry": 93.5
+  },
+  "21,5": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 457.3,
+   "ry": 93.5
+  },
+  "22,5": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 476.3,
+   "ry": 93.5
+  },
+  "23,5": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 495.4,
+   "ry": 93.5
+  },
+  "24,5": {
+   "t": "land",
+   "region": "harbN",
+   "rx": 514.4,
+   "ry": 93.5
+  },
+  "25,5": {
+   "t": "land",
+   "region": "coast",
+   "rx": 533.5,
+   "ry": 93.5
+  },
+  "26,5": {
+   "t": "land",
+   "region": "coast",
+   "rx": 552.5,
+   "ry": 93.5
+  },
+  "27,5": {
+   "t": "land",
+   "region": "coast",
+   "rx": 571.6,
+   "ry": 93.5
+  },
+  "28,5": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 590.6,
+   "ry": 93.5
+  },
+  "29,5": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 609.7,
+   "ry": 93.5
+  },
+  "2,6": {
+   "t": "land",
+   "region": "park",
+   "rx": 85.7,
+   "ry": 110.0
+  },
+  "3,6": {
+   "t": "land",
+   "region": "park",
+   "rx": 104.8,
+   "ry": 110.0
+  },
+  "4,6": {
+   "t": "land",
+   "region": "park",
+   "rx": 123.8,
+   "ry": 110.0
+  },
+  "5,6": {
+   "t": "land",
+   "region": "park",
+   "rx": 142.9,
+   "ry": 110.0
+  },
+  "6,6": {
+   "t": "land",
+   "region": "park",
+   "rx": 161.9,
+   "ry": 110.0
+  },
+  "7,6": {
+   "t": "land",
+   "region": "park",
+   "rx": 181.0,
+   "ry": 110.0
+  },
+  "17,6": {
+   "t": "land",
+   "region": "street",
+   "rx": 371.5,
+   "ry": 110.0
+  },
+  "18,6": {
+   "t": "land",
+   "region": "street",
+   "rx": 390.6,
+   "ry": 110.0
+  },
+  "28,6": {
+   "t": "land",
+   "region": "coast",
+   "rx": 581.1,
+   "ry": 110.0
+  },
+  "29,6": {
+   "t": "land",
+   "region": "coast",
+   "rx": 600.2,
+   "ry": 110.0
+  },
+  "30,6": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 619.2,
+   "ry": 110.0
+  },
+  "1,7": {
+   "t": "land",
+   "region": "park",
+   "rx": 76.2,
+   "ry": 126.5
+  },
+  "2,7": {
+   "t": "land",
+   "region": "park",
+   "rx": 95.3,
+   "ry": 126.5
+  },
+  "3,7": {
+   "t": "land",
+   "region": "park",
+   "rx": 114.3,
+   "ry": 126.5
+  },
+  "4,7": {
+   "t": "land",
+   "region": "park",
+   "rx": 133.4,
+   "ry": 126.5
+  },
+  "5,7": {
+   "t": "land",
+   "region": "park",
+   "rx": 152.4,
+   "ry": 126.5
+  },
+  "6,7": {
+   "t": "land",
+   "region": "park",
+   "rx": 171.5,
+   "ry": 126.5
+  },
+  "7,7": {
+   "t": "land",
+   "region": "park",
+   "rx": 190.5,
+   "ry": 126.5
+  },
+  "16,7": {
+   "t": "land",
+   "region": "street",
+   "rx": 362.0,
+   "ry": 126.5
+  },
+  "17,7": {
+   "t": "land",
+   "region": "street",
+   "rx": 381.1,
+   "ry": 126.5
+  },
+  "28,7": {
+   "t": "land",
+   "region": "coast",
+   "rx": 590.6,
+   "ry": 126.5
+  },
+  "29,7": {
+   "t": "land",
+   "region": "coast",
+   "rx": 609.7,
+   "ry": 126.5
+  },
+  "30,7": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 628.7,
+   "ry": 126.5
+  },
+  "2,8": {
+   "t": "land",
+   "region": "park",
+   "rx": 85.7,
+   "ry": 143.0
+  },
+  "3,8": {
+   "t": "land",
+   "region": "park",
+   "rx": 104.8,
+   "ry": 143.0
+  },
+  "4,8": {
+   "t": "land",
+   "region": "park",
+   "rx": 123.8,
+   "ry": 143.0
+  },
+  "5,8": {
+   "t": "land",
+   "region": "park",
+   "rx": 142.9,
+   "ry": 143.0
+  },
+  "6,8": {
+   "t": "land",
+   "region": "park",
+   "rx": 161.9,
+   "ry": 143.0
+  },
+  "7,8": {
+   "t": "land",
+   "region": "park",
+   "rx": 181.0,
+   "ry": 143.0
+  },
+  "17,8": {
+   "t": "land",
+   "region": "street",
+   "rx": 371.5,
+   "ry": 143.0
+  },
+  "18,8": {
+   "t": "land",
+   "region": "street",
+   "rx": 390.6,
+   "ry": 143.0
+  },
+  "23,8": {
+   "t": "land",
+   "region": "house",
+   "rx": 485.8,
+   "ry": 143.0
+  },
+  "29,8": {
+   "t": "land",
+   "region": "coast",
+   "rx": 600.2,
+   "ry": 143.0
+  },
+  "30,8": {
+   "t": "land",
+   "region": "coast",
+   "rx": 619.2,
+   "ry": 143.0
+  },
+  "31,8": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 638.3,
+   "ry": 143.0
+  },
+  "1,9": {
+   "t": "land",
+   "region": "park",
+   "rx": 76.2,
+   "ry": 159.5
+  },
+  "2,9": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 95.3,
+   "ry": 159.5
+  },
+  "3,9": {
+   "t": "land",
+   "region": "park",
+   "rx": 114.3,
+   "ry": 159.5
+  },
+  "4,9": {
+   "t": "land",
+   "region": "park",
+   "rx": 133.4,
+   "ry": 159.5
+  },
+  "5,9": {
+   "t": "land",
+   "region": "park",
+   "rx": 152.4,
+   "ry": 159.5
+  },
+  "6,9": {
+   "t": "land",
+   "region": "park",
+   "rx": 171.5,
+   "ry": 159.5
+  },
+  "7,9": {
+   "t": "land",
+   "region": "park",
+   "rx": 190.5,
+   "ry": 159.5
+  },
+  "17,9": {
+   "t": "land",
+   "region": "street",
+   "rx": 381.1,
+   "ry": 159.5
+  },
+  "22,9": {
+   "t": "land",
+   "region": "house",
+   "rx": 476.3,
+   "ry": 159.5
+  },
+  "23,9": {
+   "t": "land",
+   "region": "house",
+   "rx": 495.4,
+   "ry": 159.5
+  },
+  "28,9": {
+   "t": "land",
+   "region": "coast",
+   "rx": 590.6,
+   "ry": 159.5
+  },
+  "29,9": {
+   "t": "land",
+   "region": "coast",
+   "rx": 609.7,
+   "ry": 159.5
+  },
+  "30,9": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 628.7,
+   "ry": 159.5
+  },
+  "2,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 85.7,
+   "ry": 176.0
+  },
+  "3,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 104.8,
+   "ry": 176.0
+  },
+  "4,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 123.8,
+   "ry": 176.0
+  },
+  "5,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 142.9,
+   "ry": 176.0
+  },
+  "6,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 161.9,
+   "ry": 176.0
+  },
+  "7,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 181.0,
+   "ry": 176.0
+  },
+  "8,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 200.1,
+   "ry": 176.0
+  },
+  "9,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 219.1,
+   "ry": 176.0
+  },
+  "10,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 238.2,
+   "ry": 176.0
+  },
+  "11,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 257.2,
+   "ry": 176.0
+  },
+  "12,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 276.3,
+   "ry": 176.0
+  },
+  "13,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 295.3,
+   "ry": 176.0
+  },
+  "14,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 314.4,
+   "ry": 176.0
+  },
+  "15,10": {
+   "t": "land",
+   "region": "park",
+   "rx": 333.4,
+   "ry": 176.0
+  },
+  "16,10": {
+   "t": "land",
+   "region": "street",
+   "rx": 352.5,
+   "ry": 176.0
+  },
+  "17,10": {
+   "t": "land",
+   "region": "street",
+   "rx": 371.5,
+   "ry": 176.0
+  },
+  "18,10": {
+   "t": "land",
+   "region": "street",
+   "rx": 390.6,
+   "ry": 176.0
+  },
+  "19,10": {
+   "t": "land",
+   "region": "house",
+   "rx": 409.6,
+   "ry": 176.0
+  },
+  "20,10": {
+   "t": "land",
+   "region": "house",
+   "rx": 428.7,
+   "ry": 176.0
+  },
+  "21,10": {
+   "t": "land",
+   "region": "house",
+   "rx": 447.7,
+   "ry": 176.0
+  },
+  "22,10": {
+   "t": "land",
+   "region": "house",
+   "rx": 466.8,
+   "ry": 176.0
+  },
+  "23,10": {
+   "t": "land",
+   "region": "house",
+   "rx": 485.8,
+   "ry": 176.0
+  },
+  "29,10": {
+   "t": "land",
+   "region": "coast",
+   "rx": 600.2,
+   "ry": 176.0
+  },
+  "30,10": {
+   "t": "land",
+   "region": "coast",
+   "rx": 619.2,
+   "ry": 176.0
+  },
+  "31,10": {
+   "t": "land",
+   "region": "coast",
+   "rx": 638.3,
+   "ry": 176.0
+  },
+  "1,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 76.2,
+   "ry": 192.5
+  },
+  "2,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 95.3,
+   "ry": 192.5
+  },
+  "3,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 114.3,
+   "ry": 192.5
+  },
+  "4,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 133.4,
+   "ry": 192.5
+  },
+  "5,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 152.4,
+   "ry": 192.5
+  },
+  "6,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 171.5,
+   "ry": 192.5
+  },
+  "7,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 190.5,
+   "ry": 192.5
+  },
+  "8,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 209.6,
+   "ry": 192.5
+  },
+  "9,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 228.6,
+   "ry": 192.5
+  },
+  "10,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 247.7,
+   "ry": 192.5
+  },
+  "11,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 266.7,
+   "ry": 192.5
+  },
+  "12,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 285.8,
+   "ry": 192.5
+  },
+  "13,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 304.8,
+   "ry": 192.5
+  },
+  "14,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 323.9,
+   "ry": 192.5
+  },
+  "15,11": {
+   "t": "land",
+   "region": "park",
+   "rx": 342.9,
+   "ry": 192.5
+  },
+  "16,11": {
+   "t": "land",
+   "region": "street",
+   "rx": 362.0,
+   "ry": 192.5
+  },
+  "17,11": {
+   "t": "land",
+   "region": "street",
+   "rx": 381.1,
+   "ry": 192.5
+  },
+  "18,11": {
+   "t": "land",
+   "region": "street",
+   "rx": 400.1,
+   "ry": 192.5
+  },
+  "19,11": {
+   "t": "land",
+   "region": "house",
+   "rx": 419.2,
+   "ry": 192.5
+  },
+  "20,11": {
+   "t": "land",
+   "region": "house",
+   "rx": 438.2,
+   "ry": 192.5
+  },
+  "21,11": {
+   "t": "land",
+   "region": "house",
+   "rx": 457.3,
+   "ry": 192.5
+  },
+  "22,11": {
+   "t": "land",
+   "region": "house",
+   "rx": 476.3,
+   "ry": 192.5
+  },
+  "28,11": {
+   "t": "land",
+   "region": "coast",
+   "rx": 590.6,
+   "ry": 192.5
+  },
+  "29,11": {
+   "t": "land",
+   "region": "coast",
+   "rx": 609.7,
+   "ry": 192.5
+  },
+  "30,11": {
+   "t": "land",
+   "region": "coast",
+   "rx": 628.7,
+   "ry": 192.5
+  },
+  "2,12": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 85.7,
+   "ry": 209.0
+  },
+  "3,12": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 104.8,
+   "ry": 209.0
+  },
+  "4,12": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 123.8,
+   "ry": 209.0
+  },
+  "5,12": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 142.9,
+   "ry": 209.0
+  },
+  "6,12": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 161.9,
+   "ry": 209.0
+  },
+  "7,12": {
+   "t": "land",
+   "region": "park",
+   "rx": 181.0,
+   "ry": 209.0
+  },
+  "8,12": {
+   "t": "land",
+   "region": "park",
+   "rx": 200.1,
+   "ry": 209.0
+  },
+  "9,12": {
+   "t": "land",
+   "region": "park",
+   "rx": 219.1,
+   "ry": 209.0
+  },
+  "10,12": {
+   "t": "land",
+   "region": "park",
+   "rx": 238.2,
+   "ry": 209.0
+  },
+  "11,12": {
+   "t": "land",
+   "region": "park",
+   "rx": 257.2,
+   "ry": 209.0
+  },
+  "12,12": {
+   "t": "land",
+   "region": "park",
+   "rx": 276.3,
+   "ry": 209.0
+  },
+  "13,12": {
+   "t": "land",
+   "region": "park",
+   "rx": 295.3,
+   "ry": 209.0
+  },
+  "14,12": {
+   "t": "land",
+   "region": "park",
+   "rx": 314.4,
+   "ry": 209.0
+  },
+  "15,12": {
+   "t": "land",
+   "region": "park",
+   "rx": 333.4,
+   "ry": 209.0
+  },
+  "16,12": {
+   "t": "land",
+   "region": "street",
+   "rx": 352.5,
+   "ry": 209.0
+  },
+  "17,12": {
+   "t": "land",
+   "region": "street",
+   "rx": 371.5,
+   "ry": 209.0
+  },
+  "18,12": {
+   "t": "land",
+   "region": "street",
+   "rx": 390.6,
+   "ry": 209.0
+  },
+  "29,12": {
+   "t": "land",
+   "region": "coast",
+   "rx": 600.2,
+   "ry": 209.0
+  },
+  "30,12": {
+   "t": "land",
+   "region": "coast",
+   "rx": 619.2,
+   "ry": 209.0
+  },
+  "31,12": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 638.3,
+   "ry": 209.0
+  },
+  "1,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 76.2,
+   "ry": 225.5
+  },
+  "2,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 95.3,
+   "ry": 225.5
+  },
+  "3,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 114.3,
+   "ry": 225.5
+  },
+  "4,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 133.4,
+   "ry": 225.5
+  },
+  "5,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 152.4,
+   "ry": 225.5
+  },
+  "6,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 171.5,
+   "ry": 225.5
+  },
+  "7,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 190.5,
+   "ry": 225.5
+  },
+  "8,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 209.6,
+   "ry": 225.5
+  },
+  "9,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 228.6,
+   "ry": 225.5
+  },
+  "10,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 247.7,
+   "ry": 225.5
+  },
+  "11,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 266.7,
+   "ry": 225.5
+  },
+  "12,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 285.8,
+   "ry": 225.5
+  },
+  "13,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 304.8,
+   "ry": 225.5
+  },
+  "14,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 323.9,
+   "ry": 225.5
+  },
+  "15,13": {
+   "t": "land",
+   "region": "park",
+   "rx": 342.9,
+   "ry": 225.5
+  },
+  "16,13": {
+   "t": "land",
+   "region": "street",
+   "rx": 362.0,
+   "ry": 225.5
+  },
+  "17,13": {
+   "t": "land",
+   "region": "street",
+   "rx": 381.1,
+   "ry": 225.5
+  },
+  "28,13": {
+   "t": "land",
+   "region": "coast",
+   "rx": 590.6,
+   "ry": 225.5
+  },
+  "29,13": {
+   "t": "land",
+   "region": "coast",
+   "rx": 609.7,
+   "ry": 225.5
+  },
+  "30,13": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 628.7,
+   "ry": 225.5
+  },
+  "17,14": {
+   "t": "land",
+   "region": "street",
+   "rx": 371.5,
+   "ry": 242.0
+  },
+  "18,14": {
+   "t": "land",
+   "region": "street",
+   "rx": 390.6,
+   "ry": 242.0
+  },
+  "29,14": {
+   "t": "land",
+   "region": "coast",
+   "rx": 600.2,
+   "ry": 242.0
+  },
+  "30,14": {
+   "t": "land",
+   "region": "coast",
+   "rx": 619.2,
+   "ry": 242.0
+  },
+  "31,14": {
+   "t": "land",
+   "region": "coast",
+   "rx": 638.3,
+   "ry": 242.0
+  },
+  "16,15": {
+   "t": "land",
+   "region": "street",
+   "rx": 362.0,
+   "ry": 258.5
+  },
+  "17,15": {
+   "t": "land",
+   "region": "street",
+   "rx": 381.1,
+   "ry": 258.5
+  },
+  "29,15": {
+   "t": "land",
+   "region": "coast",
+   "rx": 609.7,
+   "ry": 258.5
+  },
+  "30,15": {
+   "t": "land",
+   "region": "coast",
+   "rx": 628.7,
+   "ry": 258.5
+  },
+  "17,16": {
+   "t": "land",
+   "region": "street",
+   "rx": 371.5,
+   "ry": 275.0
+  },
+  "18,16": {
+   "t": "land",
+   "region": "street",
+   "rx": 390.6,
+   "ry": 275.0
+  },
+  "29,16": {
+   "t": "land",
+   "region": "coast",
+   "rx": 600.2,
+   "ry": 275.0
+  },
+  "30,16": {
+   "t": "land",
+   "region": "coast",
+   "rx": 619.2,
+   "ry": 275.0
+  },
+  "31,16": {
+   "t": "land",
+   "region": "coast",
+   "rx": 638.3,
+   "ry": 275.0
+  },
+  "16,17": {
+   "t": "land",
+   "region": "street",
+   "rx": 362.0,
+   "ry": 291.5
+  },
+  "17,17": {
+   "t": "land",
+   "region": "street",
+   "rx": 381.1,
+   "ry": 291.5
+  },
+  "18,17": {
+   "t": "land",
+   "region": "street",
+   "rx": 400.1,
+   "ry": 291.5
+  },
+  "29,17": {
+   "t": "land",
+   "region": "coast",
+   "rx": 609.7,
+   "ry": 291.5
+  },
+  "30,17": {
+   "t": "land",
+   "region": "coast",
+   "rx": 628.7,
+   "ry": 291.5
+  },
+  "17,18": {
+   "t": "land",
+   "region": "village",
+   "rx": 371.5,
+   "ry": 308.0
+  },
+  "18,18": {
+   "t": "land",
+   "region": "village",
+   "rx": 390.6,
+   "ry": 308.0
+  },
+  "19,18": {
+   "t": "land",
+   "region": "village",
+   "rx": 409.6,
+   "ry": 308.0
+  },
+  "16,19": {
+   "t": "land",
+   "region": "village",
+   "rx": 362.0,
+   "ry": 324.5
+  },
+  "17,19": {
+   "t": "land",
+   "region": "village",
+   "rx": 381.1,
+   "ry": 324.5
+  },
+  "18,19": {
+   "t": "land",
+   "region": "village",
+   "rx": 400.1,
+   "ry": 324.5
+  },
+  "19,19": {
+   "t": "land",
+   "region": "village",
+   "rx": 419.2,
+   "ry": 324.5
+  },
+  "20,19": {
+   "t": "land",
+   "region": "village",
+   "rx": 438.2,
+   "ry": 324.5
+  },
+  "21,19": {
+   "t": "land",
+   "region": "village",
+   "rx": 457.3,
+   "ry": 324.5
+  },
+  "17,20": {
+   "t": "land",
+   "region": "village",
+   "rx": 371.5,
+   "ry": 341.0
+  },
+  "20,20": {
+   "t": "land",
+   "region": "village",
+   "rx": 428.7,
+   "ry": 341.0
+  },
+  "22,20": {
+   "t": "land",
+   "region": "village",
+   "rx": 466.8,
+   "ry": 341.0
+  },
+  "28,20": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 581.1,
+   "ry": 341.0
+  },
+  "29,20": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 600.2,
+   "ry": 341.0
+  },
+  "30,20": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 619.2,
+   "ry": 341.0
+  },
+  "41,20": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 828.8,
+   "ry": 341.0
+  },
+  "43,20": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 866.9,
+   "ry": 341.0
+  },
+  "44,20": {
+   "t": "land",
+   "region": "beach",
+   "rx": 885.9,
+   "ry": 341.0
+  },
+  "16,21": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 362.0,
+   "ry": 357.5
+  },
+  "17,21": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 381.1,
+   "ry": 357.5
+  },
+  "18,21": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 400.1,
+   "ry": 357.5
+  },
+  "19,21": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 419.2,
+   "ry": 357.5
+  },
+  "20,21": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 438.2,
+   "ry": 357.5
+  },
+  "22,21": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 476.3,
+   "ry": 357.5
+  },
+  "26,21": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 552.5,
+   "ry": 357.5
+  },
+  "27,21": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 571.6,
+   "ry": 357.5
+  },
+  "28,21": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 590.6,
+   "ry": 357.5
+  },
+  "29,21": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 609.7,
+   "ry": 357.5
+  },
+  "30,21": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 628.7,
+   "ry": 357.5
+  },
+  "40,21": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 819.3,
+   "ry": 357.5
+  },
+  "41,21": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 838.3,
+   "ry": 357.5
+  },
+  "42,21": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 857.4,
+   "ry": 357.5
+  },
+  "43,21": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 876.4,
+   "ry": 357.5
+  },
+  "44,21": {
+   "t": "land",
+   "region": "beach",
+   "rx": 895.5,
+   "ry": 357.5
+  },
+  "45,21": {
+   "t": "land",
+   "region": "beach",
+   "rx": 914.5,
+   "ry": 357.5
+  },
+  "46,21": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 933.6,
+   "ry": 357.5
+  },
+  "47,21": {
+   "t": "land",
+   "region": "beach",
+   "rx": 952.6,
+   "ry": 357.5
+  },
+  "16,22": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 352.5,
+   "ry": 374.0
+  },
+  "17,22": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 371.5,
+   "ry": 374.0
+  },
+  "18,22": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 390.6,
+   "ry": 374.0
+  },
+  "19,22": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 409.6,
+   "ry": 374.0
+  },
+  "20,22": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 428.7,
+   "ry": 374.0
+  },
+  "21,22": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 447.7,
+   "ry": 374.0
+  },
+  "22,22": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 466.8,
+   "ry": 374.0
+  },
+  "23,22": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 485.8,
+   "ry": 374.0
+  },
+  "24,22": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 504.9,
+   "ry": 374.0
+  },
+  "27,22": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 562.1,
+   "ry": 374.0
+  },
+  "28,22": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 581.1,
+   "ry": 374.0
+  },
+  "29,22": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 600.2,
+   "ry": 374.0
+  },
+  "30,22": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 619.2,
+   "ry": 374.0
+  },
+  "31,22": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 638.3,
+   "ry": 374.0
+  },
+  "32,22": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 657.3,
+   "ry": 374.0
+  },
+  "33,22": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 676.4,
+   "ry": 374.0
+  },
+  "34,22": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 695.4,
+   "ry": 374.0
+  },
+  "35,22": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 714.5,
+   "ry": 374.0
+  },
+  "36,22": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 733.5,
+   "ry": 374.0
+  },
+  "37,22": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 752.6,
+   "ry": 374.0
+  },
+  "38,22": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 771.6,
+   "ry": 374.0
+  },
+  "39,22": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 790.7,
+   "ry": 374.0
+  },
+  "40,22": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 809.7,
+   "ry": 374.0
+  },
+  "44,22": {
+   "t": "land",
+   "region": "beach",
+   "rx": 885.9,
+   "ry": 374.0
+  },
+  "45,22": {
+   "t": "land",
+   "region": "beach",
+   "rx": 905.0,
+   "ry": 374.0
+  },
+  "46,22": {
+   "t": "land",
+   "region": "beach",
+   "rx": 924.0,
+   "ry": 374.0
+  },
+  "47,22": {
+   "t": "land",
+   "region": "beach",
+   "rx": 943.1,
+   "ry": 374.0
+  },
+  "48,22": {
+   "t": "land",
+   "region": "beach",
+   "rx": 962.2,
+   "ry": 374.0
+  },
+  "16,23": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 362.0,
+   "ry": 390.5
+  },
+  "17,23": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 381.1,
+   "ry": 390.5
+  },
+  "18,23": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 400.1,
+   "ry": 390.5
+  },
+  "19,23": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 419.2,
+   "ry": 390.5
+  },
+  "20,23": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 438.2,
+   "ry": 390.5
+  },
+  "21,23": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 457.3,
+   "ry": 390.5
+  },
+  "22,23": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 476.3,
+   "ry": 390.5
+  },
+  "23,23": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 495.4,
+   "ry": 390.5
+  },
+  "26,23": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 552.5,
+   "ry": 390.5
+  },
+  "33,23": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 685.9,
+   "ry": 390.5
+  },
+  "34,23": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 704.9,
+   "ry": 390.5
+  },
+  "35,23": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 724.0,
+   "ry": 390.5
+  },
+  "37,23": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 762.1,
+   "ry": 390.5
+  },
+  "38,23": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 781.2,
+   "ry": 390.5
+  },
+  "40,23": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 819.3,
+   "ry": 390.5
+  },
+  "44,23": {
+   "t": "land",
+   "region": "beach",
+   "rx": 895.5,
+   "ry": 390.5
+  },
+  "45,23": {
+   "t": "land",
+   "region": "beach",
+   "rx": 914.5,
+   "ry": 390.5
+  },
+  "46,23": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 933.6,
+   "ry": 390.5
+  },
+  "47,23": {
+   "t": "land",
+   "region": "beach",
+   "rx": 952.6,
+   "ry": 390.5
+  },
+  "48,23": {
+   "t": "land",
+   "region": "beach",
+   "rx": 971.7,
+   "ry": 390.5
+  },
+  "16,24": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 352.5,
+   "ry": 407.0
+  },
+  "17,24": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 371.5,
+   "ry": 407.0
+  },
+  "18,24": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 390.6,
+   "ry": 407.0
+  },
+  "19,24": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 409.6,
+   "ry": 407.0
+  },
+  "20,24": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 428.7,
+   "ry": 407.0
+  },
+  "21,24": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 447.7,
+   "ry": 407.0
+  },
+  "22,24": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 466.8,
+   "ry": 407.0
+  },
+  "23,24": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 485.8,
+   "ry": 407.0
+  },
+  "24,24": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 504.9,
+   "ry": 407.0
+  },
+  "25,24": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 523.9,
+   "ry": 407.0
+  },
+  "26,24": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 543.0,
+   "ry": 407.0
+  },
+  "27,24": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 562.1,
+   "ry": 407.0
+  },
+  "28,24": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 581.1,
+   "ry": 407.0
+  },
+  "33,24": {
+   "t": "land",
+   "region": "eroad",
+   "rx": 676.4,
+   "ry": 407.0
+  },
+  "34,24": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 695.4,
+   "ry": 407.0
+  },
+  "35,24": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 714.5,
+   "ry": 407.0
+  },
+  "38,24": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 771.6,
+   "ry": 407.0
+  },
+  "44,24": {
+   "t": "land",
+   "region": "beach",
+   "rx": 885.9,
+   "ry": 407.0
+  },
+  "45,24": {
+   "t": "land",
+   "region": "beach",
+   "rx": 905.0,
+   "ry": 407.0
+  },
+  "46,24": {
+   "t": "land",
+   "region": "beach",
+   "rx": 924.0,
+   "ry": 407.0
+  },
+  "47,24": {
+   "t": "land",
+   "region": "beach",
+   "rx": 943.1,
+   "ry": 407.0
+  },
+  "48,24": {
+   "t": "land",
+   "region": "beach",
+   "rx": 962.2,
+   "ry": 407.0
+  },
+  "13,25": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 304.8,
+   "ry": 423.5
+  },
+  "16,25": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 362.0,
+   "ry": 423.5
+  },
+  "17,25": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 381.1,
+   "ry": 423.5
+  },
+  "18,25": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 400.1,
+   "ry": 423.5
+  },
+  "19,25": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 419.2,
+   "ry": 423.5
+  },
+  "20,25": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 438.2,
+   "ry": 423.5
+  },
+  "21,25": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 457.3,
+   "ry": 423.5
+  },
+  "22,25": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 476.3,
+   "ry": 423.5
+  },
+  "23,25": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 495.4,
+   "ry": 423.5
+  },
+  "38,25": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 781.2,
+   "ry": 423.5
+  },
+  "44,25": {
+   "t": "land",
+   "region": "beach",
+   "rx": 895.5,
+   "ry": 423.5
+  },
+  "45,25": {
+   "t": "land",
+   "region": "beach",
+   "rx": 914.5,
+   "ry": 423.5
+  },
+  "46,25": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 933.6,
+   "ry": 423.5
+  },
+  "47,25": {
+   "t": "land",
+   "region": "beach",
+   "rx": 952.6,
+   "ry": 423.5
+  },
+  "48,25": {
+   "t": "land",
+   "region": "beach",
+   "rx": 971.7,
+   "ry": 423.5
+  },
+  "4,26": {
+   "t": "land",
+   "region": "fort",
+   "rx": 123.8,
+   "ry": 440.0
+  },
+  "5,26": {
+   "t": "land",
+   "region": "fort",
+   "rx": 142.9,
+   "ry": 440.0
+  },
+  "6,26": {
+   "t": "land",
+   "region": "fort",
+   "rx": 161.9,
+   "ry": 440.0
+  },
+  "7,26": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 181.0,
+   "ry": 440.0
+  },
+  "8,26": {
+   "t": "land",
+   "region": "fort",
+   "rx": 200.1,
+   "ry": 440.0
+  },
+  "9,26": {
+   "t": "land",
+   "region": "fort",
+   "rx": 219.1,
+   "ry": 440.0
+  },
+  "10,26": {
+   "t": "land",
+   "region": "weststr",
+   "rx": 238.2,
+   "ry": 440.0
+  },
+  "11,26": {
+   "t": "land",
+   "region": "weststr",
+   "rx": 257.2,
+   "ry": 440.0
+  },
+  "12,26": {
+   "t": "land",
+   "region": "weststr",
+   "rx": 276.3,
+   "ry": 440.0
+  },
+  "13,26": {
+   "t": "land",
+   "region": "weststr",
+   "rx": 295.3,
+   "ry": 440.0
+  },
+  "14,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 314.4,
+   "ry": 440.0
+  },
+  "15,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 333.4,
+   "ry": 440.0
+  },
+  "16,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 352.5,
+   "ry": 440.0
+  },
+  "17,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 371.5,
+   "ry": 440.0
+  },
+  "18,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 390.6,
+   "ry": 440.0
+  },
+  "19,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 409.6,
+   "ry": 440.0
+  },
+  "20,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 428.7,
+   "ry": 440.0
+  },
+  "21,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 447.7,
+   "ry": 440.0
+  },
+  "22,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 466.8,
+   "ry": 440.0
+  },
+  "23,26": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 485.8,
+   "ry": 440.0
+  },
+  "38,26": {
+   "t": "land",
+   "region": "bridge",
+   "rx": 771.6,
+   "ry": 440.0
+  },
+  "44,26": {
+   "t": "land",
+   "region": "beach",
+   "rx": 885.9,
+   "ry": 440.0
+  },
+  "45,26": {
+   "t": "land",
+   "region": "beach",
+   "rx": 905.0,
+   "ry": 440.0
+  },
+  "46,26": {
+   "t": "land",
+   "region": "beach",
+   "rx": 924.0,
+   "ry": 440.0
+  },
+  "47,26": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 943.1,
+   "ry": 440.0
+  },
+  "48,26": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 962.2,
+   "ry": 440.0
+  },
+  "4,27": {
+   "t": "land",
+   "region": "fort",
+   "rx": 133.4,
+   "ry": 456.5
+  },
+  "5,27": {
+   "t": "land",
+   "region": "fort",
+   "rx": 152.4,
+   "ry": 456.5
+  },
+  "6,27": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 171.5,
+   "ry": 456.5
+  },
+  "7,27": {
+   "t": "land",
+   "region": "fort",
+   "rx": 190.5,
+   "ry": 456.5
+  },
+  "8,27": {
+   "t": "land",
+   "region": "fort",
+   "rx": 209.6,
+   "ry": 456.5
+  },
+  "9,27": {
+   "t": "land",
+   "region": "fort",
+   "rx": 228.6,
+   "ry": 456.5
+  },
+  "10,27": {
+   "t": "land",
+   "region": "weststr",
+   "rx": 247.7,
+   "ry": 456.5
+  },
+  "11,27": {
+   "t": "land",
+   "region": "weststr",
+   "rx": 266.7,
+   "ry": 456.5
+  },
+  "16,27": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 362.0,
+   "ry": 456.5
+  },
+  "17,27": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 381.1,
+   "ry": 456.5
+  },
+  "18,27": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 400.1,
+   "ry": 456.5
+  },
+  "19,27": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 419.2,
+   "ry": 456.5
+  },
+  "21,27": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 457.3,
+   "ry": 456.5
+  },
+  "22,27": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 476.3,
+   "ry": 456.5
+  },
+  "44,27": {
+   "t": "land",
+   "region": "beach",
+   "rx": 895.5,
+   "ry": 456.5
+  },
+  "45,27": {
+   "t": "land",
+   "region": "beach",
+   "rx": 914.5,
+   "ry": 456.5
+  },
+  "46,27": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 933.6,
+   "ry": 456.5
+  },
+  "4,28": {
+   "t": "land",
+   "region": "fort",
+   "rx": 123.8,
+   "ry": 473.0
+  },
+  "5,28": {
+   "t": "land",
+   "region": "fort",
+   "rx": 142.9,
+   "ry": 473.0
+  },
+  "6,28": {
+   "t": "land",
+   "region": "fort",
+   "rx": 161.9,
+   "ry": 473.0
+  },
+  "7,28": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 181.0,
+   "ry": 473.0
+  },
+  "8,28": {
+   "t": "land",
+   "region": "fort",
+   "rx": 200.1,
+   "ry": 473.0
+  },
+  "9,28": {
+   "t": "land",
+   "region": "fort",
+   "rx": 219.1,
+   "ry": 473.0
+  },
+  "10,28": {
+   "t": "land",
+   "region": "weststr",
+   "rx": 238.2,
+   "ry": 473.0
+  },
+  "16,28": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 352.5,
+   "ry": 473.0
+  },
+  "17,28": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 371.5,
+   "ry": 473.0
+  },
+  "18,28": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 390.6,
+   "ry": 473.0
+  },
+  "19,28": {
+   "t": "land",
+   "region": "plaza",
+   "rx": 409.6,
+   "ry": 473.0
+  },
+  "44,28": {
+   "t": "land",
+   "region": "beach",
+   "rx": 885.9,
+   "ry": 473.0
+  },
+  "45,28": {
+   "t": "land",
+   "region": "beach",
+   "rx": 905.0,
+   "ry": 473.0
+  },
+  "46,28": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 924.0,
+   "ry": 473.0
+  },
+  "4,29": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 133.4,
+   "ry": 489.5
+  },
+  "5,29": {
+   "t": "land",
+   "region": "fort",
+   "rx": 152.4,
+   "ry": 489.5
+  },
+  "6,29": {
+   "t": "land",
+   "region": "fort",
+   "rx": 171.5,
+   "ry": 489.5
+  },
+  "7,29": {
+   "t": "land",
+   "region": "fort",
+   "rx": 190.5,
+   "ry": 489.5
+  },
+  "8,29": {
+   "t": "land",
+   "region": "fort",
+   "rx": 209.6,
+   "ry": 489.5
+  },
+  "9,29": {
+   "t": "land",
+   "region": "fort",
+   "rx": 228.6,
+   "ry": 489.5
+  },
+  "5,30": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 142.9,
+   "ry": 506.0
+  },
+  "6,30": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 161.9,
+   "ry": 506.0
+  },
+  "7,30": {
+   "t": "land",
+   "region": "fort",
+   "rx": 181.0,
+   "ry": 506.0
+  },
+  "8,30": {
+   "t": "land",
+   "region": "fort",
+   "rx": 200.1,
+   "ry": 506.0
+  },
+  "9,30": {
+   "t": "land",
+   "region": "fort",
+   "rx": 219.1,
+   "ry": 506.0
+  },
+  "10,30": {
+   "t": "land",
+   "region": "fort",
+   "rx": 238.2,
+   "ry": 506.0
+  },
+  "6,31": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 171.5,
+   "ry": 522.5
+  },
+  "7,31": {
+   "t": "land",
+   "region": "fort",
+   "rx": 190.5,
+   "ry": 522.5
+  },
+  "8,31": {
+   "t": "land",
+   "region": "fort",
+   "rx": 209.6,
+   "ry": 522.5
+  },
+  "9,31": {
+   "t": "land",
+   "region": "fort",
+   "rx": 228.6,
+   "ry": 522.5
+  },
+  "7,32": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 181.0,
+   "ry": 539.0
+  },
+  "8,32": {
+   "t": "land",
+   "region": "fort",
+   "rx": 200.1,
+   "ry": 539.0
+  },
+  "9,32": {
+   "t": "land",
+   "region": "fort",
+   "rx": 219.1,
+   "ry": 539.0
+  },
+  "10,32": {
+   "t": "land",
+   "region": "fort",
+   "rx": 238.2,
+   "ry": 539.0
+  },
+  "7,33": {
+   "t": "land",
+   "region": "fort",
+   "rx": 190.5,
+   "ry": 555.5
+  },
+  "8,33": {
+   "t": "land",
+   "region": "fort",
+   "rx": 209.6,
+   "ry": 555.5
+  },
+  "9,33": {
+   "t": "land",
+   "region": "fort",
+   "rx": 228.6,
+   "ry": 555.5
+  },
+  "8,34": {
+   "t": "land",
+   "region": "pier",
+   "rx": 200.1,
+   "ry": 572.0
+  },
+  "9,34": {
+   "t": "land",
+   "region": "pier",
+   "rx": 219.1,
+   "ry": 572.0
+  },
+  "10,34": {
+   "t": "land",
+   "region": "pier",
+   "rx": 238.2,
+   "ry": 572.0
+  },
+  "8,35": {
+   "t": "land",
+   "region": "pier",
+   "rx": 209.6,
+   "ry": 588.5
+  },
+  "9,35": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 228.6,
+   "ry": 588.5
+  },
+  "9,36": {
+   "t": "land",
+   "region": "pier",
+   "rx": 219.1,
+   "ry": 605.0
+  },
+  "8,37": {
+   "t": "land",
+   "region": "pier",
+   "rx": 209.6,
+   "ry": 621.5
+  },
+  "9,37": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 228.6,
+   "ry": 621.5
+  },
+  "9,38": {
+   "t": "land",
+   "region": "pier",
+   "rx": 219.1,
+   "ry": 638.0
+  },
+  "8,39": {
+   "t": "land",
+   "region": "pier",
+   "rx": 209.6,
+   "ry": 654.5
+  },
+  "9,39": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 228.6,
+   "ry": 654.5
+  },
+  "9,40": {
+   "t": "land",
+   "region": "pier",
+   "rx": 219.1,
+   "ry": 671.0
+  },
+  "8,41": {
+   "t": "land",
+   "region": "pier",
+   "rx": 209.6,
+   "ry": 687.5
+  },
+  "9,41": {
+   "t": "land",
+   "region": "pier",
+   "rx": 228.6,
+   "ry": 687.5
+  },
+  "47,41": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 952.6,
+   "ry": 687.5
+  },
+  "48,41": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 971.7,
+   "ry": 687.5
+  },
+  "49,41": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 990.7,
+   "ry": 687.5
+  },
+  "8,42": {
+   "t": "land",
+   "region": "pier",
+   "rx": 200.1,
+   "ry": 704.0
+  },
+  "9,42": {
+   "t": "land",
+   "region": "pier",
+   "rx": 219.1,
+   "ry": 704.0
+  },
+  "47,42": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 943.1,
+   "ry": 704.0
+  },
+  "49,42": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 981.2,
+   "ry": 704.0
+  },
+  "46,43": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 933.6,
+   "ry": 720.5
+  },
+  "46,44": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 924.0,
+   "ry": 737.0
+  },
+  "45,45": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 914.5,
+   "ry": 753.5
+  },
+  "46,45": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 933.6,
+   "ry": 753.5
+  },
+  "47,45": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 952.6,
+   "ry": 753.5
+  },
+  "45,46": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 905.0,
+   "ry": 770.0
+  },
+  "46,46": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 924.0,
+   "ry": 770.0
+  },
+  "47,46": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 943.1,
+   "ry": 770.0
+  },
+  "48,46": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 962.2,
+   "ry": 770.0
+  },
+  "45,47": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 914.5,
+   "ry": 786.5
+  },
+  "46,47": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 933.6,
+   "ry": 786.5
+  },
+  "47,47": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 952.6,
+   "ry": 786.5
+  },
+  "48,47": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 971.7,
+   "ry": 786.5
+  },
+  "45,48": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 905.0,
+   "ry": 803.0
+  },
+  "46,48": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 924.0,
+   "ry": 803.0
+  },
+  "47,48": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 943.1,
+   "ry": 803.0
+  },
+  "0,49": {
+   "t": "land",
+   "region": "island",
+   "rx": 57.2,
+   "ry": 819.5
+  },
+  "1,49": {
+   "t": "land",
+   "region": "island",
+   "rx": 76.2,
+   "ry": 819.5
+  },
+  "2,49": {
+   "t": "land",
+   "region": "island",
+   "rx": 95.3,
+   "ry": 819.5
+  },
+  "3,49": {
+   "t": "land",
+   "region": "island",
+   "rx": 114.3,
+   "ry": 819.5
+  },
+  "4,49": {
+   "t": "land",
+   "region": "island",
+   "rx": 133.4,
+   "ry": 819.5
+  },
+  "5,49": {
+   "t": "land",
+   "region": "island",
+   "rx": 152.4,
+   "ry": 819.5
+  },
+  "32,49": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 666.8,
+   "ry": 819.5
+  },
+  "33,49": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 685.9,
+   "ry": 819.5
+  },
+  "34,49": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 704.9,
+   "ry": 819.5
+  },
+  "35,49": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 724.0,
+   "ry": 819.5
+  },
+  "36,49": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 743.0,
+   "ry": 819.5
+  },
+  "44,49": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 895.5,
+   "ry": 819.5
+  },
+  "45,49": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 914.5,
+   "ry": 819.5
+  },
+  "46,49": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 933.6,
+   "ry": 819.5
+  },
+  "47,49": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 952.6,
+   "ry": 819.5
+  },
+  "48,49": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 971.7,
+   "ry": 819.5
+  },
+  "1,50": {
+   "t": "land",
+   "region": "island",
+   "rx": 66.7,
+   "ry": 836.0
+  },
+  "2,50": {
+   "t": "land",
+   "region": "island",
+   "rx": 85.7,
+   "ry": 836.0
+  },
+  "3,50": {
+   "t": "land",
+   "region": "island",
+   "rx": 104.8,
+   "ry": 836.0
+  },
+  "4,50": {
+   "t": "land",
+   "region": "island",
+   "rx": 123.8,
+   "ry": 836.0
+  },
+  "5,50": {
+   "t": "land",
+   "region": "island",
+   "rx": 142.9,
+   "ry": 836.0
+  },
+  "6,50": {
+   "t": "land",
+   "region": "island",
+   "rx": 161.9,
+   "ry": 836.0
+  },
+  "27,50": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 562.1,
+   "ry": 836.0
+  },
+  "28,50": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 581.1,
+   "ry": 836.0
+  },
+  "29,50": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 600.2,
+   "ry": 836.0
+  },
+  "33,50": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 676.4,
+   "ry": 836.0
+  },
+  "34,50": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 695.4,
+   "ry": 836.0
+  },
+  "35,50": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 714.5,
+   "ry": 836.0
+  },
+  "36,50": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 733.5,
+   "ry": 836.0
+  },
+  "37,50": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 752.6,
+   "ry": 836.0
+  },
+  "44,50": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 885.9,
+   "ry": 836.0
+  },
+  "45,50": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 905.0,
+   "ry": 836.0
+  },
+  "46,50": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 924.0,
+   "ry": 836.0
+  },
+  "47,50": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 943.1,
+   "ry": 836.0
+  },
+  "48,50": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 962.2,
+   "ry": 836.0
+  },
+  "49,50": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 981.2,
+   "ry": 836.0
+  },
+  "0,51": {
+   "t": "land",
+   "region": "island",
+   "rx": 57.2,
+   "ry": 852.5
+  },
+  "1,51": {
+   "t": "land",
+   "region": "island",
+   "rx": 76.2,
+   "ry": 852.5
+  },
+  "2,51": {
+   "t": "land",
+   "region": "island",
+   "rx": 95.3,
+   "ry": 852.5
+  },
+  "3,51": {
+   "t": "land",
+   "region": "island",
+   "rx": 114.3,
+   "ry": 852.5
+  },
+  "4,51": {
+   "t": "land",
+   "region": "island",
+   "rx": 133.4,
+   "ry": 852.5
+  },
+  "5,51": {
+   "t": "land",
+   "region": "island",
+   "rx": 152.4,
+   "ry": 852.5
+  },
+  "6,51": {
+   "t": "land",
+   "region": "island",
+   "rx": 171.5,
+   "ry": 852.5
+  },
+  "27,51": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 571.6,
+   "ry": 852.5
+  },
+  "28,51": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 590.6,
+   "ry": 852.5
+  },
+  "29,51": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 609.7,
+   "ry": 852.5
+  },
+  "32,51": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 666.8,
+   "ry": 852.5
+  },
+  "33,51": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 685.9,
+   "ry": 852.5
+  },
+  "34,51": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 704.9,
+   "ry": 852.5
+  },
+  "35,51": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 724.0,
+   "ry": 852.5
+  },
+  "36,51": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 743.0,
+   "ry": 852.5
+  },
+  "44,51": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 895.5,
+   "ry": 852.5
+  },
+  "45,51": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 914.5,
+   "ry": 852.5
+  },
+  "47,51": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 952.6,
+   "ry": 852.5
+  },
+  "48,51": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 971.7,
+   "ry": 852.5
+  },
+  "1,52": {
+   "t": "land",
+   "region": "island",
+   "rx": 66.7,
+   "ry": 869.0
+  },
+  "2,52": {
+   "t": "land",
+   "region": "island",
+   "rx": 85.7,
+   "ry": 869.0
+  },
+  "3,52": {
+   "t": "land",
+   "region": "island",
+   "rx": 104.8,
+   "ry": 869.0
+  },
+  "4,52": {
+   "t": "land",
+   "region": "island",
+   "rx": 123.8,
+   "ry": 869.0
+  },
+  "5,52": {
+   "t": "land",
+   "region": "island",
+   "rx": 142.9,
+   "ry": 869.0
+  },
+  "6,52": {
+   "t": "land",
+   "region": "island",
+   "rx": 161.9,
+   "ry": 869.0
+  },
+  "7,52": {
+   "t": "land",
+   "region": "island",
+   "rx": 181.0,
+   "ry": 869.0
+  },
+  "8,52": {
+   "t": "land",
+   "region": "island",
+   "rx": 200.1,
+   "ry": 869.0
+  },
+  "27,52": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 562.1,
+   "ry": 869.0
+  },
+  "28,52": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 581.1,
+   "ry": 869.0
+  },
+  "29,52": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 600.2,
+   "ry": 869.0
+  },
+  "30,52": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 619.2,
+   "ry": 869.0
+  },
+  "33,52": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 676.4,
+   "ry": 869.0
+  },
+  "34,52": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 695.4,
+   "ry": 869.0
+  },
+  "35,52": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 714.5,
+   "ry": 869.0
+  },
+  "36,52": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 733.5,
+   "ry": 869.0
+  },
+  "38,52": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 771.6,
+   "ry": 869.0
+  },
+  "39,52": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 790.7,
+   "ry": 869.0
+  },
+  "46,52": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 924.0,
+   "ry": 869.0
+  },
+  "47,52": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 943.1,
+   "ry": 869.0
+  },
+  "48,52": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 962.2,
+   "ry": 869.0
+  },
+  "0,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 57.2,
+   "ry": 885.5
+  },
+  "1,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 76.2,
+   "ry": 885.5
+  },
+  "2,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 95.3,
+   "ry": 885.5
+  },
+  "3,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 114.3,
+   "ry": 885.5
+  },
+  "4,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 133.4,
+   "ry": 885.5
+  },
+  "5,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 152.4,
+   "ry": 885.5
+  },
+  "6,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 171.5,
+   "ry": 885.5
+  },
+  "7,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 190.5,
+   "ry": 885.5
+  },
+  "8,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 209.6,
+   "ry": 885.5
+  },
+  "9,53": {
+   "t": "land",
+   "region": "island",
+   "rx": 228.6,
+   "ry": 885.5
+  },
+  "27,53": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 571.6,
+   "ry": 885.5
+  },
+  "28,53": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 590.6,
+   "ry": 885.5
+  },
+  "29,53": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 609.7,
+   "ry": 885.5
+  },
+  "32,53": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 666.8,
+   "ry": 885.5
+  },
+  "33,53": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 685.9,
+   "ry": 885.5
+  },
+  "34,53": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 704.9,
+   "ry": 885.5
+  },
+  "35,53": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 724.0,
+   "ry": 885.5
+  },
+  "36,53": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 743.0,
+   "ry": 885.5
+  },
+  "37,53": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 762.1,
+   "ry": 885.5
+  },
+  "38,53": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 781.2,
+   "ry": 885.5
+  },
+  "39,53": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 800.2,
+   "ry": 885.5
+  },
+  "45,53": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 914.5,
+   "ry": 885.5
+  },
+  "46,53": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 933.6,
+   "ry": 885.5
+  },
+  "47,53": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 952.6,
+   "ry": 885.5
+  },
+  "1,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 66.7,
+   "ry": 902.0
+  },
+  "2,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 85.7,
+   "ry": 902.0
+  },
+  "3,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 104.8,
+   "ry": 902.0
+  },
+  "4,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 123.8,
+   "ry": 902.0
+  },
+  "5,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 142.9,
+   "ry": 902.0
+  },
+  "6,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 161.9,
+   "ry": 902.0
+  },
+  "7,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 181.0,
+   "ry": 902.0
+  },
+  "8,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 200.1,
+   "ry": 902.0
+  },
+  "9,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 219.1,
+   "ry": 902.0
+  },
+  "10,54": {
+   "t": "land",
+   "region": "island",
+   "rx": 238.2,
+   "ry": 902.0
+  },
+  "27,54": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 562.1,
+   "ry": 902.0
+  },
+  "28,54": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 581.1,
+   "ry": 902.0
+  },
+  "29,54": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 600.2,
+   "ry": 902.0
+  },
+  "33,54": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 676.4,
+   "ry": 902.0
+  },
+  "34,54": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 695.4,
+   "ry": 902.0
+  },
+  "35,54": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 714.5,
+   "ry": 902.0
+  },
+  "36,54": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 733.5,
+   "ry": 902.0
+  },
+  "37,54": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 752.6,
+   "ry": 902.0
+  },
+  "38,54": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 771.6,
+   "ry": 902.0
+  },
+  "39,54": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 790.7,
+   "ry": 902.0
+  },
+  "40,54": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 809.7,
+   "ry": 902.0
+  },
+  "45,54": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 905.0,
+   "ry": 902.0
+  },
+  "46,54": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 924.0,
+   "ry": 902.0
+  },
+  "47,54": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 943.1,
+   "ry": 902.0
+  },
+  "48,54": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 962.2,
+   "ry": 902.0
+  },
+  "0,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 57.2,
+   "ry": 918.5
+  },
+  "1,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 76.2,
+   "ry": 918.5
+  },
+  "2,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 95.3,
+   "ry": 918.5
+  },
+  "3,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 114.3,
+   "ry": 918.5
+  },
+  "4,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 133.4,
+   "ry": 918.5
+  },
+  "5,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 152.4,
+   "ry": 918.5
+  },
+  "6,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 171.5,
+   "ry": 918.5
+  },
+  "7,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 190.5,
+   "ry": 918.5
+  },
+  "8,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 209.6,
+   "ry": 918.5
+  },
+  "9,55": {
+   "t": "land",
+   "region": "island",
+   "rx": 228.6,
+   "ry": 918.5
+  },
+  "27,55": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 571.6,
+   "ry": 918.5
+  },
+  "28,55": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 590.6,
+   "ry": 918.5
+  },
+  "32,55": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 666.8,
+   "ry": 918.5
+  },
+  "33,55": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 685.9,
+   "ry": 918.5
+  },
+  "34,55": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 704.9,
+   "ry": 918.5
+  },
+  "35,55": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 724.0,
+   "ry": 918.5
+  },
+  "36,55": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 743.0,
+   "ry": 918.5
+  },
+  "37,55": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 762.1,
+   "ry": 918.5
+  },
+  "38,55": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 781.2,
+   "ry": 918.5
+  },
+  "39,55": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 800.2,
+   "ry": 918.5
+  },
+  "44,55": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 895.5,
+   "ry": 918.5
+  },
+  "45,55": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 914.5,
+   "ry": 918.5
+  },
+  "46,55": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 933.6,
+   "ry": 918.5
+  },
+  "47,55": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 952.6,
+   "ry": 918.5
+  },
+  "1,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 66.7,
+   "ry": 935.0
+  },
+  "2,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 85.7,
+   "ry": 935.0
+  },
+  "3,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 104.8,
+   "ry": 935.0
+  },
+  "4,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 123.8,
+   "ry": 935.0
+  },
+  "5,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 142.9,
+   "ry": 935.0
+  },
+  "6,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 161.9,
+   "ry": 935.0
+  },
+  "7,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 181.0,
+   "ry": 935.0
+  },
+  "8,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 200.1,
+   "ry": 935.0
+  },
+  "9,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 219.1,
+   "ry": 935.0
+  },
+  "10,56": {
+   "t": "land",
+   "region": "island",
+   "rx": 238.2,
+   "ry": 935.0
+  },
+  "33,56": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 676.4,
+   "ry": 935.0
+  },
+  "34,56": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 695.4,
+   "ry": 935.0
+  },
+  "35,56": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 714.5,
+   "ry": 935.0
+  },
+  "36,56": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 733.5,
+   "ry": 935.0
+  },
+  "37,56": {
+   "t": "land",
+   "region": "kraken",
+   "rx": 752.6,
+   "ry": 935.0
+  },
+  "45,56": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 905.0,
+   "ry": 935.0
+  },
+  "46,56": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 924.0,
+   "ry": 935.0
+  },
+  "47,56": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 943.1,
+   "ry": 935.0
+  },
+  "48,56": {
+   "t": "sea",
+   "region": "sea",
+   "rx": 962.2,
+   "ry": 935.0
+  },
+  "0,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 57.2,
+   "ry": 951.5
+  },
+  "1,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 76.2,
+   "ry": 951.5
+  },
+  "2,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 95.3,
+   "ry": 951.5
+  },
+  "3,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 114.3,
+   "ry": 951.5
+  },
+  "4,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 133.4,
+   "ry": 951.5
+  },
+  "5,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 152.4,
+   "ry": 951.5
+  },
+  "6,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 171.5,
+   "ry": 951.5
+  },
+  "7,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 190.5,
+   "ry": 951.5
+  },
+  "8,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 209.6,
+   "ry": 951.5
+  },
+  "9,57": {
+   "t": "land",
+   "region": "island",
+   "rx": 228.6,
+   "ry": 951.5
+  },
+  "46,57": {
+   "t": "land",
+   "region": "pcave",
+   "rx": 933.6,
+   "ry": 951.5
+  }
+ },
+ "specials": [
+  {
+   "kind": "start",
+   "label": "BAŞLANGIÇ",
+   "hex": "3,3",
+   "region": "spawn",
+   "source": "CT/T doğuş noktası"
+  },
+  {
+   "kind": "hold",
+   "label": "Park kapısı 20sn",
+   "hex": "14,11",
+   "region": "park",
+   "source": "\"GATE OPEN IN 20 SEC\""
+  },
+  {
+   "kind": "hold",
+   "label": "Mahzen 25sn",
+   "hex": "17,6",
+   "region": "street",
+   "source": "\"HOLD THE CELLAR 25 SEC\""
+  },
+  {
+   "kind": "boss",
+   "label": "Barbossa",
+   "hex": "34,53",
+   "region": "kraken",
+   "source": "Seviye 4 boss"
+  },
+  {
+   "kind": "ship",
+   "label": "Kuzey gemisi 35sn",
+   "hex": "20,3",
+   "region": "harbN",
+   "source": "\"HOLD FOR 35 SEC, GET ONTO THE SHIP\""
+  },
+  {
+   "kind": "hold",
+   "label": "Sahil 15sn",
+   "hex": "29,11",
+   "region": "coast",
+   "source": "\"HOLD FOR 15 SEC\""
+  },
+  {
+   "kind": "hold",
+   "label": "Köy 40sn",
+   "hex": "17,17",
+   "region": "street",
+   "source": "\"DEFEND VILLAGE 40 SEC\""
+  },
+  {
+   "kind": "hold",
+   "label": "Meydan 15sn",
+   "hex": "23,24",
+   "region": "plaza",
+   "source": "\"HOLD 15 SEC\""
+  },
+  {
+   "kind": "hold",
+   "label": "Kapılar 25sn",
+   "hex": "21,26",
+   "region": "plaza",
+   "source": "\"DOORS CLOSE IN 25 SEC\""
+  },
+  {
+   "kind": "hold",
+   "label": "Atlar 10sn",
+   "hex": "19,26",
+   "region": "plaza",
+   "source": "\"HORSES LEAVING IN 10 SEC\""
+  },
+  {
+   "kind": "item",
+   "label": "4 Top",
+   "hex": "9,27",
+   "region": "fort",
+   "source": "\"ACTIVATE 4 CANNONS\" / top boss"
+  },
+  {
+   "kind": "hold",
+   "label": "Hapishane",
+   "hex": "8,30",
+   "region": "fort",
+   "source": "\"DEFEND THE PRISON\" (Jack)"
+  },
+  {
+   "kind": "ship",
+   "label": "Black Pearl 45sn",
+   "hex": "5,27",
+   "region": "fort",
+   "source": "\"DEFEND BLACK PEARL 45 SEC\""
+  },
+  {
+   "kind": "hold",
+   "label": "Köprü",
+   "hex": "34,22",
+   "region": "bridge",
+   "source": "\"BRIDGE IS DOWN, RUN\""
+  },
+  {
+   "kind": "ship",
+   "label": "Doğu gemisi",
+   "hex": "47,24",
+   "region": "beach",
+   "source": "\"GET ONTO THE SHIP\""
+  },
+  {
+   "kind": "goal",
+   "label": "Sığınak 25sn",
+   "hex": "2,51",
+   "region": "island",
+   "source": "\"ISLAND DESTROYED AFTER 25 SEC\" – Seviye 2 sonu"
+  },
+  {
+   "kind": "boss",
+   "label": "Kraken",
+   "hex": "28,52",
+   "region": "kraken",
+   "source": "Seviye 5"
+  },
+  {
+   "kind": "boss",
+   "label": "Barbossa",
+   "hex": "34,53",
+   "region": "kraken",
+   "source": "Seviye 5"
+  },
+  {
+   "kind": "goal",
+   "label": "Hazine sandığı",
+   "hex": "38,54",
+   "region": "kraken",
+   "source": "Madalyonu geri koy – Seviye 5 sonu"
+  },
+  {
+   "kind": "boss",
+   "label": "Korsan boss",
+   "hex": "46,48",
+   "region": "pcave",
+   "source": "Seviye 3"
+  },
+  {
+   "kind": "goal",
+   "label": "Hazine odası 20sn",
+   "hex": "49,42",
+   "region": "pcave",
+   "source": "\"HOLD ZOMBIES 20 sec\" – Seviye 3/4 sonu"
+  }
+ ],
+ "ships": [
+  {
+   "from": "5,27",
+   "to": "2,51",
+   "label": "Black Pearl → Ada"
+  },
+  {
+   "from": "47,24",
+   "to": "46,48",
+   "label": "Doğu gemisi → Korsan mağarası"
+  },
+  {
+   "from": "20,3",
+   "to": "28,52",
+   "label": "Kuzey gemisi → Kraken denizi"
+  }
+ ]
+}
