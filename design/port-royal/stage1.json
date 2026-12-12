@@ -1,0 +1,2314 @@
+{
+ "name": "Port Royal — Bölüm 1 (Jack Sparrow'u kurtar)",
+ "source": "ze_Pirates_Port_Royal_v3_6, LEVEL 1 tetikleyicileri (saving_relay1)",
+ "grid": "pointy-top, odd-r offset (\"col,row\"), 1 altıgen ≈ 8 radar px ≈ 266 Hammer birimi",
+ "dice": {
+  "human": "d12",
+  "zombie": "d20"
+ },
+ "start": "4,2",
+ "goal": "6,35",
+ "shortestPath": 55,
+ "regions": {
+  "spawn": "Liman Evi",
+  "park": "Park ve Gölet",
+  "street": "Ana Cadde",
+  "village": "Köy",
+  "square": "Ahırlar Meydanı",
+  "weststr": "Batı Caddesi",
+  "fort": "Batı Kalesi"
+ },
+ "hexes": {
+  "2,0": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 58
+  },
+  "1,1": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 58
+  },
+  "2,1": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 57
+  },
+  "3,1": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 56
+  },
+  "4,1": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "5,1": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "6,1": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "1,2": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 58
+  },
+  "2,2": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 57
+  },
+  "3,2": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 56
+  },
+  "4,2": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "5,2": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 54
+  },
+  "6,2": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 54
+  },
+  "1,3": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 57
+  },
+  "2,3": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 56
+  },
+  "3,3": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "4,3": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 54
+  },
+  "5,3": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 53
+  },
+  "1,4": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 57
+  },
+  "2,4": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 56
+  },
+  "3,4": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "4,4": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 54
+  },
+  "5,4": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 53
+  },
+  "6,4": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 52
+  },
+  "1,5": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 56
+  },
+  "2,5": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "3,5": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 54
+  },
+  "4,5": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 53
+  },
+  "5,5": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 52
+  },
+  "6,5": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 51
+  },
+  "1,6": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 56
+  },
+  "2,6": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "3,6": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 54
+  },
+  "4,6": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 53
+  },
+  "5,6": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 52
+  },
+  "6,6": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 51
+  },
+  "7,6": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 50
+  },
+  "8,6": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 50
+  },
+  "9,6": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 50
+  },
+  "0,7": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 56
+  },
+  "1,7": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "2,7": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 54
+  },
+  "3,7": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 53
+  },
+  "4,7": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 52
+  },
+  "5,7": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 51
+  },
+  "6,7": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 50
+  },
+  "7,7": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 49
+  },
+  "8,7": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 49
+  },
+  "1,8": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 55
+  },
+  "2,8": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 54
+  },
+  "3,8": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 53
+  },
+  "4,8": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 52
+  },
+  "5,8": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 51
+  },
+  "6,8": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 50
+  },
+  "7,8": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 49
+  },
+  "8,8": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 48
+  },
+  "9,8": {
+   "t": "land",
+   "region": "spawn",
+   "goalDist": 48
+  },
+  "0,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 55
+  },
+  "1,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 54
+  },
+  "2,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 53
+  },
+  "3,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 52
+  },
+  "4,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 51
+  },
+  "5,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 50
+  },
+  "6,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 49
+  },
+  "7,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 48
+  },
+  "8,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 47
+  },
+  "9,9": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 47
+  },
+  "1,10": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 54
+  },
+  "2,10": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 53
+  },
+  "3,10": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 52
+  },
+  "4,10": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 51
+  },
+  "5,10": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 50
+  },
+  "6,10": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 49
+  },
+  "7,10": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 48
+  },
+  "8,10": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 47
+  },
+  "9,10": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 46
+  },
+  "0,11": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 54
+  },
+  "1,11": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 53
+  },
+  "2,11": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "3,11": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 51
+  },
+  "4,11": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 50
+  },
+  "5,11": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 49
+  },
+  "6,11": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 48
+  },
+  "7,11": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 47
+  },
+  "8,11": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 46
+  },
+  "9,11": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 45
+  },
+  "1,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 53
+  },
+  "2,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 52
+  },
+  "3,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 51
+  },
+  "4,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 50
+  },
+  "5,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 49
+  },
+  "6,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 48
+  },
+  "7,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 47
+  },
+  "8,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 46
+  },
+  "9,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 45
+  },
+  "10,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 44
+  },
+  "11,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 43
+  },
+  "12,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 42
+  },
+  "13,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 41
+  },
+  "14,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 40
+  },
+  "15,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 39
+  },
+  "16,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 38
+  },
+  "17,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 37
+  },
+  "18,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 36
+  },
+  "19,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 36
+  },
+  "20,12": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 36
+  },
+  "1,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 53
+  },
+  "2,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 52
+  },
+  "3,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 51
+  },
+  "4,13": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "5,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 48
+  },
+  "6,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 47
+  },
+  "7,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 46
+  },
+  "8,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 45
+  },
+  "9,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 44
+  },
+  "10,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 43
+  },
+  "11,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 42
+  },
+  "12,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 41
+  },
+  "13,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 40
+  },
+  "14,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 39
+  },
+  "15,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 38
+  },
+  "16,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 37
+  },
+  "17,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 36
+  },
+  "18,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 35
+  },
+  "19,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 35
+  },
+  "20,13": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 35
+  },
+  "21,13": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 35
+  },
+  "22,13": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 35
+  },
+  "23,13": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 35
+  },
+  "24,13": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 35
+  },
+  "1,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 53
+  },
+  "2,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 53
+  },
+  "3,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 52
+  },
+  "4,14": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "5,14": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "6,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 47
+  },
+  "7,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 46
+  },
+  "8,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 45
+  },
+  "9,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 44
+  },
+  "10,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 43
+  },
+  "11,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 42
+  },
+  "12,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 41
+  },
+  "13,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 40
+  },
+  "14,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 39
+  },
+  "15,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 38
+  },
+  "16,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 37
+  },
+  "17,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 36
+  },
+  "18,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 35
+  },
+  "19,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 34
+  },
+  "20,14": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 34
+  },
+  "21,14": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 34
+  },
+  "22,14": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 34
+  },
+  "23,14": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 34
+  },
+  "24,14": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 34
+  },
+  "25,14": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 34
+  },
+  "0,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 52
+  },
+  "1,15": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "2,15": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "3,15": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "4,15": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "5,15": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "6,15": {
+   "t": "sea",
+   "region": "park",
+   "goalDist": null
+  },
+  "7,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 45
+  },
+  "8,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 44
+  },
+  "9,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 43
+  },
+  "10,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 42
+  },
+  "11,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 41
+  },
+  "12,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 40
+  },
+  "13,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 39
+  },
+  "14,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 38
+  },
+  "15,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 37
+  },
+  "16,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 36
+  },
+  "17,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 35
+  },
+  "18,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 34
+  },
+  "19,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 33
+  },
+  "20,15": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 33
+  },
+  "21,15": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 33
+  },
+  "22,15": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 33
+  },
+  "23,15": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 33
+  },
+  "24,15": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 33
+  },
+  "1,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 51
+  },
+  "2,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 50
+  },
+  "3,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 49
+  },
+  "4,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 48
+  },
+  "5,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 47
+  },
+  "6,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 46
+  },
+  "7,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 45
+  },
+  "8,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 44
+  },
+  "9,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 43
+  },
+  "10,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 42
+  },
+  "11,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 41
+  },
+  "12,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 40
+  },
+  "13,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 39
+  },
+  "14,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 38
+  },
+  "15,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 37
+  },
+  "16,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 36
+  },
+  "17,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 35
+  },
+  "18,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 34
+  },
+  "19,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 33
+  },
+  "20,16": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 32
+  },
+  "21,16": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 32
+  },
+  "22,16": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 32
+  },
+  "23,16": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 32
+  },
+  "24,16": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 32
+  },
+  "25,16": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 32
+  },
+  "20,17": {
+   "t": "land",
+   "region": "park",
+   "goalDist": 31
+  },
+  "21,17": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 31
+  },
+  "22,17": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 31
+  },
+  "23,17": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 31
+  },
+  "24,17": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 31
+  },
+  "21,18": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 30
+  },
+  "22,18": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 30
+  },
+  "23,18": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 30
+  },
+  "24,18": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 30
+  },
+  "25,18": {
+   "t": "land",
+   "region": "street",
+   "goalDist": 30
+  },
+  "20,19": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 29
+  },
+  "21,19": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 29
+  },
+  "22,19": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 29
+  },
+  "23,19": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 29
+  },
+  "24,19": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 29
+  },
+  "21,20": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 28
+  },
+  "22,20": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 28
+  },
+  "23,20": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 28
+  },
+  "24,20": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 28
+  },
+  "25,20": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 28
+  },
+  "20,21": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 27
+  },
+  "21,21": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 27
+  },
+  "22,21": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 27
+  },
+  "23,21": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 27
+  },
+  "24,21": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 27
+  },
+  "25,21": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 27
+  },
+  "21,22": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 26
+  },
+  "22,22": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 26
+  },
+  "23,22": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 26
+  },
+  "24,22": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 26
+  },
+  "25,22": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 26
+  },
+  "20,23": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 25
+  },
+  "21,23": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 25
+  },
+  "22,23": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 25
+  },
+  "23,23": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 25
+  },
+  "24,23": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 25
+  },
+  "25,23": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 25
+  },
+  "21,24": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 24
+  },
+  "22,24": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 24
+  },
+  "23,24": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 24
+  },
+  "24,24": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 24
+  },
+  "25,24": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 24
+  },
+  "26,24": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 25
+  },
+  "20,25": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 23
+  },
+  "21,25": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 23
+  },
+  "22,25": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 23
+  },
+  "23,25": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 23
+  },
+  "24,25": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 23
+  },
+  "25,25": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 24
+  },
+  "20,26": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 22
+  },
+  "21,26": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 22
+  },
+  "22,26": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 22
+  },
+  "23,26": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 22
+  },
+  "24,26": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 22
+  },
+  "25,26": {
+   "t": "land",
+   "region": "village",
+   "goalDist": 23
+  },
+  "26,26": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 24
+  },
+  "20,27": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 21
+  },
+  "21,27": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 21
+  },
+  "22,27": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 21
+  },
+  "23,27": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 21
+  },
+  "24,27": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 22
+  },
+  "25,27": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 23
+  },
+  "20,28": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 20
+  },
+  "21,28": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "22,28": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "23,28": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "24,28": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 21
+  },
+  "25,28": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 22
+  },
+  "26,28": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 23
+  },
+  "20,29": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "21,29": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "22,29": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "23,29": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "24,29": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 21
+  },
+  "25,29": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 22
+  },
+  "21,30": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 18
+  },
+  "22,30": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 18
+  },
+  "23,30": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "24,30": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "25,30": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 21
+  },
+  "21,31": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 17
+  },
+  "22,31": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 18
+  },
+  "23,31": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "24,31": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "25,31": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 21
+  },
+  "14,32": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 9
+  },
+  "15,32": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 10
+  },
+  "16,32": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 11
+  },
+  "17,32": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 12
+  },
+  "18,32": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 13
+  },
+  "19,32": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 14
+  },
+  "21,32": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 16
+  },
+  "22,32": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 17
+  },
+  "23,32": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 18
+  },
+  "24,32": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "25,32": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "13,33": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 8
+  },
+  "14,33": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 9
+  },
+  "15,33": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 10
+  },
+  "16,33": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 11
+  },
+  "17,33": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 12
+  },
+  "18,33": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 13
+  },
+  "19,33": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 14
+  },
+  "20,33": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 15
+  },
+  "21,33": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 16
+  },
+  "22,33": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 17
+  },
+  "23,33": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 18
+  },
+  "24,33": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "25,33": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "4,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 3
+  },
+  "5,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 2
+  },
+  "6,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 1
+  },
+  "7,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 1
+  },
+  "8,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 2
+  },
+  "9,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 3
+  },
+  "10,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 4
+  },
+  "11,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 5
+  },
+  "12,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 6
+  },
+  "13,34": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 7
+  },
+  "14,34": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 8
+  },
+  "15,34": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 9
+  },
+  "16,34": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 10
+  },
+  "17,34": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 11
+  },
+  "18,34": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 12
+  },
+  "19,34": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 13
+  },
+  "20,34": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 14
+  },
+  "21,34": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 15
+  },
+  "22,34": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 16
+  },
+  "23,34": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 17
+  },
+  "24,34": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 18
+  },
+  "25,34": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "26,34": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 20
+  },
+  "4,35": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "5,35": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 1
+  },
+  "6,35": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 0
+  },
+  "7,35": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "8,35": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "9,35": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 4
+  },
+  "10,35": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 5
+  },
+  "11,35": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 6
+  },
+  "12,35": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 7
+  },
+  "13,35": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 8
+  },
+  "14,35": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 9
+  },
+  "15,35": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 10
+  },
+  "16,35": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 11
+  },
+  "17,35": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 12
+  },
+  "18,35": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 13
+  },
+  "19,35": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 14
+  },
+  "20,35": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 15
+  },
+  "21,35": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 16
+  },
+  "22,35": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 17
+  },
+  "23,35": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 18
+  },
+  "24,35": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "25,35": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "26,35": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 21
+  },
+  "5,36": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 2
+  },
+  "6,36": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 1
+  },
+  "7,36": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 1
+  },
+  "8,36": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "9,36": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 5
+  },
+  "10,36": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 5
+  },
+  "11,36": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 6
+  },
+  "12,36": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 7
+  },
+  "13,36": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 8
+  },
+  "14,36": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 9
+  },
+  "15,36": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 10
+  },
+  "16,36": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 11
+  },
+  "17,36": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 12
+  },
+  "18,36": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 13
+  },
+  "19,36": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 14
+  },
+  "20,36": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 15
+  },
+  "21,36": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 16
+  },
+  "22,36": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 17
+  },
+  "23,36": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 18
+  },
+  "24,36": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "25,36": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "26,36": {
+   "t": "land",
+   "region": "edge",
+   "goalDist": 21
+  },
+  "4,37": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "5,37": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 2
+  },
+  "6,37": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 2
+  },
+  "7,37": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 2
+  },
+  "8,37": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "9,37": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 6
+  },
+  "10,37": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 6
+  },
+  "11,37": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 7
+  },
+  "12,37": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 8
+  },
+  "13,37": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 9
+  },
+  "14,37": {
+   "t": "land",
+   "region": "weststr",
+   "goalDist": 10
+  },
+  "20,37": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 16
+  },
+  "21,37": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 17
+  },
+  "22,37": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 18
+  },
+  "23,37": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 19
+  },
+  "24,37": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 20
+  },
+  "25,37": {
+   "t": "land",
+   "region": "square",
+   "goalDist": 21
+  },
+  "5,38": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "6,38": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 3
+  },
+  "7,38": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 3
+  },
+  "8,38": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "9,38": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 6
+  },
+  "10,38": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 7
+  },
+  "11,38": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 7
+  },
+  "12,38": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 8
+  },
+  "13,38": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 9
+  },
+  "4,39": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "5,39": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "6,39": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 4
+  },
+  "7,39": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 4
+  },
+  "8,39": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 5
+  },
+  "9,39": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 6
+  },
+  "10,39": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 7
+  },
+  "11,39": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 8
+  },
+  "12,39": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 9
+  },
+  "5,40": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "6,40": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "7,40": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "8,40": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "9,40": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 6
+  },
+  "10,40": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 7
+  },
+  "11,40": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 8
+  },
+  "12,40": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 9
+  },
+  "13,40": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 10
+  },
+  "4,41": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "5,41": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "6,41": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "7,41": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "8,41": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "9,41": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 7
+  },
+  "10,41": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 8
+  },
+  "11,41": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 9
+  },
+  "12,41": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 10
+  },
+  "5,42": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "6,42": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "7,42": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "8,42": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "9,42": {
+   "t": "sea",
+   "region": "fort",
+   "goalDist": null
+  },
+  "10,42": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 8
+  },
+  "11,42": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 9
+  },
+  "12,42": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 10
+  },
+  "13,42": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 11
+  },
+  "9,43": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 9
+  },
+  "10,43": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 9
+  },
+  "11,43": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 10
+  },
+  "12,43": {
+   "t": "land",
+   "region": "fort",
+   "goalDist": 11
+  }
+ },
+ "checkpoints": [
+  {
+   "kind": "start",
+   "label": "BAŞLANGIÇ",
+   "hex": "4,2",
+   "goalDist": 55,
+   "source": "Doğuş odası; kapı 6. sn açılır"
+  },
+  {
+   "kind": "hold",
+   "label": "1 · Park kapısı 20sn",
+   "hex": "19,14",
+   "goalDist": 34,
+   "source": "trigger_first: \"GATE OPEN IN 20 SEC\""
+  },
+  {
+   "kind": "hold",
+   "label": "2 · Köy 40sn",
+   "hex": "22,21",
+   "goalDist": 27,
+   "source": "vesnice: \"DEFEND VILLAGE FOR 40 SEC\""
+  },
+  {
+   "kind": "hold",
+   "label": "3 · Atlar 10sn",
+   "hex": "25,34",
+   "goalDist": 19,
+   "source": "kone_start: \"HORSES LEAVING IN 10 SEC\""
+  },
+  {
+   "kind": "item",
+   "label": "4 · 4 Top (kapı 18sn)",
+   "hex": "11,35",
+   "goalDist": 6,
+   "source": "trigger_predpevnosti: \"ACTIVATE 4 CANNONS\" / \"GATE IS CLOSING IN 18 SEC\""
+  },
+  {
+   "kind": "hold",
+   "label": "5 · Hapishane 25sn",
+   "hex": "9,39",
+   "goalDist": 6,
+   "source": "\"DEFEND THE PRISON\" / kırılır +25sn \"RUN TO THE BLACK PEARL\""
+  },
+  {
+   "kind": "goal",
+   "label": "6 · Black Pearl 45sn (BİTİŞ)",
+   "hex": "6,35",
+   "goalDist": 0,
+   "source": "\"YOU HAVE TO DEFEND A BLACK PEARL 45 SEC\" -> level1_konec"
+  }
+ ]
+}

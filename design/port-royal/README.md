@@ -24,3 +24,18 @@ Zar: insan **d12**, zombi **d20**.
   Kuzey gemisi → **Kraken Denizi / Hazine Mağarası** (sandık)
 
 Bu dosyalar henüz oyuna bağlı değil; Harita 1 ve Harita 2 kuralları aynen duruyor.
+
+## Bölüm 1 (oyuna girecek ilk versiyon) — `stage1.png`, `stage1_radar.jpg`, `stage1.json`
+Haritanın LEVEL 1 akışı (`saving_relay1` ile açılan tetikleyiciler) birebir alındı. Diğer bölümler,
+boss'lar, gemiler ve yan bölgeler (Kuzey Limanı, Konaklar, Doğu Yolu, iskele, adalar) tahtada yok.
+Tek yol, başı ve sonu belli; dar koridorlar 1 halka genişletildi. 414 altıgen, en kısa yol 55 adım.
+
+1. Başlangıç: Liman Evi (doğuş odası)
+2. Park kapısı — 20 sn
+3. Köy — 40 sn savunma
+4. Ahırlar Meydanı: atlar — 10 sn
+5. Batı Kalesi: 4 topu ateşle (kapı 18 sn'de kapanır)
+6. Hapishane — 25 sn (Jack'i kurtar)
+7. Black Pearl — 45 sn savunma → BİTİŞ
+
+`python3 stage1.py <cikti klasoru> <radar klasoru>`
