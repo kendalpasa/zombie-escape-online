@@ -1,4 +1,4 @@
-# Port Royal (altıgen) — ilk layout (v0)
+# Port Royal (altıgen) — layout (v1)
 
 Kaynak: CS:S haritası **ze_Pirates_Port_Royal_v3_6** (GameBanana). Haritanın `.bsp` dosyası indirildi,
 içindeki radar (overview) görüntüsü ve tüm trigger/mesaj entity'leri çıkarıldı. Bölgeler, savunma
@@ -7,9 +7,9 @@ noktaları ve süreler haritanın kendi oyun içi mesajlarından alındı (örn.
 - `layout.png` – şematik altıgen tahta
 - `layout_radar.jpg` – aynı altıgenler orijinal radarın üstünde (birebirlik kontrolü)
 - `layout.json` – her altıgen: `t` (land/sea), `region`, radar koordinatı; `specials`, `ships`
-- `hexmask.py`, `layout.py` – radardan altıgen üretme scriptleri
+- `hexmask.py`, `layout.py` – radardan altıgen üretme scriptleri (`python3 hexmask.py 8 hex_8b.png 0.28`, `python3 layout.py <cikti> 8 <radar klasoru>`)
 
-Izgara: sivri tepeli altıgen, odd-r offset, anahtar `"col,row"`. 1 altıgen ≈ 11 radar px ≈ 366 Hammer birimi.
+Izgara: sivri tepeli altıgen, odd-r offset, anahtar `"col,row"`. 1 altıgen ≈ 8 radar px ≈ 266 Hammer birimi (v0: 11 px). Toplam 1043 kara, 129 deniz altıgeni.
 Zar: insan **d12**, zombi **d20**.
 
 ## Bölgeler ve bağlantılar (haritadaki gibi)

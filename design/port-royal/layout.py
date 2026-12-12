@@ -1,9 +1,9 @@
 import json, math, sys
 from PIL import Image, ImageDraw, ImageFont
-SP=sys.argv[2] if len(sys.argv)>2 else './'  # radar.png, radar_bg.png, hex_11b.png.json
+SP=sys.argv[3] if len(sys.argv)>3 else './'  # radar.png, radar_bg.png, hex_<R>b.png.json
 OUT=sys.argv[1]
-R=11.0; w=math.sqrt(3)*R; h=1.5*R
-cells=json.load(open(SP+'hex_11b.png.json'))
+R=float(sys.argv[2]) if len(sys.argv)>2 else 11.0; w=math.sqrt(3)*R; h=1.5*R
+cells=json.load(open(SP+'hex_%db.png.json'%int(R)))
 def center(r,q): return (q*w+(w/2 if r%2 else 0)+w/2, r*h+R)
 def cell_at(x,y):
     best=None
@@ -30,7 +30,8 @@ for k in L:
     if len(cc)<4:
         for x in cc: del T[x]
 # --- corridors that are thinner than one hex on the radar (hand traced from radar)
-CORR=[((396,186),(440,186)),  # ana caddeden konaklara giden kapi koridoru
+CORR=[((372,128),(384,84)),  # mahzen: ana cadde kuzey ucu -> kuzey limani
+      ((396,186),(440,186)),  # ana caddeden konaklara giden kapi koridoru
       ((214,555),(214,690)),  # kaleden guneye iskele -> kucuk adacik
      ]
 for (x0,y0),(x1,y1) in CORR:
@@ -107,7 +108,7 @@ for kind,lab,x,y,note in SPEC: spec_hex[lab]=nearest_land(x,y)
 rmin=min(k[0] for k in T); qmin=min(k[1] for k in T)
 if rmin%2: rmin-=1   # keep odd-row parity
 def kid(k): return f"{k[1]-qmin},{k[0]-rmin}"   # "col,row"
-data={'name':'Port Royal (altıgen)','source':'ze_Pirates_Port_Royal_v3_6 radar (overview) – 1 altıgen ≈ 11 radar px ≈ 366 Hammer birimi',
+data={'name':'Port Royal (altıgen)','source':'ze_Pirates_Port_Royal_v3_6 radar (overview) – 1 altıgen ≈ %d radar px ≈ %d Hammer birimi'%(R,R*33.3),
  'grid':'pointy-top, odd-r offset ("col,row")','dice':{'human':'d12','zombie':'d20'},
  'regions':{rid:NAME[rid] for rid,_,_ in REG},'hexes':{},'specials':[],'ships':[]}
 for k,t in sorted(T.items()):
@@ -121,7 +122,7 @@ from collections import Counter
 print('land',len(land),'sea',sum(1 for t in T.values() if t=='W'))
 print(Counter(d['region'] for d in data['hexes'].values()))
 OFF={'BAŞLANGIÇ':(0,-4),'4 Top':(0,26),'Black Pearl 45sn':(-160,-30),'Kapılar 25sn':(0,26),'Atlar 10sn':(-150,24),'Kuzey gemisi 35sn':(-10,-28),'Doğu gemisi':(-40,30),'Barbossa':(0,-24),'Köprü':(-10,-28),'Hazine odası 20sn':(-200,-28),'Hazine sandığı':(-40,28),'Korsan boss':(-150,-26)}
-ROFF={'spawn':(0,-38),'harbN':(10,12),'street':(-25,0),'kraken':(0,60),'pcave':(-70,-45),'beach':(0,-28),'bridge':(0,14),'plaza':(-10,-30),'weststr':(10,-14),'fort':(-10,30)}
+ROFF={'coast':(0,-22),'village':(-25,-6),'spawn':(0,-38),'harbN':(10,12),'street':(-25,22),'kraken':(0,60),'pcave':(-70,-45),'beach':(0,-28),'bridge':(0,14),'plaza':(-10,-30),'weststr':(10,-14),'fort':(-10,30)}
 # --- render
 S=2.0; PAD=0
 def draw(bgmode,fn):
@@ -171,7 +172,7 @@ def draw(bgmode,fn):
     # legend
     lx,ly=1030,960
     d.rounded_rectangle((lx-20,ly-20,lx+520,ly+330),16,fill=(10,12,18),outline=(90,90,100),width=2)
-    d.text((lx,ly),'PORT ROYAL — ALTIGEN LAYOUT v0',font=F(30),fill=(255,255,255))
+    d.text((lx,ly),'PORT ROYAL — ALTIGEN LAYOUT v1',font=F(30),fill=(255,255,255))
     d.text((lx,ly+42),f'{len(land)} kara altıgeni · {sum(1 for t in T.values() if t=="W")} deniz · İnsan d12 · Zombi d20',font=F(20,False),fill=(200,200,210))
     items=[('start','Başlangıç'),('hold','Savunma noktası (haritadaki süre)'),('ship','Gemi / iskele'),('boss','Boss'),('item','Eşya / görev'),('goal','Bitiş noktası')]
     for i,(k,t) in enumerate(items):
